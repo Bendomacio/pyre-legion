@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tree dev</title>
+<style>
+html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 50% 40%,#1b1311,#120d0c 60%,#0b0807);overflow:hidden;font:500 15px "Barlow Semi Condensed",sans-serif;color:#ece2cf}
+#host{position:absolute;inset:0 0 56px}#bar{position:absolute;inset:auto 0 0;height:56px;display:flex;gap:12px;align-items:center;padding:0 14px;background:#120d0c;border-top:1px solid #3a312d}
+#lv{flex:1;min-width:60px;accent-color:#ff5a14}button,input[type=search]{font:inherit;color:inherit;background:#1d1614;border:1px solid #3a312d;padding:6px 10px}input[type=search]{width:110px}#st{color:#8f867d;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:700px){#st{display:none}input[type=search]{width:70px}}
+</style>
+<div id="host"></div><div id="bar"><output id="ln">1</output><input id="lv" type="range" min="1" max="100" value="1" aria-label="Level"><button id="pa">Path</button><button id="al">All</button><input id="se" type="search" placeholder="Search"><span id="st"></span></div>
+<script type="module" src="./dev.ts"></script></html>

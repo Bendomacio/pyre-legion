@@ -1,0 +1,5 @@
+Pyre Legion audio
+Score, ambience and effects: original work, rendered offline for this project.
+Orchestral, percussion and metal source notes: "VSCO 2: Community Edition" by Versilian Studios (Sam Gossner, Simon Dalzell and contributors),
+CC0 1.0 Universal (public domain dedication), https://github.com/sgossner/VSCO-2-CE. Only processed renders are included, no raw samples.
+Fire, explosions, wind, ice, voices, choir and bells: synthesised from scratch. No game audio was used.

@@ -1,0 +1,1889 @@
+{
+ "version": "1.0.0c",
+ "compiled": "2026-12-22",
+ "interludes": "removed",
+ "sources": {
+  "p2db": "poe2db.tw/us/Act_1..6 and /us/Quest (1.0 data)",
+  "ol": "outputlag.com 1.0 act/secrets/boss pages (dated Dec 11-17 2026)",
+  "mx": "maxroll.gg permanent-stats-from-campaign + act boss guides (boss guides still carry early-access banner)",
+  "gc": "gameclubz.com PoE2 1.0 campaign rewards (Dec 18 2026)",
+  "atlas": "poe2atlas.wiki act-1-to-6 rewards (Dec 19 2026)",
+  "vg": "vgtimes.com acts 5-6 walkthrough",
+  "lt": "poe2.loottier.com/campaign",
+  "pn": "1.0.0 patch notes mirror (raw2/tieu.txt)"
+ },
+ "note": "Boss tips are original summaries; confidence='unverified attacks' means generic advice only. refs keys index 'sources'.",
+ "totals": {
+  "weapon_set_passive_points": 24,
+  "spirit": 100,
+  "cold_res": "+10% (+5% tattoo)",
+  "lightning_res": "+20% (+5% tattoo)",
+  "fire_res": "+10% (+5% tattoo)",
+  "life": "+20 flat, 5% increased",
+  "mana": "5% increased",
+  "charm_slots": 1
+ },
+ "acts": [
+  {
+   "act": 1,
+   "region": "Ogham",
+   "town": "Clearfell Encampment",
+   "levels": "1-15",
+   "end_level_target": 15,
+   "zones": [
+    {
+     "zone": "The Riverbank",
+     "level": 1,
+     "optional": false
+    },
+    {
+     "zone": "Clearfell",
+     "level": 2,
+     "optional": false
+    },
+    {
+     "zone": "Mud Burrow",
+     "level": 3,
+     "optional": false
+    },
+    {
+     "zone": "The Grelwood",
+     "level": 4,
+     "optional": false
+    },
+    {
+     "zone": "The Red Vale",
+     "level": 5,
+     "optional": false
+    },
+    {
+     "zone": "The Grim Tangle",
+     "level": 6,
+     "optional": false
+    },
+    {
+     "zone": "Cemetery of the Eternals",
+     "level": 7,
+     "optional": false
+    },
+    {
+     "zone": "Mausoleum of the Praetor",
+     "level": 8,
+     "optional": false
+    },
+    {
+     "zone": "Tomb of the Consort",
+     "level": 8,
+     "optional": false
+    },
+    {
+     "zone": "Hunting Grounds",
+     "level": 10,
+     "optional": false
+    },
+    {
+     "zone": "Freythorn",
+     "level": 11,
+     "optional": true,
+     "note": "Do not skip: +30 Spirit"
+    },
+    {
+     "zone": "Ogham Farmlands",
+     "level": 12,
+     "optional": false
+    },
+    {
+     "zone": "Ogham Village",
+     "level": 13,
+     "optional": false
+    },
+    {
+     "zone": "The Manor Ramparts",
+     "level": 14,
+     "optional": false
+    },
+    {
+     "zone": "Ogham Manor",
+     "level": 15,
+     "optional": false
+    }
+   ],
+   "bosses": [
+    {
+     "boss": "The Bloated Miller",
+     "zone": "The Riverbank",
+     "dodge_cue": "Slow two-handed overhead wind-up",
+     "do": "Roll out; drink flask as he raises arms. You have no minions yet, keep moving.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Beira of the Rotten Pack",
+     "zone": "Clearfell",
+     "dodge_cue": "Cold hits, pack rushes in",
+     "do": "Kill adds first, never stand in chill. Reward: cold resistance.",
+     "optional": true,
+     "confidence": "guide"
+    },
+    {
+     "boss": "The Devourer",
+     "zone": "Mud Burrow",
+     "dodge_cue": "Ground bulges as it burrows",
+     "do": "Roll the moment it surfaces; leave green poison pools.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "The Brambleghast",
+     "zone": "The Grelwood",
+     "dodge_cue": "Arm sweep / root wind-up",
+     "do": "Circle away from it and drop Flame Wall between you.",
+     "optional": false,
+     "confidence": "unverified attacks"
+    },
+    {
+     "boss": "The Rust King",
+     "zone": "The Red Vale",
+     "dodge_cue": "Lightning charge builds",
+     "do": "Roll sideways; lightning resistance helps.",
+     "optional": false,
+     "confidence": "element only"
+    },
+    {
+     "boss": "The Rotten Druid",
+     "zone": "The Grim Tangle",
+     "dodge_cue": "Fungal patches and casts",
+     "do": "Keep off the spores, burn him from range.",
+     "optional": false,
+     "confidence": "unverified attacks"
+    },
+    {
+     "boss": "Lachlann of Endless Lament",
+     "zone": "Cemetery of the Eternals",
+     "dodge_cue": "Fire rain plus frozen ground",
+     "do": "Walk out of the rain circles; do not stand on ice.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Draven, the Eternal Praetor",
+     "zone": "Mausoleum of the Praetor",
+     "dodge_cue": "Thrown lance leaves a fire line; a second follows the same line",
+     "do": "Step SIDEWAYS off the line, never backwards.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Asinia, the Praetor's Consort",
+     "zone": "Tomb of the Consort",
+     "dodge_cue": "Cast circles",
+     "do": "Stay mobile and let minions hold her.",
+     "optional": false,
+     "confidence": "unverified attacks"
+    },
+    {
+     "boss": "The Crowbell",
+     "zone": "Hunting Grounds",
+     "dodge_cue": "It leaps in / mace raised",
+     "do": "Roll the leaps; re-cast Flame Wall after each landing.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "The King in the Mists",
+     "zone": "Freythorn",
+     "dodge_cue": "Ritual adds then big telegraphs",
+     "do": "Clear the three rituals, keep adds thinned, roll red flashes.",
+     "optional": true,
+     "confidence": "unverified attacks"
+    },
+    {
+     "boss": "The Executioner",
+     "zone": "Ogham Village",
+     "dodge_cue": "Mace grows and glows red (mostly fire)",
+     "do": "Leave the area completely. He has 45% fire res so expect a longer fight.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Candlemass, the Living Rite",
+     "zone": "Ogham Manor",
+     "dodge_cue": "Fire attacks",
+     "do": "Sidestep fire, hit between casts. Reward: +20 life.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Count Geonor",
+     "zone": "Ogham Manor",
+     "dodge_cue": "Sword swings turning cold; freeze builds fast",
+     "do": "Roll BEHIND him through swings; bring cold res. Keep him near mid-arena.",
+     "optional": false,
+     "confidence": "guide"
+    }
+   ],
+   "rewards": [
+    {
+     "type": "cold_res",
+     "value": "+10% to Cold Resistance",
+     "zone": "Clearfell",
+     "source": "Beira of the Rotten Pack",
+     "quest": null,
+     "how": "Kill her, right-click Head of the Winter Wolf",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "weapon_set_passive_points",
+     "value": "+2 Weapon Set Passive Skill Points",
+     "zone": "Hunting Grounds",
+     "source": "The Crowbell",
+     "quest": null,
+     "how": "Kill The Crowbell (follow bloody footprints), use the book",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "spirit",
+     "value": "+30 to Spirit",
+     "zone": "Freythorn",
+     "source": "The King in the Mists",
+     "quest": "Ominous Altars",
+     "how": "Complete the rituals, kill the King, right-click Gembloom Skull",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "gem",
+     "value": "Uncut Spirit Gem (level 4)",
+     "zone": "Freythorn",
+     "source": "The King in the Mists",
+     "quest": "Ominous Altars",
+     "how": "Drops on first kill",
+     "permanent": false,
+     "refs": [
+      "mx"
+     ],
+     "pick": "Raging Spirits",
+     "why": "Core minion engine: Flame Wall spawns burning spirits"
+    },
+    {
+     "type": "charm",
+     "value": "One charm (Ruby, Sapphire or Topaz)",
+     "zone": "Clearfell Encampment",
+     "source": "Finn",
+     "quest": "Ominous Altars",
+     "how": "Talk to Finn after Freythorn",
+     "permanent": false,
+     "refs": [
+      "mx",
+      "p2db"
+     ],
+     "pick": "Ruby Charm if offered",
+     "why": "fire is the main Act 1 boss element",
+     "note": "poe2db lists the quest reward as Ruby Charm only"
+    },
+    {
+     "type": "weapon_set_passive_points",
+     "value": "+2 Weapon Set Passive Skill Points",
+     "zone": "Ogham Farmlands",
+     "source": "Una's Lute",
+     "quest": "The Lost Lute",
+     "how": "Take the lute from Una's hut, give it to Una in town",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "life",
+     "value": "+20 to maximum Life",
+     "zone": "Ogham Manor",
+     "source": "Candlemass, the Living Rite",
+     "quest": null,
+     "how": "Click Psalm of Madness to wake him, use Candlemass' Essence",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "mx"
+     ]
+    },
+    {
+     "type": "gem",
+     "value": "Uncut Skill Gem (level 1)",
+     "zone": "The Riverbank",
+     "source": "The Bloated Miller",
+     "quest": "Reaching Clearfell",
+     "how": "Quest reward",
+     "permanent": false,
+     "refs": [
+      "p2db"
+     ]
+    },
+    {
+     "type": "gem",
+     "value": "Uncut Skill Gem (level 5)",
+     "zone": "Hunting Grounds",
+     "source": null,
+     "quest": "The Trail of Corruption",
+     "how": "Quest reward",
+     "permanent": false,
+     "refs": [
+      "p2db"
+     ]
+    },
+    {
+     "type": "support_gem",
+     "value": "Uncut Support Gem (+100 Gold)",
+     "zone": "Mud Burrow",
+     "source": "The Devourer",
+     "quest": "Treacherous Ground",
+     "how": "Kill The Devourer",
+     "permanent": false,
+     "refs": [
+      "p2db"
+     ]
+    },
+    {
+     "type": "support_gem",
+     "value": "Uncut Support Gem",
+     "zone": "Mausoleum of the Praetor / Tomb of the Consort",
+     "source": "Draven and Asinia",
+     "quest": "Sorrow Among Stones",
+     "how": "Give Lachlann the memorial keys",
+     "permanent": false,
+     "refs": [
+      "p2db"
+     ]
+    },
+    {
+     "type": "support_gem",
+     "value": "Uncut Support Gem",
+     "zone": "Ogham Manor",
+     "source": null,
+     "quest": "The Mad Wolf of Ogham",
+     "how": "Main quest reward",
+     "permanent": false,
+     "refs": [
+      "p2db"
+     ]
+    }
+   ],
+   "town_features": [
+    {
+     "feature": "Salvage bench (Renly)",
+     "quest": "Finding the Forge",
+     "how": "Starts from Renly after you heal the Hooded One; fetch his Smithing Tools from Ogham Village",
+     "gives": "Salvage socketed gear into Artificer's Shards (10 = Artificer's Orb), quality gear into quality currency"
+    },
+    {
+     "feature": "Reforging Bench (Varric, league)",
+     "quest": "Forged in Blood",
+     "how": "Mausoleum of the Praetor: click the switch on the pillar outside the Blood Basin room, use basin, kill Sanguar Acolyte, give Reforging Hammer to Varric",
+     "gives": "Turns Forgemarks into mods. Do this before using Sanguar Resin / Crimson Iron"
+    },
+    {
+     "feature": "Gambling (Finn)",
+     "quest": null,
+     "how": "Town NPC",
+     "gives": "Gold for unidentified items. Unlock condition unverified"
+    },
+    {
+     "feature": "Rune quest (Farrow)",
+     "quest": "The Runeseeker",
+     "how": "Runestones in Grim Tangle, Hunting Grounds, Ogham Farmlands",
+     "gives": "Runic items and Verisium; runesmithing is learned later in Act 4"
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "region": "Vastiri Desert",
+   "town": "The Ardura Caravan",
+   "levels": "16-31",
+   "end_level_target": 31,
+   "zones": [
+    {
+     "zone": "Vastiri Outskirts",
+     "level": 16,
+     "optional": false
+    },
+    {
+     "zone": "Mawdun Quarry",
+     "level": 17,
+     "optional": false
+    },
+    {
+     "zone": "Mawdun Mine",
+     "level": 18,
+     "optional": false
+    },
+    {
+     "zone": "Traitor's Passage",
+     "level": 19,
+     "optional": false
+    },
+    {
+     "zone": "The Halani Gates",
+     "level": 20,
+     "optional": false
+    },
+    {
+     "zone": "Keth",
+     "level": 21,
+     "optional": false
+    },
+    {
+     "zone": "The Lost City",
+     "level": 22,
+     "optional": false
+    },
+    {
+     "zone": "Buried Shrines",
+     "level": 23,
+     "optional": false
+    },
+    {
+     "zone": "Mastodon Badlands",
+     "level": 21,
+     "optional": false
+    },
+    {
+     "zone": "Lightless Passage",
+     "level": 22,
+     "optional": true
+    },
+    {
+     "zone": "The Well of Souls",
+     "level": 22,
+     "optional": true,
+     "note": "Unlocks desecration reveals"
+    },
+    {
+     "zone": "The Bone Pits",
+     "level": 22,
+     "optional": false
+    },
+    {
+     "zone": "Valley of the Titans",
+     "level": 21,
+     "optional": false
+    },
+    {
+     "zone": "The Titan Grotto",
+     "level": 22,
+     "optional": false
+    },
+    {
+     "zone": "Trial of the Sekhemas",
+     "level": 22,
+     "optional": false,
+     "note": "1st Ascendancy"
+    },
+    {
+     "zone": "Deshar",
+     "level": 28,
+     "optional": false
+    },
+    {
+     "zone": "Path of Mourning",
+     "level": 29,
+     "optional": false
+    },
+    {
+     "zone": "The Spires of Deshar",
+     "level": 30,
+     "optional": false
+    },
+    {
+     "zone": "Dreadnought",
+     "level": 31,
+     "optional": false
+    }
+   ],
+   "bosses": [
+    {
+     "boss": "Rathbreaker",
+     "zone": "Vastiri Outskirts",
+     "dodge_cue": "Shield raised, then charge",
+     "do": "Roll sideways across the charge.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Rudja, the Dread Engineer",
+     "zone": "Mawdun Mine",
+     "dodge_cue": "Gas clouds and oil that ignites",
+     "do": "Never stand in oil; fight from clean ground.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Balbala, the Traitor",
+     "zone": "Traitor's Passage",
+     "dodge_cue": "Dives through you; clones throw knives then burst into fire",
+     "do": "Kill near clones with your AoE, keep leaving burning patches.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Jamanra, the Risen King",
+     "zone": "The Halani Gates",
+     "dodge_cue": "One huge slam, mostly lightning",
+     "do": "Set up BEFORE entering the arena; roll the slam.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Kabala, Constrictor Queen",
+     "zone": "Keth",
+     "dodge_cue": "Burrow, then bone walls; physical",
+     "do": "Keep distance, do not get boxed in. Easy to miss, gives 2 points.",
+     "optional": true,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Azarian, the Forsaken Son",
+     "zone": "Buried Shrines",
+     "dodge_cue": "Burning ground",
+     "do": "Rotate around the edge, keep floor clean.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Ekbab, Ancient Steed",
+     "zone": "The Bone Pits",
+     "dodge_cue": "Lowers head to charge",
+     "do": "Sidestep; let it run past, then burn.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Zalmarath, the Colossus",
+     "zone": "The Titan Grotto",
+     "dodge_cue": "Slow arm swings; fire and lightning beams, burning fissures",
+     "do": "Hug his side under the arm; step off fissures.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Tor Gul, the Defiler",
+     "zone": "The Spires of Deshar",
+     "dodge_cue": "Head/hand slams; chaos pools that slow",
+     "do": "Leave chaos pools instantly; the slow is the killer.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Jamanra, the Abomination",
+     "zone": "Dreadnought",
+     "dodge_cue": "Lightning beams, sandstorm, electrocuting ground",
+     "do": "Cap-ish lightning res first; roll beams, one big melee every ~18s.",
+     "optional": false,
+     "confidence": "guide"
+    }
+   ],
+   "rewards": [
+    {
+     "type": "weapon_set_passive_points",
+     "value": "+2 Weapon Set Passive Skill Points",
+     "zone": "Keth",
+     "source": "Kabala, Constrictor Queen",
+     "quest": null,
+     "how": "Kill her, use the Book of Specialisation",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "charm_slot",
+     "value": "+1 Charm Slot plus one charm buff",
+     "zone": "Valley of the Titans",
+     "source": "Altar (Kabala Clan Relic from Keth + Sun Clan Relic from The Bone Pits)",
+     "quest": "Ancient Vows",
+     "how": "Insert both relics, pick a clan",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "atlas"
+     ],
+     "pick": "Kabala: 30% increased Charm Charges gained",
+     "why": "more uptime on defensive charms; swappable",
+     "note": "Disagreement: loottier lists the second option as +15% Mana Recovery from Flasks; poe2db and ol say 30% increased Charm Effect Duration"
+    },
+    {
+     "type": "weapon_set_passive_points",
+     "value": "+2 Weapon Set Passive Skill Points",
+     "zone": "Deshar",
+     "source": "Final Letter",
+     "quest": "Tradition's Toll",
+     "how": "Take the letter from the corpse at a tower base; give it to SHAMBRIN (others refuse)",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "lightning_res",
+     "value": "+10% to Lightning Resistance",
+     "zone": "The Spires of Deshar",
+     "source": "Sisters of Garukhan shrine",
+     "quest": null,
+     "how": "Activate the shrine (separate from the boss)",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "gem",
+     "value": "Uncut Skill Gem (level 5) + 200 Gold",
+     "zone": "The Ardura Caravan",
+     "source": null,
+     "quest": "Earning Passage",
+     "how": "Quest reward",
+     "permanent": false,
+     "refs": [
+      "p2db"
+     ]
+    },
+    {
+     "type": "gem",
+     "value": "Uncut Skill Gem (level 7)",
+     "zone": "The Ardura Caravan",
+     "source": null,
+     "quest": "The Trail of Corruption",
+     "how": "Quest reward",
+     "permanent": false,
+     "refs": [
+      "p2db"
+     ]
+    },
+    {
+     "type": "support_gem",
+     "value": "Uncut Support Gem + 400 Gold (each)",
+     "zone": "Keth / Mastodon Badlands / Valley of the Titans",
+     "source": null,
+     "quest": "The City of Seven Waters; A Theft of Ivory; A Crown of Stone",
+     "how": "Three desert quests",
+     "permanent": false,
+     "refs": [
+      "p2db"
+     ]
+    },
+    {
+     "type": "ascendancy",
+     "value": "Balbala's Barya + Urn Relic",
+     "zone": "Traitor's Passage",
+     "source": "Balbala, the Traitor",
+     "quest": "Ascent to Power",
+     "how": "Put the Urn Relic on the altar before the trial",
+     "permanent": false,
+     "refs": [
+      "p2db",
+      "ol"
+     ]
+    }
+   ],
+   "town_features": [
+    {
+     "feature": "Well of Souls",
+     "quest": "The Well of Souls",
+     "how": "Mastodon Badlands -> Lightless Passage",
+     "gives": "Reveal Desecrated Modifiers (bones)"
+    },
+    {
+     "feature": "Blood Basin 2",
+     "quest": "What Lies Sealed",
+     "how": "Probably behind Entombed Acolyte marker in Mawdun Mine (unconfirmed)",
+     "gives": "League"
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "region": "Vaal jungle",
+   "town": "Ziggurat Encampment",
+   "levels": "33-45",
+   "end_level_target": 45,
+   "zones": [
+    {
+     "zone": "Sandswept Marsh",
+     "level": 33,
+     "optional": false
+    },
+    {
+     "zone": "Jungle Ruins",
+     "level": 34,
+     "optional": false
+    },
+    {
+     "zone": "The Venom Crypts",
+     "level": 35,
+     "optional": true
+    },
+    {
+     "zone": "Infested Barrens",
+     "level": 35,
+     "optional": false
+    },
+    {
+     "zone": "Chimeral Wetlands",
+     "level": 36,
+     "optional": false
+    },
+    {
+     "zone": "The Temple of Chaos",
+     "level": 38,
+     "optional": false,
+     "note": "2nd Ascendancy"
+    },
+    {
+     "zone": "Jiquani's Machinarium",
+     "level": 37,
+     "optional": false
+    },
+    {
+     "zone": "Jiquani's Sanctum",
+     "level": 38,
+     "optional": false
+    },
+    {
+     "zone": "The Matlan Waterways",
+     "level": 39,
+     "optional": false
+    },
+    {
+     "zone": "The Azak Bog",
+     "level": 40,
+     "optional": true,
+     "note": "Dead end: +30 Spirit"
+    },
+    {
+     "zone": "The Drowned City",
+     "level": 40,
+     "optional": false
+    },
+    {
+     "zone": "The Molten Vault",
+     "level": 41,
+     "optional": true,
+     "note": "Forgemaster's Bench"
+    },
+    {
+     "zone": "Apex of Filth",
+     "level": 41,
+     "optional": false
+    },
+    {
+     "zone": "Temple of Kopec",
+     "level": 42,
+     "optional": false
+    },
+    {
+     "zone": "Utzaal",
+     "level": 43,
+     "optional": false
+    },
+    {
+     "zone": "Aggorat",
+     "level": 44,
+     "optional": false
+    },
+    {
+     "zone": "The Black Chambers",
+     "level": 45,
+     "optional": false
+    }
+   ],
+   "bosses": [
+    {
+     "boss": "Rootdredge",
+     "zone": "Sandswept Marsh",
+     "dodge_cue": "Rises and lashes roots",
+     "do": "Stay mobile, burn from range.",
+     "optional": false,
+     "confidence": "unverified attacks"
+    },
+    {
+     "boss": "Mighty Silverfist",
+     "zone": "Jungle Ruins",
+     "dodge_cue": "Overhead swing/slam, roll attack; heavy physical",
+     "do": "Time the roll, do not panic-roll early. Gives 2 points.",
+     "optional": true,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Xyclucian, the Chimera",
+     "zone": "Chimeral Wetlands",
+     "dodge_cue": "Frost breath, flame wall; perches on pillars",
+     "do": "Hide behind pillars during volleys; break the perch to stun.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Blackjaw, the Remnant",
+     "zone": "Jiquani's Machinarium",
+     "dodge_cue": "Huge mace and fire breath/barrage",
+     "do": "Use pillars as cover; step sideways. Fire-resistant boss likely.",
+     "optional": true,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Zicoatl, Warden of the Core",
+     "zone": "Jiquani's Sanctum",
+     "dodge_cue": "Lasers from walls; lit fonts show the line; triangle slam",
+     "do": "Watch which fonts light; stand past a triangle corner.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Ignagduk, the Bog Witch",
+     "zone": "The Azak Bog",
+     "dodge_cue": "Red runes, broom charges x3, V-shaped fire corridor",
+     "do": "Get behind her or far from the corridor exit. +30 Spirit.",
+     "optional": true,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Mektul, the Forgemaster",
+     "zone": "The Molten Vault",
+     "dodge_cue": "Molten gold floods on a timer (~4 min); long slam line",
+     "do": "Stay mid-range or he leaps; keep damage up.",
+     "optional": true,
+     "confidence": "guide"
+    },
+    {
+     "boss": "The Queen of Filth",
+     "zone": "Apex of Filth",
+     "dodge_cue": "'Flatten!' wind-up slam; mushrooms chain-explode",
+     "do": "Walk over mushrooms early to clear space.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Ketzuli, High Priest of the Sun",
+     "zone": "Temple of Kopec",
+     "dodge_cue": "Flies up, rains fireballs and black holes, then dashes",
+     "do": "Keep off the slow orbs; roll the dashes.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Viper Napuatzi",
+     "zone": "Utzaal",
+     "dodge_cue": "Poison in a small arena; second phase",
+     "do": "Keep to the outside, do not stand in venom.",
+     "optional": false,
+     "confidence": "limited"
+    },
+    {
+     "boss": "Doryani, Royal Thaumaturge",
+     "zone": "The Black Chambers",
+     "dodge_cue": "Every attack has a wind-up, aimed where you stood",
+     "do": "Keep circling; roll after the wind-up, two phases.",
+     "optional": false,
+     "confidence": "guide"
+    }
+   ],
+   "rewards": [
+    {
+     "type": "weapon_set_passive_points",
+     "value": "+2 Weapon Set Passive Skill Points",
+     "zone": "Jungle Ruins",
+     "source": "Mighty Silverfist",
+     "quest": null,
+     "how": "Kill him, use the book",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "choice_buff",
+     "value": "One Venom Draught",
+     "zone": "The Venom Crypts",
+     "source": "Corpse-snake Venom (from a corpse)",
+     "quest": "The Slithering Dead",
+     "how": "Give venom to Servi; +1 Artificer's Orb",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "atlas"
+     ],
+     "pick": "Venom Draught of Clarity (25% increased Mana Regeneration Rate)",
+     "why": "fire casting is mana hungry; take the Veil (30% Ailment Threshold) if you keep getting frozen",
+     "note": "Disagreement: ol says respeccable on the passive screen in 1.0; atlas/loottier say permanent. Choose as if permanent."
+    },
+    {
+     "type": "fire_res",
+     "value": "+10% to Fire Resistance",
+     "zone": "Jiquani's Machinarium",
+     "source": "Blackjaw, the Remnant",
+     "quest": null,
+     "how": "Kill, right-click The Flame Core",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "spirit",
+     "value": "+30 to Spirit",
+     "zone": "The Azak Bog",
+     "source": "Ignagduk, the Bog Witch",
+     "quest": "Tribal Vengeance",
+     "how": "Right-click Gemrot Skull; give Ghastly Spear to Servi for a Thawing Charm",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "gem",
+     "value": "Uncut Spirit Gem (first kill)",
+     "zone": "The Azak Bog",
+     "source": "Ignagduk",
+     "quest": "Tribal Vengeance",
+     "how": "Drops from boss",
+     "permanent": false,
+     "refs": [
+      "mx"
+     ]
+    },
+    {
+     "type": "weapon_set_passive_points",
+     "value": "+2 Weapon Set Passive Skill Points",
+     "zone": "Aggorat",
+     "source": "Sacrificial Heart at Blood Sacrifice altar",
+     "quest": null,
+     "how": "Heart drops from Vaal Goliaths (Utzaal/Aggorat); have Sacrificial Dagger in bag. Do before The Black Chambers",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "gem",
+     "value": "Uncut Skill Gem (level 11) + Artificer's Orb + 1000 Gold",
+     "zone": "The Molten Vault",
+     "source": "Mektul, the Forgemaster",
+     "quest": "Treasures of Utzaal",
+     "how": "Give Hammer of Kamasa to Oswald",
+     "permanent": false,
+     "refs": [
+      "p2db",
+      "ol"
+     ]
+    },
+    {
+     "type": "ascendancy",
+     "value": "Chimeral Inscribed Ultimatum",
+     "zone": "Ziggurat Encampment",
+     "source": null,
+     "quest": "The Trials of Chaos",
+     "how": "Take to The Temple of Chaos (off Chimeral Wetlands)",
+     "permanent": false,
+     "refs": [
+      "p2db",
+      "ol"
+     ]
+    }
+   ],
+   "town_features": [
+    {
+     "feature": "Forgemaster's Bench",
+     "quest": "Treasures of Utzaal",
+     "how": "Hand Hammer of Kamasa to Oswald",
+     "gives": "Fixed forge recipes (e.g. 3 waystones -> 1 higher). Patch notes call it Forgemaster's Workbench"
+    },
+    {
+     "feature": "Vaal Ruins / first Temple",
+     "quest": "Ancient Beacons",
+     "how": "Activate six Vaal Beacons; use the portal immediately (known bug)",
+     "gives": "Temple building"
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "region": "Islands",
+   "town": "Kingsmarch",
+   "levels": "46-53",
+   "end_level_target": 53,
+   "route_note": "Islands can be done in any order and scale 46-47+; free Matiki (Volcanic Warrens) to open Eye of Hinekora. Finish all islands before Arastas.",
+   "zones": [
+    {
+     "zone": "Isle of Kin",
+     "level": 46,
+     "optional": false
+    },
+    {
+     "zone": "Volcanic Warrens",
+     "level": 47,
+     "optional": false
+    },
+    {
+     "zone": "Eye of Hinekora",
+     "level": 46,
+     "optional": false
+    },
+    {
+     "zone": "Halls of the Dead",
+     "level": 47,
+     "optional": false
+    },
+    {
+     "zone": "Trial of the Ancestors",
+     "level": 51,
+     "optional": false
+    },
+    {
+     "zone": "Whakapanu Island",
+     "level": 46,
+     "optional": true
+    },
+    {
+     "zone": "Singing Caverns",
+     "level": 47,
+     "optional": true
+    },
+    {
+     "zone": "Kedge Bay",
+     "level": 46,
+     "optional": false
+    },
+    {
+     "zone": "Journey's End",
+     "level": 47,
+     "optional": false
+    },
+    {
+     "zone": "Abandoned Prison",
+     "level": 46,
+     "optional": true
+    },
+    {
+     "zone": "Solitary Confinement",
+     "level": 47,
+     "optional": true
+    },
+    {
+     "zone": "Shrike Island",
+     "level": 46,
+     "optional": true
+    },
+    {
+     "zone": "Arastas",
+     "level": 52,
+     "optional": false
+    },
+    {
+     "zone": "The Excavation",
+     "level": 52,
+     "optional": false
+    },
+    {
+     "zone": "Ngakanu",
+     "level": 53,
+     "optional": false
+    },
+    {
+     "zone": "Heart of the Tribe",
+     "level": 53,
+     "optional": false
+    }
+   ],
+   "bosses": [
+    {
+     "boss": "The Blind Beast",
+     "zone": "Isle of Kin",
+     "dodge_cue": "Fissure slams then detonation; wide sulphite breath",
+     "do": "Step off cracks before they blow; it speeds up below 50%.",
+     "optional": true,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Krutog, Lord of Kin",
+     "zone": "Volcanic Warrens",
+     "dodge_cue": "Stomps and sulphite vomit",
+     "do": "Flank him; leave puddles.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Great White One",
+     "zone": "Whakapanu Island",
+     "dodge_cue": "Fin circles under sand; tornadoes under 50%",
+     "do": "Keep moving off piranha pools.",
+     "optional": true,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Diamora, the Song of Death",
+     "zone": "Singing Caverns",
+     "dodge_cue": "Wide singing beam petrifies; water geysers",
+     "do": "Exit the beam at once; kill the small adds.",
+     "optional": true,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Yama The White",
+     "zone": "Halls of the Dead",
+     "dodge_cue": "Vanishes onto pillars; later clones and time stop",
+     "do": "Visit each pillar to break illusions; roll his landing. Known invisibility bug: retry.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Captain Hartlin",
+     "zone": "Journey's End",
+     "dodge_cue": "Summons a half-circle of cannons",
+     "do": "Move out of the arc before they fire.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Omniphobia, Fear Manifest",
+     "zone": "Journey's End",
+     "dodge_cue": "Delirium-style fight",
+     "do": "Keep moving, stay on open ground.",
+     "optional": false,
+     "confidence": "unverified attacks"
+    },
+    {
+     "boss": "The Prisoner",
+     "zone": "Solitary Confinement",
+     "dodge_cue": "Both fists raised = big slam; ice spike lines",
+     "do": "At 50/25/10% life fire the arena ballista.",
+     "optional": true,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Scourge of the Skies",
+     "zone": "Shrike Island",
+     "dodge_cue": "Beak slam spirals, blood mortars, tracking rain",
+     "do": "Keep walking one direction; kill the plagueling.",
+     "optional": true,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Torvian, Hand of the Saviour",
+     "zone": "Arastas",
+     "dodge_cue": "Holy telegraphs",
+     "do": "Roll marked zones.",
+     "optional": false,
+     "confidence": "unverified attacks"
+    },
+    {
+     "boss": "Benedictus, First Herald of Utopia",
+     "zone": "The Excavation",
+     "dodge_cue": "Marked zones",
+     "do": "Roll marked zones, clear adds.",
+     "optional": false,
+     "confidence": "unverified attacks"
+    },
+    {
+     "boss": "Tavakai, the Chieftain",
+     "zone": "Heart of the Tribe",
+     "dodge_cue": "Jade waves, leap slams, hook toss; phase 2 boulders and crystal bursts",
+     "do": "Stay out of slam circles; move off jade before it explodes.",
+     "optional": false,
+     "confidence": "guide"
+    }
+   ],
+   "rewards": [
+    {
+     "type": "weapon_set_passive_points",
+     "value": "+2 Weapon Set Passive Skill Points",
+     "zone": "Journey's End",
+     "source": "Omniphobia, Fear Manifest",
+     "quest": "Dark Mists",
+     "how": "Kill Captain Hartlin, craft Verisium Spikes with Dannig, free Freya, kill Omniphobia, talk to Tujen (Mist-shrouded Tome)",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "weapon_set_passive_points",
+     "value": "+2 Weapon Set Passive Skill Points",
+     "zone": "Halls of the Dead",
+     "source": "Yama The White",
+     "quest": "Trial of the Ancestors",
+     "how": "Take Silver Coin to Navali for Tattoo of Hinekora",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "attribute_or_res",
+     "value": "+5 Dexterity OR +5% to Lightning Resistance",
+     "zone": "Halls of the Dead",
+     "source": "Tawhoa's Test",
+     "quest": "Tawhoa's Test",
+     "how": "Turn tattoo in",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ],
+     "pick": "+5% Lightning Resistance",
+     "why": "lightning is the hardest res for the next boss (Lumerius)"
+    },
+    {
+     "type": "attribute_or_res",
+     "value": "+5 Intelligence OR +5% to Cold Resistance",
+     "zone": "Halls of the Dead",
+     "source": "Tasalio's Test",
+     "quest": "Tasalio's Test",
+     "how": "Turn tattoo in",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ],
+     "pick": "+5% Cold Resistance",
+     "why": "take +5 Int instead only if short on a gem/gear requirement"
+    },
+    {
+     "type": "attribute_or_res",
+     "value": "+5 Strength OR +5% to Fire Resistance",
+     "zone": "Halls of the Dead",
+     "source": "Ngamahu's Test",
+     "quest": "Ngamahu's Test",
+     "how": "Turn tattoo in",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ],
+     "pick": "+5% Fire Resistance",
+     "why": "gear resistance saved"
+    },
+    {
+     "type": "mana",
+     "value": "5% increased maximum Mana",
+     "zone": "Eye of Hinekora",
+     "source": "Navali's Rest",
+     "quest": null,
+     "how": "Pay respects (not the Navali at act end)",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "atlas"
+     ]
+    },
+    {
+     "type": "choice_buff",
+     "value": "Kaom's Lesson OR Rakiata's Lesson",
+     "zone": "Whakapanu Island",
+     "source": "Great White One (Shark Fin) -> Kaimana",
+     "quest": "Tribal Medicine",
+     "how": "Hand fin to Kaimana",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "atlas"
+     ],
+     "pick": "Kaom's Lesson (30% increased Armour, Evasion and Energy Shield)",
+     "why": "scales the Energy Shield on your gear"
+    },
+    {
+     "type": "choice_buff",
+     "value": "30% increased Life OR Mana Recovery from Flasks",
+     "zone": "Abandoned Prison",
+     "source": "Goddess of Justice statue",
+     "quest": null,
+     "how": "Use statue (locked chapel, key in prison); swappable",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol"
+     ],
+     "pick": "Life Recovery",
+     "why": "squishy caster; swap to mana if starved",
+     "note": "Disagreement: poe2db quest data says Solitary Confinement, guides say Abandoned Prison"
+    },
+    {
+     "type": "lightning_res",
+     "value": "+10% to Lightning Resistance",
+     "zone": "Isle of Kin",
+     "source": "The Blind Beast",
+     "quest": "The Blind Beast",
+     "how": "Drink Sulphite Potion (+level 12 Uncut Skill Gem)",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol"
+     ],
+     "note": "Disagreement: gameclubz/atlas/maxroll totals omit this +10%; poe2db item text confirms it"
+    },
+    {
+     "type": "gem",
+     "value": "Uncut Skill Gem (level 13) + 7500 Gold",
+     "zone": "Journey's End",
+     "source": null,
+     "quest": "Dark Mists",
+     "how": "Quest reward",
+     "permanent": false,
+     "refs": [
+      "p2db"
+     ]
+    },
+    {
+     "type": "gem",
+     "value": "Uncut Skill Gem (level 12)",
+     "zone": "Islands",
+     "source": null,
+     "quest": "Shrike Island / Whakapanu Island / Abandoned Prison",
+     "how": "Island quest rewards",
+     "permanent": false,
+     "refs": [
+      "p2db"
+     ]
+    }
+   ],
+   "town_features": [
+    {
+     "feature": "Currency Exchange and trading (Ange)",
+     "quest": null,
+     "how": "Town NPC",
+     "gives": "Async trade, hideouts, currency exchange"
+    },
+    {
+     "feature": "Runesmithing / Verisium Anvil",
+     "quest": "The Runeseeker",
+     "how": "4 Torn Map Pieces -> Plunder's Point -> Farrow",
+     "gives": "Verisium x300, reforge armour into Runeforged"
+    },
+    {
+     "feature": "Greater Rune",
+     "quest": "Greater Blank Runes",
+     "how": "Blank from The Blind Beast",
+     "gives": "Pick one Greater Rune: take Desert (fire res) unless lower elsewhere"
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "region": "Oriath",
+   "town": "The Hideaway",
+   "levels": "54-60",
+   "end_level_target": 61,
+   "zones": [
+    {
+     "zone": "Oriath Harbour",
+     "level": 54,
+     "optional": false
+    },
+    {
+     "zone": "Slums of Theopolis",
+     "level": 54,
+     "optional": false
+    },
+    {
+     "zone": "The Cisterns",
+     "level": 55,
+     "optional": false,
+     "note": "Do the Waterwheel: +5% life"
+    },
+    {
+     "zone": "Plaza of Patrons",
+     "level": 55,
+     "optional": false
+    },
+    {
+     "zone": "The Grand Arena",
+     "level": 56,
+     "optional": true,
+     "note": "2 points"
+    },
+    {
+     "zone": "Eternal Pantheon",
+     "level": 56,
+     "optional": false
+    },
+    {
+     "zone": "The Hallowed Tombs",
+     "level": 56,
+     "optional": false
+    },
+    {
+     "zone": "Blighted Crypt",
+     "level": 58,
+     "optional": true,
+     "note": "+40 Spirit"
+    },
+    {
+     "zone": "Gardens of Cecilia",
+     "level": 57,
+     "optional": false
+    },
+    {
+     "zone": "Fallen Estates",
+     "level": 57,
+     "optional": false
+    },
+    {
+     "zone": "Estate of the High Templar",
+     "level": 58,
+     "optional": false
+    },
+    {
+     "zone": "The Undercroft",
+     "level": 58,
+     "optional": false
+    },
+    {
+     "zone": "Den of Pleasure",
+     "level": 59,
+     "optional": true,
+     "note": "2 points"
+    },
+    {
+     "zone": "Cradle of the Nine",
+     "level": 59,
+     "optional": false
+    },
+    {
+     "zone": "The Procession Hall",
+     "level": 59,
+     "optional": false
+    },
+    {
+     "zone": "Noble Terraces",
+     "level": 60,
+     "optional": false
+    },
+    {
+     "zone": "Square of the Saviour",
+     "level": 60,
+     "optional": false
+    }
+   ],
+   "bosses": [
+    {
+     "boss": "Odyg, the Watch Sergeant",
+     "zone": "Oriath Harbour",
+     "dodge_cue": "Lowers shield to charge; leaves fire",
+     "do": "Dodge to one side, mind the burning trail.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Ursea, Matron of the Slumborn",
+     "zone": "Slums of Theopolis",
+     "dodge_cue": "Forward vomit, rolling slam",
+     "do": "Fight from her flank.",
+     "optional": false,
+     "confidence": "sources differ on which boss vomits"
+    },
+    {
+     "boss": "The Vermin Lord",
+     "zone": "The Cisterns",
+     "dodge_cue": "Rolls, slams, filth balls",
+     "do": "Stay to the side; leave splats.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "The Profane Colossus",
+     "zone": "Plaza of Patrons",
+     "dodge_cue": "Five-hit combo, goop eruptions, skull barrage",
+     "do": "Back out, use pillars. Has 45% cold res.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Thrax, Cyclops of Trarthus",
+     "zone": "The Grand Arena",
+     "dodge_cue": "Spins ball-and-chain, winds up a throw",
+     "do": "Leave spin range; roll sideways on the throw.",
+     "optional": true,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Phanos, Last Disciple of Auria",
+     "zone": "Eternal Pantheon",
+     "dodge_cue": "Beams and arena-wide dodging",
+     "do": "Stay out of the beam path. 90% fire res: lean on minions, curse, patience.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Caelus, Blighted Knight",
+     "zone": "The Hallowed Tombs",
+     "dodge_cue": "Sword slams, lightning cleave, sword recall",
+     "do": "Never stand between him and his dropped swords.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Heart of the Blight",
+     "zone": "Blighted Crypt",
+     "dodge_cue": "Waves of adds, then Blighted Revulsion",
+     "do": "Ideal for your AoE; keep a wall at your back.",
+     "optional": true,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Armando, the Showman",
+     "zone": "Den of Pleasure",
+     "dodge_cue": "Smoke puffs, clones, spotlight",
+     "do": "Keep moving when spotlit. 45% fire res.",
+     "optional": true,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Siro, the Tortured Beast",
+     "zone": "Estate of the High Templar",
+     "dodge_cue": "War cry then heavy physical; whirling blade",
+     "do": "Dodge sideways; don't follow his trail.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Paulius, Protector of the Nine",
+     "zone": "Cradle of the Nine",
+     "dodge_cue": "Mace leap-slam, shield throw; barrier slam",
+     "do": "Back off early or you get boxed in.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Nero, Pontifex of Utopia",
+     "zone": "The Procession Hall",
+     "dodge_cue": "Rune teleports, sliced floor, vacuum orb",
+     "do": "Stand between slices; leave the orb before it bursts.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Magnus, Gavel of the Saviour",
+     "zone": "Noble Terraces",
+     "dodge_cue": "Falling mace shadow, thrown shield",
+     "do": "Watch the shadow; fire works (cold boss).",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Lumerius, the Saviour",
+     "zone": "Square of the Saviour",
+     "dodge_cue": "P1: golden rings (step out before 3rd), leap marks. P2: lightning beams, immune laser/fire phase, charged beam after 'or die'",
+     "do": "Near cap lightning+fire res. Roll THROUGH lasers; roll late on the charged beam. Holding minions out means damage continues while you dodge.",
+     "optional": false,
+     "confidence": "guide"
+    }
+   ],
+   "rewards": [
+    {
+     "type": "life",
+     "value": "5% increased maximum Life",
+     "zone": "The Cisterns",
+     "source": "Roach Nests on the Waterwheel",
+     "quest": "Restoring the Supply",
+     "how": "Talk to Elwynian, destroy nests, drink Mysterious Vial",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "weapon_set_passive_points",
+     "value": "+2 Weapon Set Passive Skill Points",
+     "zone": "The Grand Arena",
+     "source": "Thrax, Cyclops of Trarthus",
+     "quest": "Dear Veronica",
+     "how": "Summon Cedrus, kill Thrax, return Veronica",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "spirit",
+     "value": "+40 to Spirit",
+     "zone": "Blighted Crypt",
+     "source": "Blighted Revulsion",
+     "quest": "The Blighted",
+     "how": "Break the Heart of the Blight, right-click Gemcrust Skull; turn in for level 14 gem",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "weapon_set_passive_points",
+     "value": "+2 Weapon Set Passive Skill Points",
+     "zone": "Den of Pleasure",
+     "source": "Armando, the Showman",
+     "quest": "Pleasure and Pain",
+     "how": "Enter from Fallen Estates or The Undercroft; also 5 Rogue's Markers",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "gem",
+     "value": "Uncut Skill Gem (level 14)",
+     "zone": "The Hideaway",
+     "source": "Elwynian",
+     "quest": "The Blighted",
+     "how": "Turn-in",
+     "permanent": false,
+     "refs": [
+      "p2db"
+     ]
+    }
+   ],
+   "town_features": [
+    {
+     "feature": "Missed side zones",
+     "quest": "The Rat Eater",
+     "how": "Deranged Man (Rafe) in the Makeshift Prison, The Undercroft",
+     "gives": "Leads to Blighted Crypt and Den of Pleasure"
+    }
+   ]
+  },
+  {
+   "act": 6,
+   "region": "Dreams of the Beast",
+   "town": "All That Remains",
+   "levels": "61-64",
+   "end_level_target": 64,
+   "zones": [
+    {
+     "zone": "Corrupted Expanse",
+     "level": 61,
+     "optional": false
+    },
+    {
+     "zone": "Asala's Dream",
+     "level": 61,
+     "optional": false
+    },
+    {
+     "zone": "Doryani's Dream",
+     "level": 61,
+     "optional": false
+    },
+    {
+     "zone": "Tavakai's Dream",
+     "level": 61,
+     "optional": false
+    },
+    {
+     "zone": "Oriana's Dream",
+     "level": 63,
+     "optional": false
+    },
+    {
+     "zone": "Domain of the Beast",
+     "level": 64,
+     "optional": false
+    },
+    {
+     "zone": "Nexus of Nightmare",
+     "level": 64,
+     "optional": false
+    },
+    {
+     "zone": "The Ziggurat Refuge",
+     "level": 65,
+     "optional": false
+    }
+   ],
+   "bosses": [
+    {
+     "boss": "Asala, the Divine Sekhema",
+     "zone": "Asala's Dream",
+     "dodge_cue": "Ice walls explode; sniper shot ends combo",
+     "do": "Get away from walls; save roll for the shot.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Doryani, the Prodigium",
+     "zone": "Doryani's Dream",
+     "dodge_cue": "Spinning laser; two-ring chest blast",
+     "do": "Roll through laser; out of inner ring then back in. Lightning res.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Tavakai, the Ngakuramakoi",
+     "zone": "Tavakai's Dream",
+     "dodge_cue": "Jade stomps, leap then earthquake",
+     "do": "Wait out the quake; move off jade.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "Oriana, the Fractured",
+     "zone": "Oriana's Dream",
+     "dodge_cue": "Swords out of portals; flying glass",
+     "do": "Keep strafing; roll World Splitter.",
+     "optional": false,
+     "confidence": "guide"
+    },
+    {
+     "boss": "The Beast",
+     "zone": "Nexus of Nightmare",
+     "dodge_cue": "3 forms: retreat beam, rectangle blasts; bone spikes; heart beam",
+     "do": "Mostly physical, P2 elemental. Leave lines early. Kill summons. If melee minions idle (reported bug) lean on spells and ranged minions.",
+     "optional": false,
+     "confidence": "guide"
+    }
+   ],
+   "rewards": [
+    {
+     "type": "weapon_set_passive_points",
+     "value": "+2 Weapon Set Passive Skill Points",
+     "zone": "Oriana's Dream",
+     "source": "Oriana, the Fractured",
+     "quest": "The Edge of Oblivion",
+     "how": "Wait ~30s for the book before leaving",
+     "permanent": true,
+     "refs": [
+      "p2db",
+      "ol",
+      "mx"
+     ]
+    },
+    {
+     "type": "weapon_set_passive_points",
+     "value": "+2 Weapon Set Passive Skill Points",
+     "zone": "Nexus of Nightmare / The Ziggurat Refuge",
+     "source": "The Beast / Doryani",
+     "quest": "The Edge of Oblivion",
+     "how": "Check bag after kill, then talk to Doryani",
+     "permanent": true,
+     "refs": [
+      "ol",
+      "atlas",
+      "mx"
+     ],
+     "note": "Disagreement: ol says the book drops with the kill; gameclubz/atlas/maxroll say Doryani hands it over in The Ziggurat Refuge. Do both checks."
+    }
+   ],
+   "town_features": []
+  }
+ ],
+ "ascendancy": {
+  "total_points": 8,
+  "per_ascension": 2,
+  "refs": [
+   "ol"
+  ],
+  "trials": [
+   {
+    "ascension": 1,
+    "points": 2,
+    "opens": "Act 2: Balbala's Barya from Balbala, the Traitor",
+    "trial": "Trial of the Sekhemas, area 22, 1 floor"
+   },
+   {
+    "ascension": 2,
+    "points": 4,
+    "opens": "Act 3: quest The Trials of Chaos",
+    "trial": "Chimeral Inscribed Ultimatum (area 38, 4 trials) at The Temple of Chaos, or a 2-floor Djinn Barya"
+   },
+   {
+    "ascension": 3,
+    "points": 6,
+    "opens": "Endgame",
+    "trial": "3-floor Djinn Barya (about level 60) or 10-trial Inscribed Ultimatum (about level 75)"
+   },
+   {
+    "ascension": 4,
+    "points": 8,
+    "opens": "Endgame",
+    "trial": "4-floor Djinn Barya or the Trialmaster"
+   }
+  ],
+  "note": "'points' is the running total"
+ },
+ "general_town": [
+  {
+   "feature": "Free identify",
+   "how": "Ctrl-click the Hooded One"
+  },
+  {
+   "feature": "Reshape gems",
+   "how": "The Hooded One turns a skill/support gem back into an uncut gem for gold (new in 1.0; unlock timing unverified; socket upgrades are probably lost)"
+  },
+  {
+   "feature": "Track missed rewards",
+   "how": "Passive skill screen ring around class art; /passives in chat"
+  },
+  {
+   "feature": "Amulet instilling",
+   "how": "Endgame only (Withered Willow)"
+  }
+ ],
+ "endgame": {
+  "start": [
+   "After The Beast go to The Ziggurat Refuge, talk to Doryani, use the Book of Specialisation, take the free Waystone and put it in the Map Device (quest Legacy of the Precursors).",
+   "Waystones tier 1-16 = area level 65-80; map bosses are the reliable source of higher tiers.",
+   "Complete the nearest Precursor Tower and activate the Precursor Beacon, then follow Doryani's quest log toward the Ancient Gateway and Fortress.",
+   "Core Atlas tree needs 75 points, from icon Fortress maps and quests.",
+   "Elemental resistance penalty becomes -60%: re-cap before pushing tiers."
+  ],
+  "conquerors_troops": "In the Conquerors of Wraeclast league you pick a faction (Ezomyte, Maraketh or Karui), build a stronghold with Varric and recruit troops. You can give troops and Waystones to commanders who clear Atlas maps in real time and bring rewards back. Finishing the league storyline opens the faction castle war.",
+  "refs": [
+   "ol",
+   "pn"
+  ]
+ }
+}

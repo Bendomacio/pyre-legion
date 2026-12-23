@@ -1,0 +1,1848 @@
+{
+ "version": "1.0.0c",
+ "scoring": {
+  "per_mod": "weight * tierFactor, tierFactor: value>=perfect 1.0, >=great 0.8, >=good 0.6, >=early 0.35, else 0.2",
+  "hybrid_note": "hybrid mods print as two lines; score each line"
+ },
+ "clipboard_format": {
+  "source": "PoB src/Classes/Item.lua ParseRaw and spec/System/TestItemParse_spec.lua",
+  "layout": [
+   "Item Class: <class>",
+   "Rarity: Normal|Magic|Rare|Unique",
+   "<name>   (Rare/Unique: name line then base line; Magic/Normal: one line)",
+   "<base>",
+   "--------",
+   "<defence/weapon stats, may end (augmented)>",
+   "--------",
+   "Requires: Level #, # Int   (may contain (unmet)/(augmented))",
+   "--------",
+   "Sockets: S S",
+   "--------",
+   "Item Level: #",
+   "--------",
+   "<rune lines> (rune)",
+   "--------",
+   "<implicits> (implicit)  /  Grants Skill: Level # <name>",
+   "--------",
+   "<explicit mods>",
+   "--------",
+   "Corrupted / Sanctified (optional)"
+  ],
+  "strip_suffixes": [
+   "(implicit)",
+   "(rune)",
+   "(augmented)",
+   "(desecrated)",
+   "(fractured)",
+   "(crafted)",
+   "(enchant)",
+   " — Unscalable Value"
+  ],
+  "advanced_copy": "Ctrl+Alt+C adds lines like { Prefix Modifier \"name\" (Tier: n) — Tags }; ignore lines starting with {. Values may show a range after the number, e.g. +18(17-20): remove the bracket before matching.",
+  "unverified": [
+   "Exact Item Class strings for Staves, Foci, Helmets, Boots, Amulets, Charms, Flasks are not in the PoB tests; match leniently",
+   "Advanced-copy range format is from parser behaviour, not an in-game capture",
+   "Sample section order for Sockets/rune lines follows PoB fixtures"
+  ]
+ },
+ "implicit_note": "Ring/amulet base implicits (e.g. +#% to Fire Resistance) use the same patterns with suffix (implicit) and should be counted.",
+ "resistance_bonus": "Add value for resistances the character is missing; zero weight once all three are capped (suggestion).",
+ "slots": {
+  "wand": {
+   "item_class": "Wands",
+   "mods": [
+    {
+     "pattern": "+# to Level of all Fire Spell Skills",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Level\\ of\\ all\\ Fire\\ Spell\\ Skills$",
+     "weight": 10,
+     "early": 1,
+     "good": 2,
+     "great": 3,
+     "perfect": 4,
+     "max_roll": 4,
+     "perfect_ilvl": 75
+    },
+    {
+     "pattern": "+# to Level of all Spell Skills",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Level\\ of\\ all\\ Spell\\ Skills$",
+     "weight": 9,
+     "early": 1,
+     "good": 2,
+     "great": 3,
+     "perfect": 3,
+     "max_roll": 3,
+     "perfect_ilvl": 60
+    },
+    {
+     "pattern": "#% more Spell Damage",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ more\\ Spell\\ Damage$",
+     "weight": 9,
+     "early": 27,
+     "good": 32,
+     "great": 42,
+     "perfect": 52,
+     "max_roll": 57,
+     "perfect_ilvl": 80
+    },
+    {
+     "pattern": "Gain #% of Damage as Extra Fire Damage",
+     "regex": "^Gain\\ (\\d+(?:\\.\\d+)?)%\\ of\\ Damage\\ as\\ Extra\\ Fire\\ Damage$",
+     "weight": 9,
+     "early": 16,
+     "good": 19,
+     "great": 25,
+     "perfect": 28,
+     "max_roll": 30,
+     "perfect_ilvl": 80
+    },
+    {
+     "pattern": "+# to maximum Mana",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Mana$",
+     "weight": 8,
+     "early": 21,
+     "good": 29,
+     "great": 38,
+     "perfect": 42,
+     "max_roll": 45,
+     "perfect_ilvl": 80
+    },
+    {
+     "pattern": "#% increased Cast Speed",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Cast\\ Speed$",
+     "weight": 7,
+     "early": 13,
+     "good": 19,
+     "great": 22,
+     "perfect": 28,
+     "max_roll": 30,
+     "perfect_ilvl": 80
+    },
+    {
+     "pattern": "#% increased Flammability Magnitude",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Flammability\\ Magnitude$",
+     "weight": 5,
+     "early": 51,
+     "good": 71,
+     "great": 81,
+     "perfect": 91,
+     "max_roll": 100,
+     "perfect_ilvl": 75
+    },
+    {
+     "pattern": "#% chance for Spell Skills to fire # additional Projectiles",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ chance\\ for\\ Spell\\ Skills\\ to\\ fire\\ (\\d+(?:\\.\\d+)?)\\ additional\\ Projectiles$",
+     "weight": 5,
+     "early": 10,
+     "good": 10,
+     "great": 10,
+     "perfect": 16,
+     "max_roll": 20,
+     "perfect_ilvl": 78
+    },
+    {
+     "pattern": "#% increased Critical Hit Chance for Spells",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Critical\\ Hit\\ Chance\\ for\\ Spells$",
+     "weight": 4,
+     "early": 27,
+     "good": 47,
+     "great": 54,
+     "perfect": 60,
+     "max_roll": 73,
+     "perfect_ilvl": 76
+    },
+    {
+     "pattern": "#% increased Mana Regeneration Rate",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Mana\\ Regeneration\\ Rate$",
+     "weight": 4,
+     "early": 10,
+     "good": 40,
+     "great": 50,
+     "perfect": 60,
+     "max_roll": 69,
+     "perfect_ilvl": 79
+    },
+    {
+     "pattern": "#% increased Exposure Effect",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Exposure\\ Effect$",
+     "weight": 3,
+     "early": 25,
+     "good": 25,
+     "great": 25,
+     "perfect": 41,
+     "max_roll": 55,
+     "perfect_ilvl": 70
+    }
+   ]
+  },
+  "staff": {
+   "item_class": "Staves",
+   "mods": [
+    {
+     "pattern": "+# to Level of all Fire Spell Skills",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Level\\ of\\ all\\ Fire\\ Spell\\ Skills$",
+     "weight": 10,
+     "early": 1,
+     "good": 3,
+     "great": 4,
+     "perfect": 5,
+     "max_roll": 5,
+     "perfect_ilvl": 78
+    },
+    {
+     "pattern": "#% more Spell Damage",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ more\\ Spell\\ Damage$",
+     "weight": 10,
+     "early": 44,
+     "good": 51,
+     "great": 67,
+     "perfect": 88,
+     "max_roll": 99,
+     "perfect_ilvl": 80
+    },
+    {
+     "pattern": "+# to Level of all Spell Skills",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Level\\ of\\ all\\ Spell\\ Skills$",
+     "weight": 9,
+     "early": 1,
+     "good": 2,
+     "great": 3,
+     "perfect": 4,
+     "max_roll": 4,
+     "perfect_ilvl": 78
+    },
+    {
+     "pattern": "+# to maximum Mana",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Mana$",
+     "weight": 9,
+     "early": 41,
+     "good": 57,
+     "great": 75,
+     "perfect": 83,
+     "max_roll": 90,
+     "perfect_ilvl": 79
+    },
+    {
+     "pattern": "Gain #% of Damage as Extra Fire Damage",
+     "regex": "^Gain\\ (\\d+(?:\\.\\d+)?)%\\ of\\ Damage\\ as\\ Extra\\ Fire\\ Damage$",
+     "weight": 9,
+     "early": 31,
+     "good": 37,
+     "great": 49,
+     "perfect": 55,
+     "max_roll": 60,
+     "perfect_ilvl": 80
+    },
+    {
+     "pattern": "#% increased Cast Speed",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Cast\\ Speed$",
+     "weight": 8,
+     "early": 19,
+     "good": 29,
+     "great": 34,
+     "perfect": 43,
+     "max_roll": 48,
+     "perfect_ilvl": 80
+    },
+    {
+     "pattern": "#% increased Flammability Magnitude",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Flammability\\ Magnitude$",
+     "weight": 5,
+     "early": 51,
+     "good": 71,
+     "great": 81,
+     "perfect": 91,
+     "max_roll": 100,
+     "perfect_ilvl": 75
+    },
+    {
+     "pattern": "#% chance for Spell Skills to fire # additional Projectiles",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ chance\\ for\\ Spell\\ Skills\\ to\\ fire\\ (\\d+(?:\\.\\d+)?)\\ additional\\ Projectiles$",
+     "weight": 5,
+     "early": 10,
+     "good": 10,
+     "great": 10,
+     "perfect": 16,
+     "max_roll": 20,
+     "perfect_ilvl": 78
+    }
+   ]
+  },
+  "sceptre": {
+   "item_class": "Sceptres",
+   "mods": [
+    {
+     "pattern": "#% increased Spirit",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Spirit$",
+     "weight": 10,
+     "early": 33,
+     "good": 39,
+     "great": 51,
+     "perfect": 61,
+     "max_roll": 65,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+# to Level of all Minion Skills",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Level\\ of\\ all\\ Minion\\ Skills$",
+     "weight": 10,
+     "early": 1,
+     "good": 2,
+     "great": 3,
+     "perfect": 4,
+     "max_roll": 4,
+     "perfect_ilvl": 78
+    },
+    {
+     "pattern": "+# to maximum Mana",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Mana$",
+     "weight": 9,
+     "early": 21,
+     "good": 29,
+     "great": 38,
+     "perfect": 42,
+     "max_roll": 45,
+     "perfect_ilvl": 70
+    },
+    {
+     "pattern": "Allies in your Presence deal #% increased Damage",
+     "regex": "^Allies\\ in\\ your\\ Presence\\ deal\\ (\\d+(?:\\.\\d+)?)%\\ increased\\ Damage$",
+     "weight": 7,
+     "early": 45,
+     "good": 55,
+     "great": 75,
+     "perfect": 105,
+     "max_roll": 119,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "Allies in your Presence have #% increased Cast Speed",
+     "regex": "^Allies\\ in\\ your\\ Presence\\ have\\ (\\d+(?:\\.\\d+)?)%\\ increased\\ Cast\\ Speed$",
+     "weight": 6,
+     "early": 5,
+     "good": 13,
+     "great": 17,
+     "perfect": 17,
+     "max_roll": 20,
+     "perfect_ilvl": 56
+    },
+    {
+     "pattern": "Minions have #% increased maximum Life",
+     "regex": "^Minions\\ have\\ (\\d+(?:\\.\\d+)?)%\\ increased\\ maximum\\ Life$",
+     "weight": 5,
+     "early": 26,
+     "good": 31,
+     "great": 41,
+     "perfect": 46,
+     "max_roll": 50,
+     "perfect_ilvl": 80
+    },
+    {
+     "pattern": "Allies in your Presence have +#% to all Elemental Resistances",
+     "regex": "^Allies\\ in\\ your\\ Presence\\ have\\ \\+(\\d+(?:\\.\\d+)?)%\\ to\\ all\\ Elemental\\ Resistances$",
+     "weight": 4,
+     "early": 3,
+     "good": 9,
+     "great": 12,
+     "perfect": 17,
+     "max_roll": 18,
+     "perfect_ilvl": 80
+    },
+    {
+     "pattern": "Allies in your Presence Regenerate # Life per second",
+     "regex": "^Allies\\ in\\ your\\ Presence\\ Regenerate\\ (\\d+(?:\\.\\d+)?)\\ Life\\ per\\ second$",
+     "weight": 3,
+     "early": 3.1,
+     "good": 9.1,
+     "great": 18.1,
+     "perfect": 29.1,
+     "max_roll": 33,
+     "perfect_ilvl": 75
+    },
+    {
+     "pattern": "Allies in your Presence deal # to # added Attack Fire Damage",
+     "regex": "^Allies\\ in\\ your\\ Presence\\ deal\\ (\\d+(?:\\.\\d+)?)\\ to\\ (\\d+(?:\\.\\d+)?)\\ added\\ Attack\\ Fire\\ Damage$",
+     "weight": 2,
+     "early": 6,
+     "good": 9,
+     "great": 20,
+     "perfect": 25,
+     "max_roll": 29,
+     "perfect_ilvl": 75
+    },
+    {
+     "pattern": "#% increased Presence Area of Effect",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Presence\\ Area\\ of\\ Effect$",
+     "weight": 2,
+     "early": 36,
+     "good": 46,
+     "great": 56,
+     "perfect": 66,
+     "max_roll": 80,
+     "perfect_ilvl": 72
+    }
+   ]
+  },
+  "focus": {
+   "item_class": "Foci",
+   "mods": [
+    {
+     "pattern": "+# to Level of all Spell Skills",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Level\\ of\\ all\\ Spell\\ Skills$",
+     "weight": 9,
+     "early": 1,
+     "good": 1,
+     "great": 1,
+     "perfect": 1,
+     "max_roll": 1,
+     "perfect_ilvl": 33
+    },
+    {
+     "pattern": "#% more Spell Damage",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ more\\ Spell\\ Damage$",
+     "weight": 8,
+     "early": 13,
+     "good": 18,
+     "great": 20,
+     "perfect": 20,
+     "max_roll": 21,
+     "perfect_ilvl": 55
+    },
+    {
+     "pattern": "+# to maximum Energy Shield",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Energy\\ Shield$",
+     "weight": 7,
+     "early": 25,
+     "good": 36,
+     "great": 74,
+     "perfect": 81,
+     "max_roll": 90,
+     "perfect_ilvl": 70
+    },
+    {
+     "pattern": "#% increased Cast Speed",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Cast\\ Speed$",
+     "weight": 7,
+     "early": 13,
+     "good": 19,
+     "great": 22,
+     "perfect": 25,
+     "max_roll": 27,
+     "perfect_ilvl": 70
+    },
+    {
+     "pattern": "+#% to Fire Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Fire\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Cold Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Cold\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Lightning Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Lightning\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "#% increased Energy Shield",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Energy\\ Shield$",
+     "weight": 6,
+     "early": 27,
+     "good": 43,
+     "great": 92,
+     "perfect": 92,
+     "max_roll": 100,
+     "perfect_ilvl": 65
+    },
+    {
+     "pattern": "#% increased Critical Hit Chance for Spells",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Critical\\ Hit\\ Chance\\ for\\ Spells$",
+     "weight": 4,
+     "early": 27,
+     "good": 47,
+     "great": 54,
+     "perfect": 54,
+     "max_roll": 59,
+     "perfect_ilvl": 59
+    },
+    {
+     "pattern": "+# to maximum Mana",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Mana$",
+     "weight": 4,
+     "early": 25,
+     "good": 65,
+     "great": 125,
+     "perfect": 150,
+     "max_roll": 164,
+     "perfect_ilvl": 70
+    },
+    {
+     "pattern": "+#% to Chaos Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Chaos\\ Resistance$",
+     "weight": 4,
+     "early": 4,
+     "good": 12,
+     "great": 16,
+     "perfect": 24,
+     "max_roll": 27,
+     "perfect_ilvl": 81
+    }
+   ]
+  },
+  "shield": {
+   "item_class": "Shields",
+   "mods": [
+    {
+     "pattern": "+# to maximum Life",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Life$",
+     "weight": 9,
+     "early": 30,
+     "good": 80,
+     "great": 160,
+     "perfect": 180,
+     "max_roll": 199,
+     "perfect_ilvl": 70
+    },
+    {
+     "pattern": "+#% to all Elemental Resistances",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ all\\ Elemental\\ Resistances$",
+     "weight": 8,
+     "early": 3,
+     "good": 9,
+     "great": 12,
+     "perfect": 17,
+     "max_roll": 18,
+     "perfect_ilvl": 80
+    },
+    {
+     "pattern": "+#% to Fire Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Fire\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Cold Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Cold\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Lightning Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Lightning\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "#% increased Armour and Energy Shield",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Armour\\ and\\ Energy\\ Shield$",
+     "weight": 6,
+     "early": 27,
+     "good": 43,
+     "great": 92,
+     "perfect": 101,
+     "max_roll": 110,
+     "perfect_ilvl": 75
+    },
+    {
+     "pattern": "+#% to Maximum Fire Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Maximum\\ Fire\\ Resistance$",
+     "weight": 5,
+     "early": 1,
+     "good": 1,
+     "great": 1,
+     "perfect": 3,
+     "max_roll": 3,
+     "perfect_ilvl": 81
+    },
+    {
+     "pattern": "#% increased Block chance",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Block\\ chance$",
+     "weight": 4,
+     "early": 15,
+     "good": 20,
+     "great": 25,
+     "perfect": 25,
+     "max_roll": 30,
+     "perfect_ilvl": 65
+    },
+    {
+     "pattern": "+#% to Chaos Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Chaos\\ Resistance$",
+     "weight": 4,
+     "early": 4,
+     "good": 12,
+     "great": 16,
+     "perfect": 24,
+     "max_roll": 27,
+     "perfect_ilvl": 81
+    }
+   ]
+  },
+  "helmet": {
+   "item_class": "Helmets",
+   "mods": [
+    {
+     "pattern": "+# to maximum Life",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Life$",
+     "weight": 10,
+     "early": 30,
+     "good": 80,
+     "great": 160,
+     "perfect": 160,
+     "max_roll": 179,
+     "perfect_ilvl": 65
+    },
+    {
+     "pattern": "+# to Level of all Minion Skills",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Level\\ of\\ all\\ Minion\\ Skills$",
+     "weight": 9,
+     "early": 1,
+     "good": 2,
+     "great": 2,
+     "perfect": 2,
+     "max_roll": 2,
+     "perfect_ilvl": 41
+    },
+    {
+     "pattern": "+# to maximum Energy Shield",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Energy\\ Shield$",
+     "weight": 7,
+     "early": 25,
+     "good": 36,
+     "great": 61,
+     "perfect": 61,
+     "max_roll": 73,
+     "perfect_ilvl": 60
+    },
+    {
+     "pattern": "#% increased Energy Shield",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Energy\\ Shield$",
+     "weight": 7,
+     "early": 14,
+     "good": 21,
+     "great": 33,
+     "perfect": 39,
+     "max_roll": 42,
+     "perfect_ilvl": 78
+    },
+    {
+     "pattern": "+#% to Fire Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Fire\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Cold Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Cold\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Lightning Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Lightning\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Chaos Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Chaos\\ Resistance$",
+     "weight": 4,
+     "early": 4,
+     "good": 12,
+     "great": 16,
+     "perfect": 24,
+     "max_roll": 27,
+     "perfect_ilvl": 81
+    },
+    {
+     "pattern": "+# to Intelligence",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Intelligence$",
+     "weight": 3,
+     "early": 9,
+     "good": 21,
+     "great": 25,
+     "perfect": 34,
+     "max_roll": 36,
+     "perfect_ilvl": 81
+    },
+    {
+     "pattern": "+# to maximum Mana",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Mana$",
+     "weight": 3,
+     "early": 25,
+     "good": 65,
+     "great": 125,
+     "perfect": 125,
+     "max_roll": 149,
+     "perfect_ilvl": 65
+    }
+   ]
+  },
+  "body": {
+   "item_class": "Body Armours",
+   "mods": [
+    {
+     "pattern": "+# to maximum Life",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Life$",
+     "weight": 10,
+     "early": 30,
+     "good": 80,
+     "great": 160,
+     "perfect": 225,
+     "max_roll": 250,
+     "perfect_ilvl": 80
+    },
+    {
+     "pattern": "+# to Spirit",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Spirit$",
+     "weight": 10,
+     "early": 30,
+     "good": 38,
+     "great": 54,
+     "perfect": 57,
+     "max_roll": 61,
+     "perfect_ilvl": 78
+    },
+    {
+     "pattern": "#% increased Energy Shield",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Energy\\ Shield$",
+     "weight": 8,
+     "early": 14,
+     "good": 21,
+     "great": 33,
+     "perfect": 39,
+     "max_roll": 42,
+     "perfect_ilvl": 78
+    },
+    {
+     "pattern": "+# to maximum Energy Shield",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Energy\\ Shield$",
+     "weight": 7,
+     "early": 25,
+     "good": 36,
+     "great": 74,
+     "perfect": 91,
+     "max_roll": 96,
+     "perfect_ilvl": 79
+    },
+    {
+     "pattern": "+#% to Fire Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Fire\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Cold Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Cold\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Lightning Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Lightning\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Chaos Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Chaos\\ Resistance$",
+     "weight": 4,
+     "early": 4,
+     "good": 12,
+     "great": 16,
+     "perfect": 24,
+     "max_roll": 27,
+     "perfect_ilvl": 81
+    },
+    {
+     "pattern": "#% reduced Ignite Duration on you",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ reduced\\ Ignite\\ Duration\\ on\\ you$",
+     "weight": 2,
+     "early": 36,
+     "good": 41,
+     "great": 51,
+     "perfect": 56,
+     "max_roll": 60,
+     "perfect_ilvl": 76
+    }
+   ]
+  },
+  "gloves": {
+   "item_class": "Gloves",
+   "mods": [
+    {
+     "pattern": "+# to maximum Life",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Life$",
+     "weight": 9,
+     "early": 30,
+     "good": 80,
+     "great": 140,
+     "perfect": 140,
+     "max_roll": 159,
+     "perfect_ilvl": 60
+    },
+    {
+     "pattern": "#% increased Energy Shield",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Energy\\ Shield$",
+     "weight": 7,
+     "early": 14,
+     "good": 21,
+     "great": 33,
+     "perfect": 39,
+     "max_roll": 42,
+     "perfect_ilvl": 78
+    },
+    {
+     "pattern": "+#% to Fire Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Fire\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Cold Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Cold\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Lightning Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Lightning\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+# to maximum Energy Shield",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Energy\\ Shield$",
+     "weight": 6,
+     "early": 25,
+     "good": 36,
+     "great": 48,
+     "perfect": 48,
+     "max_roll": 60,
+     "perfect_ilvl": 54
+    },
+    {
+     "pattern": "+#% to Chaos Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Chaos\\ Resistance$",
+     "weight": 4,
+     "early": 4,
+     "good": 12,
+     "great": 16,
+     "perfect": 24,
+     "max_roll": 27,
+     "perfect_ilvl": 81
+    },
+    {
+     "pattern": "+# to Intelligence",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Intelligence$",
+     "weight": 3,
+     "early": 9,
+     "good": 21,
+     "great": 25,
+     "perfect": 31,
+     "max_roll": 33,
+     "perfect_ilvl": 74
+    },
+    {
+     "pattern": "+# to maximum Mana",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Mana$",
+     "weight": 3,
+     "early": 25,
+     "good": 65,
+     "great": 105,
+     "perfect": 105,
+     "max_roll": 124,
+     "perfect_ilvl": 60
+    },
+    {
+     "pattern": "+# to Dexterity",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Dexterity$",
+     "weight": 2,
+     "early": 9,
+     "good": 21,
+     "great": 25,
+     "perfect": 34,
+     "max_roll": 36,
+     "perfect_ilvl": 81
+    }
+   ]
+  },
+  "boots": {
+   "item_class": "Boots",
+   "mods": [
+    {
+     "pattern": "#% increased Movement Speed",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Movement\\ Speed$",
+     "weight": 10,
+     "early": 15,
+     "good": 20,
+     "great": 30,
+     "perfect": 35,
+     "max_roll": 35,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+# to maximum Life",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Life$",
+     "weight": 9,
+     "early": 30,
+     "good": 80,
+     "great": 140,
+     "perfect": 140,
+     "max_roll": 159,
+     "perfect_ilvl": 60
+    },
+    {
+     "pattern": "+#% to Fire Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Fire\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Cold Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Cold\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Lightning Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Lightning\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+# to maximum Energy Shield",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Energy\\ Shield$",
+     "weight": 6,
+     "early": 25,
+     "good": 36,
+     "great": 48,
+     "perfect": 48,
+     "max_roll": 60,
+     "perfect_ilvl": 54
+    },
+    {
+     "pattern": "#% increased Energy Shield",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Energy\\ Shield$",
+     "weight": 5,
+     "early": 27,
+     "good": 43,
+     "great": 92,
+     "perfect": 92,
+     "max_roll": 100,
+     "perfect_ilvl": 65
+    },
+    {
+     "pattern": "+#% to Chaos Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Chaos\\ Resistance$",
+     "weight": 4,
+     "early": 4,
+     "good": 12,
+     "great": 16,
+     "perfect": 24,
+     "max_roll": 27,
+     "perfect_ilvl": 81
+    },
+    {
+     "pattern": "#% reduced Freeze Duration on you",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ reduced\\ Freeze\\ Duration\\ on\\ you$",
+     "weight": 3,
+     "early": 36,
+     "good": 41,
+     "great": 51,
+     "perfect": 56,
+     "max_roll": 60,
+     "perfect_ilvl": 75
+    }
+   ]
+  },
+  "belt": {
+   "item_class": "Belts",
+   "mods": [
+    {
+     "pattern": "+# to maximum Life",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Life$",
+     "weight": 9,
+     "early": 30,
+     "good": 80,
+     "great": 160,
+     "perfect": 160,
+     "max_roll": 179,
+     "perfect_ilvl": 65
+    },
+    {
+     "pattern": "+# to Level of all Minion Skills",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Level\\ of\\ all\\ Minion\\ Skills$",
+     "weight": 8,
+     "early": 1,
+     "good": 1,
+     "great": 2,
+     "perfect": 2,
+     "max_roll": 2,
+     "perfect_ilvl": 64
+    },
+    {
+     "pattern": "+#% to Fire Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Fire\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Cold Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Cold\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Lightning Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Lightning\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "Minions deal #% increased Damage with Command Skills",
+     "regex": "^Minions\\ deal\\ (\\d+(?:\\.\\d+)?)%\\ increased\\ Damage\\ with\\ Command\\ Skills$",
+     "weight": 6,
+     "early": 13,
+     "good": 29,
+     "great": 45,
+     "perfect": 53,
+     "max_roll": 61,
+     "perfect_ilvl": 81
+    },
+    {
+     "pattern": "Minions Revive #% faster",
+     "regex": "^Minions\\ Revive\\ (\\d+(?:\\.\\d+)?)%\\ faster$",
+     "weight": 5,
+     "early": 1,
+     "good": 3,
+     "great": 7,
+     "perfect": 10,
+     "max_roll": 12,
+     "perfect_ilvl": 76
+    },
+    {
+     "pattern": "Minions have #% increased maximum Life",
+     "regex": "^Minions\\ have\\ (\\d+(?:\\.\\d+)?)%\\ increased\\ maximum\\ Life$",
+     "weight": 5,
+     "early": 7,
+     "good": 15,
+     "great": 19,
+     "perfect": 27,
+     "max_roll": 30,
+     "perfect_ilvl": 75
+    },
+    {
+     "pattern": "Spells have #% increased Cooldown Recovery Rate",
+     "regex": "^Spells\\ have\\ (\\d+(?:\\.\\d+)?)%\\ increased\\ Cooldown\\ Recovery\\ Rate$",
+     "weight": 5,
+     "early": 2,
+     "good": 11,
+     "great": 16,
+     "perfect": 21,
+     "max_roll": 25,
+     "perfect_ilvl": 74
+    },
+    {
+     "pattern": "Minions have #% increased Area of Effect",
+     "regex": "^Minions\\ have\\ (\\d+(?:\\.\\d+)?)%\\ increased\\ Area\\ of\\ Effect$",
+     "weight": 4,
+     "early": 5,
+     "good": 9,
+     "great": 17,
+     "perfect": 21,
+     "max_roll": 24,
+     "perfect_ilvl": 73
+    },
+    {
+     "pattern": "#% increased Spell Damage during any Flask Effect",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Spell\\ Damage\\ during\\ any\\ Flask\\ Effect$",
+     "weight": 4,
+     "early": 20,
+     "good": 32,
+     "great": 38,
+     "perfect": 50,
+     "max_roll": 55,
+     "perfect_ilvl": 80
+    },
+    {
+     "pattern": "#% increased Flask Life Recovery rate",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Flask\\ Life\\ Recovery\\ rate$",
+     "weight": 4,
+     "early": 11,
+     "good": 17,
+     "great": 29,
+     "perfect": 35,
+     "max_roll": 40,
+     "perfect_ilvl": 75
+    },
+    {
+     "pattern": "+#% to Chaos Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Chaos\\ Resistance$",
+     "weight": 4,
+     "early": 4,
+     "good": 12,
+     "great": 16,
+     "perfect": 24,
+     "max_roll": 27,
+     "perfect_ilvl": 81
+    },
+    {
+     "pattern": "+# to Strength",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Strength$",
+     "weight": 3,
+     "early": 9,
+     "good": 21,
+     "great": 25,
+     "perfect": 34,
+     "max_roll": 36,
+     "perfect_ilvl": 81
+    },
+    {
+     "pattern": "#% reduced Charm Charges used",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ reduced\\ Charm\\ Charges\\ used$",
+     "weight": 2,
+     "early": 8,
+     "good": 14,
+     "great": 17,
+     "perfect": 23,
+     "max_roll": 25,
+     "perfect_ilvl": 81
+    }
+   ]
+  },
+  "amulet": {
+   "item_class": "Amulets",
+   "mods": [
+    {
+     "pattern": "+# to Level of all Spell Skills",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Level\\ of\\ all\\ Spell\\ Skills$",
+     "weight": 10,
+     "early": 1,
+     "good": 2,
+     "great": 2,
+     "perfect": 3,
+     "max_roll": 3,
+     "perfect_ilvl": 75
+    },
+    {
+     "pattern": "+# to Spirit",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Spirit$",
+     "weight": 10,
+     "early": 30,
+     "good": 38,
+     "great": 47,
+     "perfect": 47,
+     "max_roll": 50,
+     "perfect_ilvl": 54
+    },
+    {
+     "pattern": "+# to Level of all Minion Skills",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Level\\ of\\ all\\ Minion\\ Skills$",
+     "weight": 9,
+     "early": 1,
+     "good": 2,
+     "great": 2,
+     "perfect": 3,
+     "max_roll": 3,
+     "perfect_ilvl": 75
+    },
+    {
+     "pattern": "+# to maximum Life",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Life$",
+     "weight": 8,
+     "early": 30,
+     "good": 80,
+     "great": 140,
+     "perfect": 140,
+     "max_roll": 159,
+     "perfect_ilvl": 60
+    },
+    {
+     "pattern": "#% increased Spell Damage",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Spell\\ Damage$",
+     "weight": 7,
+     "early": 15,
+     "good": 21,
+     "great": 33,
+     "perfect": 39,
+     "max_roll": 45,
+     "perfect_ilvl": 75
+    },
+    {
+     "pattern": "#% increased Cast Speed",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Cast\\ Speed$",
+     "weight": 7,
+     "early": 9,
+     "good": 15,
+     "great": 19,
+     "perfect": 21,
+     "max_roll": 24,
+     "perfect_ilvl": 66
+    },
+    {
+     "pattern": "+#% to Fire Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Fire\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Cold Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Cold\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Lightning Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Lightning\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to all Elemental Resistances",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ all\\ Elemental\\ Resistances$",
+     "weight": 6,
+     "early": 3,
+     "good": 9,
+     "great": 12,
+     "perfect": 17,
+     "max_roll": 18,
+     "perfect_ilvl": 80
+    },
+    {
+     "pattern": "#% increased maximum Life",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ maximum\\ Life$",
+     "weight": 6,
+     "early": 3,
+     "good": 3,
+     "great": 5,
+     "perfect": 7,
+     "max_roll": 8,
+     "perfect_ilvl": 75
+    },
+    {
+     "pattern": "#% increased maximum Energy Shield",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ maximum\\ Energy\\ Shield$",
+     "weight": 5,
+     "early": 15,
+     "good": 21,
+     "great": 39,
+     "perfect": 45,
+     "max_roll": 50,
+     "perfect_ilvl": 75
+    },
+    {
+     "pattern": "+# to all Attributes",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ all\\ Attributes$",
+     "weight": 4,
+     "early": 5,
+     "good": 14,
+     "great": 17,
+     "perfect": 23,
+     "max_roll": 24,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Chaos Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Chaos\\ Resistance$",
+     "weight": 4,
+     "early": 4,
+     "good": 12,
+     "great": 16,
+     "perfect": 24,
+     "max_roll": 27,
+     "perfect_ilvl": 81
+    },
+    {
+     "pattern": "+# to Intelligence",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Intelligence$",
+     "weight": 3,
+     "early": 9,
+     "good": 21,
+     "great": 25,
+     "perfect": 31,
+     "max_roll": 33,
+     "perfect_ilvl": 74
+    }
+   ]
+  },
+  "ring": {
+   "item_class": "Rings",
+   "mods": [
+    {
+     "pattern": "+# to maximum Life",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Life$",
+     "weight": 9,
+     "early": 30,
+     "good": 80,
+     "great": 120,
+     "perfect": 120,
+     "max_roll": 139,
+     "perfect_ilvl": 54
+    },
+    {
+     "pattern": "#% increased Fire Damage",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Fire\\ Damage$",
+     "weight": 8,
+     "early": 13,
+     "good": 18,
+     "great": 29,
+     "perfect": 35,
+     "max_roll": 40,
+     "perfect_ilvl": 75
+    },
+    {
+     "pattern": "+# to Level of all Spell Skills",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Level\\ of\\ all\\ Spell\\ Skills$",
+     "weight": 8,
+     "early": 1,
+     "good": 1,
+     "great": 1,
+     "perfect": 1,
+     "max_roll": 1,
+     "perfect_ilvl": 45
+    },
+    {
+     "pattern": "+#% to all Elemental Resistances",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ all\\ Elemental\\ Resistances$",
+     "weight": 8,
+     "early": 3,
+     "good": 9,
+     "great": 12,
+     "perfect": 15,
+     "max_roll": 16,
+     "perfect_ilvl": 68
+    },
+    {
+     "pattern": "#% increased Spell Damage",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Spell\\ Damage$",
+     "weight": 7,
+     "early": 6,
+     "good": 14,
+     "great": 26,
+     "perfect": 35,
+     "max_roll": 39,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "#% increased Cast Speed",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Cast\\ Speed$",
+     "weight": 7,
+     "early": 9,
+     "good": 15,
+     "great": 19,
+     "perfect": 19,
+     "max_roll": 20,
+     "perfect_ilvl": 60
+    },
+    {
+     "pattern": "Spell Skills have #% increased Area of Effect",
+     "regex": "^Spell\\ Skills\\ have\\ (\\d+(?:\\.\\d+)?)%\\ increased\\ Area\\ of\\ Effect$",
+     "weight": 7,
+     "early": 6,
+     "good": 6,
+     "great": 9,
+     "perfect": 12,
+     "max_roll": 14,
+     "perfect_ilvl": 69
+    },
+    {
+     "pattern": "+#% to Fire Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Fire\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Cold Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Cold\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "+#% to Lightning Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Lightning\\ Resistance$",
+     "weight": 7,
+     "early": 11,
+     "good": 21,
+     "great": 31,
+     "perfect": 41,
+     "max_roll": 45,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "Minions deal #% increased Damage",
+     "regex": "^Minions\\ deal\\ (\\d+(?:\\.\\d+)?)%\\ increased\\ Damage$",
+     "weight": 6,
+     "early": 7,
+     "good": 13,
+     "great": 22,
+     "perfect": 28,
+     "max_roll": 31,
+     "perfect_ilvl": 82
+    },
+    {
+     "pattern": "Minions have #% increased Attack and Cast Speed",
+     "regex": "^Minions\\ have\\ (\\d+(?:\\.\\d+)?)%\\ increased\\ Attack\\ and\\ Cast\\ Speed$",
+     "weight": 4,
+     "early": 3,
+     "good": 3,
+     "great": 5,
+     "perfect": 9,
+     "max_roll": 10,
+     "perfect_ilvl": 80
+    },
+    {
+     "pattern": "+# to maximum Mana",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ maximum\\ Mana$",
+     "weight": 4,
+     "early": 25,
+     "good": 65,
+     "great": 125,
+     "perfect": 165,
+     "max_roll": 179,
+     "perfect_ilvl": 75
+    },
+    {
+     "pattern": "+#% to Chaos Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Chaos\\ Resistance$",
+     "weight": 4,
+     "early": 4,
+     "good": 12,
+     "great": 16,
+     "perfect": 24,
+     "max_roll": 27,
+     "perfect_ilvl": 81
+    },
+    {
+     "pattern": "+# to Intelligence",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)\\ to\\ Intelligence$",
+     "weight": 3,
+     "early": 9,
+     "good": 21,
+     "great": 25,
+     "perfect": 31,
+     "max_roll": 33,
+     "perfect_ilvl": 74
+    }
+   ]
+  },
+  "jewels": {
+   "item_class": "Jewels",
+   "mods": [
+    {
+     "pattern": "#% increased Area of Effect",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Area\\ of\\ Effect$",
+     "weight": 8,
+     "good": 4,
+     "great": 5,
+     "perfect": 6,
+     "max_roll": 6
+    },
+    {
+     "pattern": "#% increased Cast Speed",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Cast\\ Speed$",
+     "weight": 8,
+     "good": 2,
+     "great": 3,
+     "perfect": 4,
+     "max_roll": 4
+    },
+    {
+     "pattern": "#% increased Fire Damage",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Fire\\ Damage$",
+     "weight": 8,
+     "good": 8,
+     "great": 10,
+     "perfect": 12,
+     "max_roll": 12
+    },
+    {
+     "pattern": "Minions deal #% increased Damage",
+     "regex": "^Minions\\ deal\\ (\\d+(?:\\.\\d+)?)%\\ increased\\ Damage$",
+     "weight": 8,
+     "good": 8,
+     "great": 10,
+     "perfect": 12,
+     "max_roll": 12
+    },
+    {
+     "pattern": "Damage Penetrates #% Fire Resistance",
+     "regex": "^Damage\\ Penetrates\\ (\\d+(?:\\.\\d+)?)%\\ Fire\\ Resistance$",
+     "weight": 7,
+     "good": 6,
+     "great": 8,
+     "perfect": 9,
+     "max_roll": 9
+    },
+    {
+     "pattern": "#% increased Spell Damage",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Spell\\ Damage$",
+     "weight": 7,
+     "good": 8,
+     "great": 10,
+     "perfect": 12,
+     "max_roll": 12
+    },
+    {
+     "pattern": "#% increased maximum Energy Shield",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ maximum\\ Energy\\ Shield$",
+     "weight": 6,
+     "good": 12,
+     "great": 15,
+     "perfect": 18,
+     "max_roll": 18
+    },
+    {
+     "pattern": "#% increased Ignite Magnitude",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Ignite\\ Magnitude$",
+     "weight": 6,
+     "good": 8,
+     "great": 10,
+     "perfect": 12,
+     "max_roll": 12
+    },
+    {
+     "pattern": "Minions have #% increased maximum Life",
+     "regex": "^Minions\\ have\\ (\\d+(?:\\.\\d+)?)%\\ increased\\ maximum\\ Life$",
+     "weight": 6,
+     "good": 8,
+     "great": 10,
+     "perfect": 12,
+     "max_roll": 12
+    },
+    {
+     "pattern": "+#% to Maximum Fire Resistance",
+     "regex": "^\\+(\\d+(?:\\.\\d+)?)%\\ to\\ Maximum\\ Fire\\ Resistance$",
+     "weight": 5,
+     "good": 1,
+     "great": 1,
+     "perfect": 1,
+     "max_roll": 1
+    },
+    {
+     "pattern": "Minions have #% increased Area of Effect",
+     "regex": "^Minions\\ have\\ (\\d+(?:\\.\\d+)?)%\\ increased\\ Area\\ of\\ Effect$",
+     "weight": 5,
+     "good": 5,
+     "great": 6,
+     "perfect": 8,
+     "max_roll": 8
+    },
+    {
+     "pattern": "Minions have #% increased Attack and Cast Speed",
+     "regex": "^Minions\\ have\\ (\\d+(?:\\.\\d+)?)%\\ increased\\ Attack\\ and\\ Cast\\ Speed$",
+     "weight": 5,
+     "good": 2,
+     "great": 3,
+     "perfect": 4,
+     "max_roll": 4
+    },
+    {
+     "pattern": "#% increased Flammability Magnitude",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Flammability\\ Magnitude$",
+     "weight": 4,
+     "good": 12,
+     "great": 15,
+     "perfect": 18,
+     "max_roll": 18
+    },
+    {
+     "pattern": "Minions have +#% to all Elemental Resistances",
+     "regex": "^Minions\\ have\\ \\+(\\d+(?:\\.\\d+)?)%\\ to\\ all\\ Elemental\\ Resistances$",
+     "weight": 4,
+     "good": 6,
+     "great": 8,
+     "perfect": 9,
+     "max_roll": 9
+    },
+    {
+     "pattern": "Minions Revive #% faster",
+     "regex": "^Minions\\ Revive\\ (\\d+(?:\\.\\d+)?)%\\ faster$",
+     "weight": 4,
+     "good": 8,
+     "great": 10,
+     "perfect": 12,
+     "max_roll": 12
+    },
+    {
+     "pattern": "Triggered Spells deal #% increased Spell Damage",
+     "regex": "^Triggered\\ Spells\\ deal\\ (\\d+(?:\\.\\d+)?)%\\ increased\\ Spell\\ Damage$",
+     "weight": 2,
+     "good": 12,
+     "great": 14,
+     "perfect": 16,
+     "max_roll": 16
+    }
+   ]
+  },
+  "flasks": {
+   "item_class": "Life Flasks / Mana Flasks",
+   "mods": [
+    {
+     "pattern": "#% increased Charges gained",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Charges\\ gained$",
+     "weight": 7,
+     "good": 31,
+     "great": 55,
+     "perfect": 63,
+     "max_roll": null
+    },
+    {
+     "pattern": "#% increased maximum Charges",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ maximum\\ Charges$",
+     "weight": 4,
+     "good": 31,
+     "great": 55,
+     "perfect": 63,
+     "max_roll": null
+    },
+    {
+     "pattern": "#% reduced Charges per use",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ reduced\\ Charges\\ per\\ use$",
+     "weight": 6,
+     "good": 18,
+     "great": 27,
+     "perfect": 30,
+     "max_roll": null
+    },
+    {
+     "pattern": "Gains # Charges per Second",
+     "regex": "^Gains\\ (\\d+(?:\\.\\d+)?)\\ Charges\\ per\\ Second$",
+     "weight": 8,
+     "good": 0.15,
+     "great": 0.2,
+     "perfect": 0.25,
+     "max_roll": null
+    },
+    {
+     "pattern": "#% increased Amount Recovered",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Amount\\ Recovered$",
+     "weight": 8,
+     "good": 51,
+     "great": 71,
+     "perfect": 76,
+     "max_roll": null
+    },
+    {
+     "pattern": "#% increased Recovery rate",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Recovery\\ rate$",
+     "weight": 6,
+     "good": 46,
+     "great": 61,
+     "perfect": 66,
+     "max_roll": null
+    }
+   ]
+  },
+  "charms": {
+   "item_class": "Charms",
+   "mods": [
+    {
+     "pattern": "#% increased Charges gained",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Charges\\ gained$",
+     "weight": 7,
+     "good": 31,
+     "great": 55,
+     "perfect": 63,
+     "max_roll": null
+    },
+    {
+     "pattern": "#% increased maximum Charges",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ maximum\\ Charges$",
+     "weight": 4,
+     "good": 31,
+     "great": 55,
+     "perfect": 63,
+     "max_roll": null
+    },
+    {
+     "pattern": "#% reduced Charges per use",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ reduced\\ Charges\\ per\\ use$",
+     "weight": 6,
+     "good": 18,
+     "great": 27,
+     "perfect": 30,
+     "max_roll": null
+    },
+    {
+     "pattern": "#% increased Duration",
+     "regex": "^(\\d+(?:\\.\\d+)?)%\\ increased\\ Duration$",
+     "weight": 5,
+     "good": 21,
+     "great": 31,
+     "perfect": 36,
+     "max_roll": null
+    },
+    {
+     "pattern": "Recover # Life when Used",
+     "regex": "^Recover\\ (\\d+(?:\\.\\d+)?)\\ Life\\ when\\ Used$",
+     "weight": 5,
+     "good": 35,
+     "great": 185,
+     "perfect": 285,
+     "max_roll": null
+    },
+    {
+     "pattern": "Also grants # Guard",
+     "regex": "^Also\\ grants\\ (\\d+(?:\\.\\d+)?)\\ Guard$",
+     "weight": 6,
+     "good": 85,
+     "great": 265,
+     "perfect": 355,
+     "max_roll": null
+    }
+   ]
+  }
+ },
+ "sample_clipboard_texts": [
+  {
+   "label": "SAMPLE - invented, not a real item",
+   "slot": "wand",
+   "text": "Item Class: Wands\nRarity: Rare\nPyre Song\nVolatile Wand\n--------\nRequires: Level 33, 31 Int\n--------\nSockets: S\n--------\nItem Level: 35\n--------\nGain 14% of Damage as Extra Fire Damage (rune)\n30% increased Ignite Magnitude (rune)\n--------\nGrants Skill: Level 9 Volatile Dead\n--------\n+2 to Level of all Fire Spell Skills\n27% more Spell Damage\n17% increased Cast Speed\n+15 to Intelligence\n"
+  },
+  {
+   "label": "SAMPLE - invented, not a real item",
+   "slot": "ring",
+   "text": "Item Class: Rings\nRarity: Rare\nDoom Loop\nRuby Ring\n--------\nRequires: Level 33\n--------\nItem Level: 36\n--------\n+24% to Fire Resistance (implicit)\n--------\n+62 to maximum Life\n18% increased Fire Damage\n+19% to Lightning Resistance\n+14% to Cold Resistance\n"
+  },
+  {
+   "label": "SAMPLE - invented advanced copy (Ctrl+Alt+C), affix names illustrative",
+   "slot": "body",
+   "text": "Item Class: Body Armours\nRarity: Magic\nStalwart Silk Robe of the Salamander\n--------\nEnergy Shield: 64\n--------\nRequires: Level 22, 37 Int\n--------\nItem Level: 24\n--------\n{ Prefix Modifier \"Stalwart\" (Tier: 1) — Life }\n+44(40-49) to maximum Life\n{ Suffix Modifier \"of the Salamander\" (Tier: 1) — Elemental, Fire, Resistance }\n+13(11-15)% to Fire Resistance\n"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Pyre Legion audio bench</title>
+<style>body{background:#120d0c;color:#ece2cf;font:15px system-ui;margin:24px;max-width:1100px}h2{font-size:16px;margin:22px 0 8px}button{background:#1d1614;color:#ece2cf;border:1px solid #3a312d;padding:7px 11px;margin:3px;cursor:pointer}button:hover,button:focus-visible{border-color:#ffa63d}canvas{background:#0b0807;display:block;margin:10px 0}output{font-variant-numeric:tabular-nums}label{margin-right:18px}</style>
+<h1>Audio bench</h1><button id="unlock">Unlock</button> <output id="st">locked</output>
+<div><label>Volume <input id="vol" type="range" min="0" max="1" step=".01" value=".8"></label><label><input id="mute" type="checkbox"> Mute</label><label>Pan <input id="pan" type="range" min="-1" max="1" step=".05" value="0"></label><label>Distance <input id="dist" type="range" min="0" max="30" value="0"></label><label>Power <input id="pow" type="range" min=".3" max="2.5" step=".1" value="1"></label></div>
+<canvas id="scope" width="1000" height="170"></canvas>
+<h2>Film</h2><div id="film"></div><h2>Ambience</h2><div id="amb"></div><h2>Effects</h2><div id="fx"></div><h2>Stress</h2><div id="stress"></div>
+<script type="module">
+import { createAudio, SFX_IDS } from './index.ts'; import { CUES } from '../contracts/film.ts';
+const $ = id => document.getElementById(id), a = window.audio = createAudio();
+const btn = (host, t, f) => { const b = document.createElement('button'); b.textContent = t; b.onclick = async () => { await a.unlock(); f(); }; $(host).append(b); };
+$('unlock').onclick = () => a.unlock(); $('vol').oninput = e => a.setVolume(+e.target.value); $('mute').onchange = e => a.setMuted(e.target.checked);
+btn('film', 'Play all', () => a.playFilm()); for (const c of CUES) btn('film', `${c.id} ${c.at}`, () => a.playFilm(Math.max(0, c.at - 1))); btn('film', 'Stop', () => a.stopFilm());
+for (const s of ['altar', 'ascent', 'arena', 'tree', 'armoury', 'companion', null]) btn('amb', String(s ?? 'none'), () => a.ambience(s));
+const o = () => ({ pan: +$('pan').value, distance: +$('dist').value, power: +$('pow').value }); for (const i of SFX_IDS) btn('fx', i, () => a.sfx(i, o()));
+const boom = ['fireball_hit', 'seed_burst', 'storm_bolt', 'hound_explode', 'skull_shriek', 'fireball_cast', 'foe_death'];
+window.stress = (rate, secs) => new Promise(r => { let n = 0; const t0 = performance.now(), h = setInterval(() => { const due = (performance.now() - t0) / 1000 * rate; while (n < due) { a.sfx(boom[n % boom.length], { pan: Math.random() * 2 - 1, distance: Math.random() * 14, power: .6 + Math.random() }); if (n % 80 === 79) a.sfx('comet_impact_infused'); if (n % 60 === 30) a.sfx('telegraph'); n++; } if (n >= rate * secs) { clearInterval(h); r(n); } }, 8); });
+btn('stress', '40 explosions a second, 6 s', () => window.stress(40, 6)); btn('stress', '120 a second, 6 s', () => window.stress(120, 6));
+let an, buf; const g = $('scope').getContext('2d'), F = CUES;
+(function loop() { requestAnimationFrame(loop); const d = a.debug(), t = a.filmTime(); $('st').textContent = `${d.state}  voices ${d.voices}  merged ${d.dropped}  film ${t === null ? '-' : t.toFixed(2)} ${t === null ? '' : F.findLast(c => c.at <= t).id}`;
+  if (!d.out) return; if (!an) { an = d.ctx.createAnalyser(); an.fftSize = 2048; d.out.connect(an); buf = new Uint8Array(1024); } an.getByteFrequencyData(buf); g.clearRect(0, 0, 1000, 170); g.fillStyle = '#ff5a14'; for (let i = 0; i < 200; i++) { const k = Math.floor(2 ** (i / 200 * 9.6)), v = buf[k] / 255 * 165; g.fillRect(i * 5, 170 - v, 4, v); } })();
+</script></html>

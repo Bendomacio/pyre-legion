@@ -1,0 +1,569 @@
+{
+ "units": "metres",
+ "up": "+Y",
+ "facing": "+Z",
+ "fps": 30,
+ "assets": {
+  "hound": {
+   "file": "hound.glb",
+   "triangles": 15600,
+   "clips": {
+    "idle": {
+     "seconds": 3.0,
+     "loop": true
+    },
+    "run": {
+     "seconds": 0.6,
+     "loop": true
+    },
+    "leap": {
+     "seconds": 1.2,
+     "loop": false
+    }
+   },
+   "size": [
+    0.44,
+    1.324,
+    2.413
+   ],
+   "materials": [
+    "hound_emissive"
+   ],
+   "bones": {
+    "head": "head",
+    "jaw": "jaw",
+    "chest": "chest"
+   },
+   "sockets": [
+    "mouth",
+    "chest_fire",
+    "spine_fire",
+    "tail_tip"
+   ],
+   "notes": "run ground speed 6.0 m/s at timeScale 1 (in place). leap is in place: crouch 0-0.24 s, airborne 0.38-0.94 s, bite at 0.82 s, land 0.96 s."
+  },
+  "skull": {
+   "file": "skull.glb",
+   "triangles": 5793,
+   "clips": {
+    "fly": {
+     "seconds": 1.0,
+     "loop": true
+    },
+    "bite": {
+     "seconds": 0.7,
+     "loop": false
+    }
+   },
+   "size": [
+    0.378,
+    0.525,
+    0.576
+   ],
+   "materials": [
+    "skull_emissive"
+   ],
+   "bones": {
+    "jaw": "jaw",
+    "head": "skull"
+   },
+   "sockets": [
+    "flame",
+    "mouth",
+    "trail"
+   ],
+   "notes": "Floating: origin is the skull centre, place it at about y 1.2. bite snaps shut at 0.35 s and lunges forward 0.17 m."
+  },
+  "witch": {
+   "file": "witch.glb",
+   "triangles": 20762,
+   "clips": {
+    "idle": {
+     "seconds": 4.0,
+     "loop": true
+    },
+    "cast": {
+     "seconds": 1.067,
+     "loop": false
+    },
+    "channel": {
+     "seconds": 2.0,
+     "loop": true
+    },
+    "run": {
+     "seconds": 0.733,
+     "loop": true
+    }
+   },
+   "size": [
+    1.032,
+    2.184,
+    0.864
+   ],
+   "min": [
+    -0.605,
+    -0.007,
+    -0.596
+   ],
+   "max": [
+    0.426,
+    2.177,
+    0.268
+   ],
+   "materials": [
+    "witch_emissive",
+    "witch_cloth_emissive"
+   ],
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "head": "head",
+    "staff": "staff"
+   },
+   "sockets": [
+    "staff_tip",
+    "staff_base",
+    "palm_l",
+    "hand_r_socket",
+    "heart",
+    "head_top"
+   ],
+   "notes": "cast releases at 0.45 s (staff_tip socket is then pointing forward). channel hovers about 0.2 m. run ground speed 2.65 m/s in place. witch_cloth_emissive is alpha-MASK (cutoff 0.5) and double sided; its edges burn."
+  },
+  "foe_a": {
+   "file": "foe_a.glb",
+   "triangles": 5345,
+   "clips": {
+    "idle": {
+     "seconds": 2.4,
+     "loop": true
+    },
+    "walk": {
+     "seconds": 0.667,
+     "loop": true
+    },
+    "attack": {
+     "seconds": 0.867,
+     "loop": false
+    },
+    "death": {
+     "seconds": 1.2,
+     "loop": false
+    }
+   },
+   "size": [
+    0.866,
+    1.174,
+    0.951
+   ],
+   "min": [
+    -0.432,
+    -0.002,
+    -0.394
+   ],
+   "max": [
+    0.433,
+    1.172,
+    0.557
+   ],
+   "materials": [
+    "foe_a_emissive"
+   ],
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "chest": "chest",
+    "jaw": "jaw",
+    "head": "head"
+   },
+   "sockets": [
+    "mouth",
+    "back_glow",
+    "claw_r",
+    "claw_l"
+   ],
+   "notes": "Fast swarmer (rime thrall). walk = in-place lope, ground speed 3.0 m/s at timeScale 1. attack: right claw connects at 0.45 s, left at 0.62 s. death ends lying on its side, hold the last frame. Use foe_a_far for distant copies (same skeleton)."
+  },
+  "foe_a_far": {
+   "file": "foe_a_far.glb",
+   "triangles": 1838,
+   "clips": {
+    "idle": {
+     "seconds": 2.4,
+     "loop": true
+    },
+    "walk": {
+     "seconds": 0.667,
+     "loop": true
+    },
+    "attack": {
+     "seconds": 0.867,
+     "loop": false
+    },
+    "death": {
+     "seconds": 1.2,
+     "loop": false
+    }
+   },
+   "size": [
+    0.846,
+    1.165,
+    0.952
+   ],
+   "min": [
+    -0.421,
+    -0.001,
+    -0.393
+   ],
+   "max": [
+    0.424,
+    1.164,
+    0.56
+   ],
+   "materials": [
+    "foe_a_far_emissive"
+   ],
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "chest": "chest",
+    "jaw": "jaw",
+    "head": "head"
+   },
+   "sockets": [
+    "mouth",
+    "back_glow",
+    "claw_r",
+    "claw_l"
+   ],
+   "notes": "Fast swarmer (rime thrall). walk = in-place lope, ground speed 3.0 m/s at timeScale 1. attack: right claw connects at 0.45 s, left at 0.62 s. death ends lying on its side, hold the last frame. Far version for crowds: same skeleton, sockets and clips as foe_a, swap beyond about 15 m."
+  },
+  "magus": {
+   "file": "magus.glb",
+   "triangles": 19002,
+   "clips": {
+    "idle": {
+     "seconds": 3.0,
+     "loop": true
+    },
+    "cast": {
+     "seconds": 1.3,
+     "loop": false
+    },
+    "rise": {
+     "seconds": 2.2,
+     "loop": false
+    }
+   },
+   "size": [
+    1.424,
+    3.468,
+    0.825
+   ],
+   "min": [
+    -0.71,
+    -0.164,
+    -0.476
+   ],
+   "max": [
+    0.713,
+    3.303,
+    0.349
+   ],
+   "materials": [
+    "magus_emissive",
+    "magus_cloth_emissive"
+   ],
+   "bones": {
+    "hand_l": "hand_l",
+    "hand_r": "hand_r",
+    "head": "head",
+    "halo": "halo"
+   },
+   "sockets": [
+    "palm_l",
+    "palm_r",
+    "furnace",
+    "halo_center",
+    "robe_base"
+   ],
+   "notes": "Floats: robe rags end about 0.1 m above the origin plane; stands about 3.3 m tall to the halo tip, nothing touches the floor. rise climbs from 3.5 m below the floor (hands first, crest at 1.1 s, idle pose at 2.2 s), so open the ground portal just before it. cast releases at 0.66 s from both palms (palm_l, palm_r). halo sways in idle and makes one full turn during cast. magus_cloth_emissive is alpha-MASK (cutoff 0.5), double sided."
+  },
+  "arsonist": {
+   "file": "arsonist.glb",
+   "triangles": 9680,
+   "clips": {
+    "idle": {
+     "seconds": 3.0,
+     "loop": true
+    },
+    "walk": {
+     "seconds": 0.733,
+     "loop": true
+    },
+    "throw": {
+     "seconds": 1.3,
+     "loop": false
+    },
+    "attack": {
+     "seconds": 1.3,
+     "loop": false
+    },
+    "death": {
+     "seconds": 1.4,
+     "loop": false
+    }
+   },
+   "size": [
+    0.902,
+    1.789,
+    0.563
+   ],
+   "min": [
+    -0.45,
+    0.005,
+    -0.355
+   ],
+   "max": [
+    0.452,
+    1.794,
+    0.208
+   ],
+   "materials": [
+    "arsonist_emissive"
+   ],
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "chest": "chest",
+    "jaw": "jaw",
+    "head": "head",
+    "bomb": "bomb"
+   },
+   "sockets": [
+    "skull_fire",
+    "mouth",
+    "core",
+    "creel",
+    "bomb_socket",
+    "wick"
+   ],
+   "notes": "Our burning skeleton. walk ground speed 1.8 m/s in place. throw (attack is the same clip under a second name): the bomb leaves the hand at 0.567 s, spawn the projectile at socket bomb_socket then; the bomb bone is scaled to zero until a new one is drawn from the creel at 1.09 s. death: skull and bomb roll free, hold the last frame. Put flame particles on socket skull_fire."
+  },
+  "comet": {
+   "file": "comet.glb",
+   "triangles": 6999,
+   "clips": {},
+   "size": [
+    1.855,
+    1.89,
+    2.287
+   ],
+   "min": [
+    -0.921,
+    -0.932,
+    -1.476
+   ],
+   "max": [
+    0.934,
+    0.958,
+    0.811
+   ],
+   "materials": [
+    "comet_emissive"
+   ],
+   "bones": {},
+   "sockets": [],
+   "notes": "Single static mesh, origin at its centre, about 0.8 m radius with blades trailing to about 1.4 m behind. The nose (+Z) is the hot leading face: point +Z along the flight direction. The frost flank faces (0.80, 0.30, -0.55); its emissive is blue in the same emissive map."
+  },
+  "boss": {
+   "file": "boss.glb",
+   "triangles": 17561,
+   "clips": {
+    "idle": {
+     "seconds": 4.0,
+     "loop": true
+    },
+    "walk": {
+     "seconds": 1.467,
+     "loop": true
+    },
+    "attack": {
+     "seconds": 2.0,
+     "loop": false
+    },
+    "charge_start": {
+     "seconds": 0.9,
+     "loop": false
+    },
+    "charge": {
+     "seconds": 0.667,
+     "loop": true
+    },
+    "charge_end": {
+     "seconds": 1.0,
+     "loop": false
+    },
+    "phase2": {
+     "seconds": 2.6,
+     "loop": false
+    },
+    "doors_open": {
+     "seconds": 0.4,
+     "loop": false
+    },
+    "death": {
+     "seconds": 3.1,
+     "loop": false
+    }
+   },
+   "size": [
+    4.276,
+    5.078,
+    2.132
+   ],
+   "min": [
+    -2.568,
+    -0.27,
+    -1.256
+   ],
+   "max": [
+    1.708,
+    4.809,
+    0.877
+   ],
+   "materials": [
+    "boss_emissive"
+   ],
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "chest": "chest",
+    "jaw": "jaw",
+    "head": "head",
+    "door_l": "door_l",
+    "door_r": "door_r"
+   },
+   "sockets": [
+    "weapon_tip",
+    "chest_core",
+    "mouth",
+    "back_ice",
+    "fist_l"
+   ],
+   "notes": "The gaoler: 4.3 m to the top of its caged head, 4.8 m to the ice tips. walk 1.65 m/s, charge 6 m/s ground speed, both in place. attack is the slam, ram hits the floor at 1.03 s at socket weapon_tip. Play charge_start, loop charge for as long as the line is, then charge_end. phase2 bursts the chest doors at 1.1 s and leaves them open; no other clip touches the doors, so afterwards keep doors_open (only door tracks, clamp at its end) running beside the other clips. Raise emissiveIntensity in phase two. death: hold the last frame."
+  },
+  "foe_b": {
+   "file": "foe_b.glb",
+   "triangles": 5954,
+   "clips": {
+    "idle": {
+     "seconds": 3.0,
+     "loop": true
+    },
+    "walk": {
+     "seconds": 1.2,
+     "loop": true
+    },
+    "attack": {
+     "seconds": 1.333,
+     "loop": false
+    },
+    "death": {
+     "seconds": 1.6,
+     "loop": false
+    }
+   },
+   "size": [
+    0.841,
+    2.57,
+    0.909
+   ],
+   "min": [
+    -0.465,
+    0.0,
+    -0.354
+   ],
+   "max": [
+    0.377,
+    2.57,
+    0.555
+   ],
+   "materials": [
+    "foe_b_emissive"
+   ],
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "chest": "chest",
+    "head": "head",
+    "staff": "staff",
+    "lantern": "lantern"
+   },
+   "sockets": [
+    "focus",
+    "palm_l",
+    "face",
+    "halo",
+    "staff_base"
+   ],
+   "notes": "Ranged caster (gaol lamplighter): hovers, hauls itself along on a lantern pole. walk ground speed 1.6 m/s in place. attack: the bolt leaves socket focus (the lantern) at 0.70 s. death: the robe empties and the pole topples, hold the last frame. Use foe_b_far for distant copies."
+  },
+  "foe_b_far": {
+   "file": "foe_b_far.glb",
+   "triangles": 2196,
+   "clips": {
+    "idle": {
+     "seconds": 3.0,
+     "loop": true
+    },
+    "walk": {
+     "seconds": 1.2,
+     "loop": true
+    },
+    "attack": {
+     "seconds": 1.333,
+     "loop": false
+    },
+    "death": {
+     "seconds": 1.6,
+     "loop": false
+    }
+   },
+   "size": [
+    0.837,
+    2.57,
+    0.88
+   ],
+   "min": [
+    -0.463,
+    0.0,
+    -0.351
+   ],
+   "max": [
+    0.374,
+    2.57,
+    0.529
+   ],
+   "materials": [
+    "foe_b_far_emissive"
+   ],
+   "bones": {
+    "hand_r": "hand_r",
+    "hand_l": "hand_l",
+    "chest": "chest",
+    "head": "head",
+    "staff": "staff",
+    "lantern": "lantern"
+   },
+   "sockets": [
+    "focus",
+    "palm_l",
+    "face",
+    "halo",
+    "staff_base"
+   ],
+   "notes": "Ranged caster (gaol lamplighter): hovers, hauls itself along on a lantern pole. walk ground speed 1.6 m/s in place. attack: the bolt leaves socket focus (the lantern) at 0.70 s. death: the robe empties and the pole topples, hold the last frame. Far version for crowds: same skeleton and clips as foe_b."
+  }
+ }
+}

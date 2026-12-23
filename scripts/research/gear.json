@@ -1,0 +1,9285 @@
+{
+ "version": "1.0.0c",
+ "sources": {
+  "affixes": "PathOfBuilding-PoE2 v0.27+ src/Data/ModItem.lua, ModJewel.lua (ModFlask/ModCharm)",
+  "bases": "src/Data/Bases",
+  "runes": "src/Data/ModRunes.lua",
+  "uniques": "src/Data/Uniques + 1.0.0 patch notes"
+ },
+ "weapon_plans": [
+  {
+   "plan": "Leveling",
+   "main": "fire staff (Ashen/Pyrophyte; Dusk Vigil or The Searing Touch)",
+   "why": "most spell damage early; Spirit only from quests"
+  },
+  {
+   "plan": "Minion swarm (recommended from mid-campaign)",
+   "main": "wand",
+   "off": "sceptre",
+   "why": "+100 Spirit and minion mods; two sceptres cannot be dual-wielded"
+  },
+  {
+   "plan": "Caster focus",
+   "main": "wand",
+   "off": "focus",
+   "why": "ES, +1 spell levels, more spell damage, less Spirit"
+  }
+ ],
+ "breakpoints": {
+  "resistance_cap": 75,
+  "campaign_penalty": [
+   {
+    "act": 1,
+    "penalty": 0
+   },
+   {
+    "act": 2,
+    "penalty": -10
+   },
+   {
+    "act": 3,
+    "penalty": -20
+   },
+   {
+    "act": 4,
+    "penalty": -30
+   },
+   {
+    "act": 5,
+    "penalty": -40
+   },
+   {
+    "act": 6,
+    "penalty": -50
+   },
+   {
+    "act": "endgame",
+    "penalty": -60
+   }
+  ],
+  "penalty_source": "PoB ConfigOptions.lua; chaos res has no penalty",
+  "quest_res": {
+   "fire": 10,
+   "cold": 10,
+   "lightning": 20,
+   "tattoos_optional": "+5 each element"
+  },
+  "gear_res_needed_for_75_at_maps_with_quests_and_tattoos": {
+   "fire": 120,
+   "cold": 120,
+   "lightning": 110
+  },
+  "gear_res_needed_without_tattoos": {
+   "fire": 125,
+   "cold": 125,
+   "lightning": 115
+  },
+  "life_plus_es": [
+   {
+    "stage": "end Act 1",
+    "target": "250-300 life",
+    "basis": "gameclubz guide"
+   },
+   {
+    "stage": "end Act 2",
+    "target": "500-600",
+    "basis": "gameclubz"
+   },
+   {
+    "stage": "end Act 3",
+    "target": "800-1000",
+    "basis": "gameclubz"
+   },
+   {
+    "stage": "end Act 4",
+    "target": "1200+ life+ES",
+    "basis": "estimate, unverified"
+   },
+   {
+    "stage": "Lumerius",
+    "target": "1600+",
+    "basis": "estimate, unverified"
+   },
+   {
+    "stage": "first maps",
+    "target": "2200+ life+ES combined",
+    "basis": "estimate, unverified (maxroll early-access guide treats under 1600 life as low)"
+   }
+  ],
+  "spirit": {
+   "campaign": [
+    {
+     "after": "Act 1 King in the Mists",
+     "total": 30
+    },
+    {
+     "after": "Act 3 Ignagduk",
+     "total": 60
+    },
+    {
+     "after": "Act 5 Blighted Crypt",
+     "total": 100
+    }
+   ],
+   "sceptre_base": 100,
+   "reservations": {
+    "Raging Spirits": 30,
+    "Skeletal Arsonist": "50 falling to 39 per gem data (per summon scaling unverified)",
+    "ascendancy-granted skills (Infernal Hound)": "0 per metabot reading of game data (verify in game)"
+   },
+   "targets": [
+    {
+     "stage": "Act 1-2",
+     "spirit": 30,
+     "runs": "Raging Spirits"
+    },
+    {
+     "stage": "mid campaign with sceptre",
+     "spirit": 160,
+     "runs": "Raging Spirits + arsonists + one buff"
+    },
+    {
+     "stage": "maps",
+     "spirit": "230+",
+     "basis": "suggestion"
+    }
+   ]
+  }
+ },
+ "slots": {
+  "wand": {
+   "affixes": [
+    {
+     "group": "GlobalIncreaseFireSpellSkillGemLevelWeapon",
+     "type": "prefix",
+     "weight": 10,
+     "text": [
+      "+# to Level of all Fire Spell Skills"
+     ],
+     "why": "biggest fire upgrade",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 2,
+       "roll": "+1 to Level of all Fire Spell Skills"
+      },
+      "campaign": {
+       "req_ilvl": 24,
+       "roll": "+2 to Level of all Fire Spell Skills"
+      },
+      "first_maps": {
+       "req_ilvl": 48,
+       "roll": "+3 to Level of all Fire Spell Skills"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "+4 to Level of all Fire Spell Skills"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       2,
+       "+1 to Level of all Fire Spell Skills"
+      ],
+      [
+       24,
+       "+2 to Level of all Fire Spell Skills"
+      ],
+      [
+       48,
+       "+3 to Level of all Fire Spell Skills"
+      ],
+      [
+       75,
+       "+4 to Level of all Fire Spell Skills"
+      ]
+     ]
+    },
+    {
+     "group": "GlobalIncreaseSpellSkillGemLevelWeapon",
+     "type": "prefix",
+     "weight": 9,
+     "text": [
+      "+# to Level of all Spell Skills"
+     ],
+     "why": "all spells",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 5,
+       "roll": "+1 to Level of all Spell Skills"
+      },
+      "campaign": {
+       "req_ilvl": 35,
+       "roll": "+2 to Level of all Spell Skills"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+3 to Level of all Spell Skills"
+      },
+      "top": {
+       "req_ilvl": 60,
+       "roll": "+3 to Level of all Spell Skills"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       5,
+       "+1 to Level of all Spell Skills"
+      ],
+      [
+       35,
+       "+2 to Level of all Spell Skills"
+      ],
+      [
+       60,
+       "+3 to Level of all Spell Skills"
+      ]
+     ]
+    },
+    {
+     "group": "WandMoreSpellDamage",
+     "type": "prefix",
+     "weight": 9,
+     "text": [
+      "#% more Spell Damage"
+     ],
+     "why": "1.0 'more' damage",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(27-31)% more Spell Damage"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(32-36)% more Spell Damage"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(42-46)% more Spell Damage"
+      },
+      "top": {
+       "req_ilvl": 80,
+       "roll": "(52-57)% more Spell Damage"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "(20-23)% more Spell Damage"
+      ],
+      [
+       8,
+       "(24-26)% more Spell Damage"
+      ],
+      [
+       16,
+       "(27-31)% more Spell Damage"
+      ],
+      [
+       33,
+       "(32-36)% more Spell Damage"
+      ],
+      [
+       46,
+       "(37-41)% more Spell Damage"
+      ],
+      [
+       60,
+       "(42-46)% more Spell Damage"
+      ],
+      [
+       70,
+       "(47-51)% more Spell Damage"
+      ],
+      [
+       80,
+       "(52-57)% more Spell Damage"
+      ]
+     ]
+    },
+    {
+     "group": "DamageGainedAsFire",
+     "type": "prefix",
+     "weight": 9,
+     "text": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "why": "extra fire damage",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "Gain (16-18)% of Damage as Extra Fire Damage"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "Gain (19-21)% of Damage as Extra Fire Damage"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "Gain (25-27)% of Damage as Extra Fire Damage"
+      },
+      "top": {
+       "req_ilvl": 80,
+       "roll": "Gain (28-30)% of Damage as Extra Fire Damage"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       5,
+       "Gain (13-15)% of Damage as Extra Fire Damage"
+      ],
+      [
+       16,
+       "Gain (16-18)% of Damage as Extra Fire Damage"
+      ],
+      [
+       33,
+       "Gain (19-21)% of Damage as Extra Fire Damage"
+      ],
+      [
+       46,
+       "Gain (22-24)% of Damage as Extra Fire Damage"
+      ],
+      [
+       60,
+       "Gain (25-27)% of Damage as Extra Fire Damage"
+      ],
+      [
+       80,
+       "Gain (28-30)% of Damage as Extra Fire Damage"
+      ]
+     ]
+    },
+    {
+     "group": "WandMoreSpellDamageManaHybrid",
+     "type": "prefix",
+     "weight": 8,
+     "text": [
+      "#% more Spell Damage",
+      "+# to maximum Mana"
+     ],
+     "why": "damage + mana",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 11,
+       "roll": "(11-12)% more Spell Damage / +(21-24) to maximum Mana"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "(16-18)% more Spell Damage / +(29-33) to maximum Mana"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(22-24)% more Spell Damage / +(38-41) to maximum Mana"
+      },
+      "top": {
+       "req_ilvl": 80,
+       "roll": "(25-28)% more Spell Damage / +(42-45) to maximum Mana"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       2,
+       "(9-10)% more Spell Damage / +(17-20) to maximum Mana"
+      ],
+      [
+       11,
+       "(11-12)% more Spell Damage / +(21-24) to maximum Mana"
+      ],
+      [
+       23,
+       "(13-15)% more Spell Damage / +(25-28) to maximum Mana"
+      ],
+      [
+       38,
+       "(16-18)% more Spell Damage / +(29-33) to maximum Mana"
+      ],
+      [
+       46,
+       "(19-21)% more Spell Damage / +(34-37) to maximum Mana"
+      ],
+      [
+       60,
+       "(22-24)% more Spell Damage / +(38-41) to maximum Mana"
+      ],
+      [
+       80,
+       "(25-28)% more Spell Damage / +(42-45) to maximum Mana"
+      ]
+     ]
+    },
+    {
+     "group": "IncreasedCastSpeed",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "#% increased Cast Speed"
+     ],
+     "why": "faster walls and comets",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 15,
+       "roll": "(13-15)% increased Cast Speed"
+      },
+      "campaign": {
+       "req_ilvl": 45,
+       "roll": "(19-21)% increased Cast Speed"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(22-24)% increased Cast Speed"
+      },
+      "top": {
+       "req_ilvl": 80,
+       "roll": "(28-30)% increased Cast Speed"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "(9-12)% increased Cast Speed"
+      ],
+      [
+       15,
+       "(13-15)% increased Cast Speed"
+      ],
+      [
+       30,
+       "(16-18)% increased Cast Speed"
+      ],
+      [
+       45,
+       "(19-21)% increased Cast Speed"
+      ],
+      [
+       60,
+       "(22-24)% increased Cast Speed"
+      ],
+      [
+       70,
+       "(25-27)% increased Cast Speed"
+      ],
+      [
+       80,
+       "(28-30)% increased Cast Speed"
+      ]
+     ]
+    },
+    {
+     "group": "IgniteChanceIncrease",
+     "type": "suffix",
+     "weight": 5,
+     "text": [
+      "#% increased Flammability Magnitude"
+     ],
+     "why": "more ignites",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 15,
+       "roll": "(51-60)% increased Flammability Magnitude"
+      },
+      "campaign": {
+       "req_ilvl": 45,
+       "roll": "(71-80)% increased Flammability Magnitude"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(81-90)% increased Flammability Magnitude"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "(91-100)% increased Flammability Magnitude"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       15,
+       "(51-60)% increased Flammability Magnitude"
+      ],
+      [
+       30,
+       "(61-70)% increased Flammability Magnitude"
+      ],
+      [
+       45,
+       "(71-80)% increased Flammability Magnitude"
+      ],
+      [
+       60,
+       "(81-90)% increased Flammability Magnitude"
+      ],
+      [
+       75,
+       "(91-100)% increased Flammability Magnitude"
+      ]
+     ]
+    },
+    {
+     "group": "SpellChanceToFireTwoAdditionalProjectiles",
+     "type": "suffix",
+     "weight": 5,
+     "text": [
+      "#% chance for Spell Skills to fire # additional Projectiles"
+     ],
+     "why": "wider fireballs",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 45,
+       "roll": "(10-15)% chance for Spell Skills to fire 2 additional Projectiles"
+      },
+      "first_maps": {
+       "req_ilvl": 45,
+       "roll": "(10-15)% chance for Spell Skills to fire 2 additional Projectiles"
+      },
+      "top": {
+       "req_ilvl": 78,
+       "roll": "(16-20)% chance for Spell Skills to fire 2 additional Projectiles"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       45,
+       "(10-15)% chance for Spell Skills to fire 2 additional Projectiles"
+      ],
+      [
+       78,
+       "(16-20)% chance for Spell Skills to fire 2 additional Projectiles"
+      ]
+     ]
+    },
+    {
+     "group": "IncreasedMana",
+     "type": "prefix",
+     "weight": 5,
+     "text": [
+      "+# to maximum Mana"
+     ],
+     "why": "mana sustain",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(25-34) to maximum Mana"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(65-79) to maximum Mana"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "+(125-149) to maximum Mana"
+      },
+      "top": {
+       "req_ilvl": 70,
+       "roll": "+(150-164) to maximum Mana"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-14) to maximum Mana"
+      ],
+      [
+       6,
+       "+(15-24) to maximum Mana"
+      ],
+      [
+       16,
+       "+(25-34) to maximum Mana"
+      ],
+      [
+       25,
+       "+(35-54) to maximum Mana"
+      ],
+      [
+       33,
+       "+(55-64) to maximum Mana"
+      ],
+      [
+       38,
+       "+(65-79) to maximum Mana"
+      ],
+      [
+       46,
+       "+(80-89) to maximum Mana"
+      ],
+      [
+       54,
+       "+(90-104) to maximum Mana"
+      ],
+      [
+       60,
+       "+(105-124) to maximum Mana"
+      ],
+      [
+       65,
+       "+(125-149) to maximum Mana"
+      ],
+      [
+       70,
+       "+(150-164) to maximum Mana"
+      ]
+     ]
+    },
+    {
+     "group": "SpellCriticalStrikeChance",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "#% increased Critical Hit Chance for Spells"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 11,
+       "roll": "(27-33)% increased Critical Hit Chance for Spells"
+      },
+      "campaign": {
+       "req_ilvl": 41,
+       "roll": "(47-53)% increased Critical Hit Chance for Spells"
+      },
+      "first_maps": {
+       "req_ilvl": 59,
+       "roll": "(54-59)% increased Critical Hit Chance for Spells"
+      },
+      "top": {
+       "req_ilvl": 76,
+       "roll": "(60-73)% increased Critical Hit Chance for Spells"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       11,
+       "(27-33)% increased Critical Hit Chance for Spells"
+      ],
+      [
+       21,
+       "(34-39)% increased Critical Hit Chance for Spells"
+      ],
+      [
+       28,
+       "(40-46)% increased Critical Hit Chance for Spells"
+      ],
+      [
+       41,
+       "(47-53)% increased Critical Hit Chance for Spells"
+      ],
+      [
+       59,
+       "(54-59)% increased Critical Hit Chance for Spells"
+      ],
+      [
+       76,
+       "(60-73)% increased Critical Hit Chance for Spells"
+      ]
+     ]
+    },
+    {
+     "group": "ManaRegeneration",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "#% increased Mana Regeneration Rate"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 1,
+       "roll": "(10-19)% increased Mana Regeneration Rate"
+      },
+      "campaign": {
+       "req_ilvl": 42,
+       "roll": "(40-49)% increased Mana Regeneration Rate"
+      },
+      "first_maps": {
+       "req_ilvl": 55,
+       "roll": "(50-59)% increased Mana Regeneration Rate"
+      },
+      "top": {
+       "req_ilvl": 79,
+       "roll": "(60-69)% increased Mana Regeneration Rate"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "(10-19)% increased Mana Regeneration Rate"
+      ],
+      [
+       18,
+       "(20-29)% increased Mana Regeneration Rate"
+      ],
+      [
+       29,
+       "(30-39)% increased Mana Regeneration Rate"
+      ],
+      [
+       42,
+       "(40-49)% increased Mana Regeneration Rate"
+      ],
+      [
+       55,
+       "(50-59)% increased Mana Regeneration Rate"
+      ],
+      [
+       79,
+       "(60-69)% increased Mana Regeneration Rate"
+      ]
+     ]
+    },
+    {
+     "group": "ElementalExposureEffect",
+     "type": "suffix",
+     "weight": 3,
+     "text": [
+      "#% increased Exposure Effect"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 40,
+       "roll": "(25-40)% increased Exposure Effect"
+      },
+      "first_maps": {
+       "req_ilvl": 40,
+       "roll": "(25-40)% increased Exposure Effect"
+      },
+      "top": {
+       "req_ilvl": 70,
+       "roll": "(41-55)% increased Exposure Effect"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       40,
+       "(25-40)% increased Exposure Effect"
+      ],
+      [
+       70,
+       "(41-55)% increased Exposure Effect"
+      ]
+     ]
+    }
+   ],
+   "bases": {
+    "lvl_1_15": [
+     {
+      "name": "Siphoning Wand",
+      "req_level": 11,
+      "int": 23,
+      "implicit": "Grants Skill: Level (1-20) Power Siphon"
+     },
+     {
+      "name": "Attuned Wand",
+      "req_level": 0,
+      "implicit": "Grants Skill: Level (1-20) Mana Drain"
+     }
+    ],
+    "lvl_16_31": [
+     {
+      "name": "Volatile Wand",
+      "req_level": 16,
+      "int": 31,
+      "implicit": "Grants Skill: Level (1-20) Volatile Dead"
+     }
+    ],
+    "lvl_33_45": [
+     {
+      "name": "Searing Wand",
+      "req_level": 45,
+      "int": 80,
+      "implicit": "Grants Skill: Level (1-20) Burning Effigy"
+     },
+     {
+      "name": "Acrid Wand",
+      "req_level": 33,
+      "int": 60,
+      "implicit": "Grants Skill: Level (1-20) Decompose"
+     }
+    ],
+    "lvl_46_60": [
+     {
+      "name": "Critical Wand",
+      "req_level": 54,
+      "int": 96,
+      "implicit": "Grants Skill: Level (1-20) Chaos Bolt"
+     },
+     {
+      "name": "Torture Wand",
+      "req_level": 49,
+      "int": 87,
+      "implicit": "Grants Skill: Level (1-20) Chaos Bolt"
+     }
+    ],
+    "lvl_61_plus": [
+     {
+      "name": "Twisted Wand",
+      "req_level": 65,
+      "int": 114,
+      "implicit": "Grants Skill: Level (1-20) Coiling Bolts"
+     },
+     {
+      "name": "Runic Fork",
+      "req_level": 65,
+      "int": 114
+     },
+     {
+      "name": "Dueling Wand",
+      "req_level": 61,
+      "int": 108,
+      "implicit": "Grants Skill: Level (1-20) Spellslinger"
+     }
+    ]
+   },
+   "base_pick": "Attuned Wand early; Volatile Wand (16, fire) or Searing Wand (45, fire) later. Fire bases only roll fire/neutral spell mods, which helps crafting."
+  },
+  "staff": {
+   "affixes": [
+    {
+     "group": "GlobalIncreaseFireSpellSkillGemLevelWeapon",
+     "type": "prefix",
+     "weight": 10,
+     "text": [
+      "+# to Level of all Fire Spell Skills"
+     ],
+     "why": "biggest fire upgrade",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 2,
+       "roll": "+1 to Level of all Fire Spell Skills"
+      },
+      "campaign": {
+       "req_ilvl": 36,
+       "roll": "+3 to Level of all Fire Spell Skills"
+      },
+      "first_maps": {
+       "req_ilvl": 55,
+       "roll": "+4 to Level of all Fire Spell Skills"
+      },
+      "top": {
+       "req_ilvl": 78,
+       "roll": "+5 to Level of all Fire Spell Skills"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       2,
+       "+1 to Level of all Fire Spell Skills"
+      ],
+      [
+       18,
+       "+2 to Level of all Fire Spell Skills"
+      ],
+      [
+       36,
+       "+3 to Level of all Fire Spell Skills"
+      ],
+      [
+       55,
+       "+4 to Level of all Fire Spell Skills"
+      ],
+      [
+       78,
+       "+5 to Level of all Fire Spell Skills"
+      ]
+     ]
+    },
+    {
+     "group": "StaffMoreSpellDamage",
+     "type": "prefix",
+     "weight": 10,
+     "text": [
+      "#% more Spell Damage"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(44-50)% more Spell Damage"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(51-57)% more Spell Damage"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(67-76)% more Spell Damage"
+      },
+      "top": {
+       "req_ilvl": 80,
+       "roll": "(88-99)% more Spell Damage"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "(32-37)% more Spell Damage"
+      ],
+      [
+       8,
+       "(38-43)% more Spell Damage"
+      ],
+      [
+       16,
+       "(44-50)% more Spell Damage"
+      ],
+      [
+       33,
+       "(51-57)% more Spell Damage"
+      ],
+      [
+       46,
+       "(58-66)% more Spell Damage"
+      ],
+      [
+       60,
+       "(67-76)% more Spell Damage"
+      ],
+      [
+       70,
+       "(77-87)% more Spell Damage"
+      ],
+      [
+       80,
+       "(88-99)% more Spell Damage"
+      ]
+     ]
+    },
+    {
+     "group": "GlobalIncreaseSpellSkillGemLevelWeapon",
+     "type": "prefix",
+     "weight": 9,
+     "text": [
+      "+# to Level of all Spell Skills"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 5,
+       "roll": "+1 to Level of all Spell Skills"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "+2 to Level of all Spell Skills"
+      },
+      "first_maps": {
+       "req_ilvl": 55,
+       "roll": "+3 to Level of all Spell Skills"
+      },
+      "top": {
+       "req_ilvl": 78,
+       "roll": "+4 to Level of all Spell Skills"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       5,
+       "+1 to Level of all Spell Skills"
+      ],
+      [
+       33,
+       "+2 to Level of all Spell Skills"
+      ],
+      [
+       55,
+       "+3 to Level of all Spell Skills"
+      ],
+      [
+       78,
+       "+4 to Level of all Spell Skills"
+      ]
+     ]
+    },
+    {
+     "group": "StaffMoreSpellDamageManaHybrid",
+     "type": "prefix",
+     "weight": 9,
+     "text": [
+      "#% more Spell Damage",
+      "+# to maximum Mana"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 11,
+       "roll": "(15-18)% more Spell Damage / +(41-48) to maximum Mana"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "(22-25)% more Spell Damage / +(57-66) to maximum Mana"
+      },
+      "first_maps": {
+       "req_ilvl": 63,
+       "roll": "(31-34)% more Spell Damage / +(75-82) to maximum Mana"
+      },
+      "top": {
+       "req_ilvl": 79,
+       "roll": "(35-40)% more Spell Damage / +(83-90) to maximum Mana"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       2,
+       "(11-14)% more Spell Damage / +(34-40) to maximum Mana"
+      ],
+      [
+       11,
+       "(15-18)% more Spell Damage / +(41-48) to maximum Mana"
+      ],
+      [
+       23,
+       "(19-21)% more Spell Damage / +(49-56) to maximum Mana"
+      ],
+      [
+       38,
+       "(22-25)% more Spell Damage / +(57-66) to maximum Mana"
+      ],
+      [
+       48,
+       "(26-30)% more Spell Damage / +(67-74) to maximum Mana"
+      ],
+      [
+       63,
+       "(31-34)% more Spell Damage / +(75-82) to maximum Mana"
+      ],
+      [
+       79,
+       "(35-40)% more Spell Damage / +(83-90) to maximum Mana"
+      ]
+     ]
+    },
+    {
+     "group": "DamageGainedAsFire",
+     "type": "prefix",
+     "weight": 9,
+     "text": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "Gain (31-36)% of Damage as Extra Fire Damage"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "Gain (37-42)% of Damage as Extra Fire Damage"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "Gain (49-54)% of Damage as Extra Fire Damage"
+      },
+      "top": {
+       "req_ilvl": 80,
+       "roll": "Gain (55-60)% of Damage as Extra Fire Damage"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       5,
+       "Gain (26-30)% of Damage as Extra Fire Damage"
+      ],
+      [
+       16,
+       "Gain (31-36)% of Damage as Extra Fire Damage"
+      ],
+      [
+       33,
+       "Gain (37-42)% of Damage as Extra Fire Damage"
+      ],
+      [
+       46,
+       "Gain (43-48)% of Damage as Extra Fire Damage"
+      ],
+      [
+       60,
+       "Gain (49-54)% of Damage as Extra Fire Damage"
+      ],
+      [
+       80,
+       "Gain (55-60)% of Damage as Extra Fire Damage"
+      ]
+     ]
+    },
+    {
+     "group": "IncreasedCastSpeed",
+     "type": "suffix",
+     "weight": 8,
+     "text": [
+      "#% increased Cast Speed"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 15,
+       "roll": "(19-23)% increased Cast Speed"
+      },
+      "campaign": {
+       "req_ilvl": 45,
+       "roll": "(29-33)% increased Cast Speed"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(34-37)% increased Cast Speed"
+      },
+      "top": {
+       "req_ilvl": 80,
+       "roll": "(43-48)% increased Cast Speed"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "(14-18)% increased Cast Speed"
+      ],
+      [
+       15,
+       "(19-23)% increased Cast Speed"
+      ],
+      [
+       30,
+       "(24-28)% increased Cast Speed"
+      ],
+      [
+       45,
+       "(29-33)% increased Cast Speed"
+      ],
+      [
+       60,
+       "(34-37)% increased Cast Speed"
+      ],
+      [
+       70,
+       "(38-42)% increased Cast Speed"
+      ],
+      [
+       80,
+       "(43-48)% increased Cast Speed"
+      ]
+     ]
+    },
+    {
+     "group": "IgniteChanceIncrease",
+     "type": "suffix",
+     "weight": 5,
+     "text": [
+      "#% increased Flammability Magnitude"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 15,
+       "roll": "(51-60)% increased Flammability Magnitude"
+      },
+      "campaign": {
+       "req_ilvl": 45,
+       "roll": "(71-80)% increased Flammability Magnitude"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(81-90)% increased Flammability Magnitude"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "(91-100)% increased Flammability Magnitude"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       15,
+       "(51-60)% increased Flammability Magnitude"
+      ],
+      [
+       30,
+       "(61-70)% increased Flammability Magnitude"
+      ],
+      [
+       45,
+       "(71-80)% increased Flammability Magnitude"
+      ],
+      [
+       60,
+       "(81-90)% increased Flammability Magnitude"
+      ],
+      [
+       75,
+       "(91-100)% increased Flammability Magnitude"
+      ]
+     ]
+    },
+    {
+     "group": "SpellChanceToFireTwoAdditionalProjectiles",
+     "type": "suffix",
+     "weight": 5,
+     "text": [
+      "#% chance for Spell Skills to fire # additional Projectiles"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 45,
+       "roll": "(10-15)% chance for Spell Skills to fire 2 additional Projectiles"
+      },
+      "first_maps": {
+       "req_ilvl": 45,
+       "roll": "(10-15)% chance for Spell Skills to fire 2 additional Projectiles"
+      },
+      "top": {
+       "req_ilvl": 78,
+       "roll": "(16-20)% chance for Spell Skills to fire 2 additional Projectiles"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       45,
+       "(10-15)% chance for Spell Skills to fire 2 additional Projectiles"
+      ],
+      [
+       78,
+       "(16-20)% chance for Spell Skills to fire 2 additional Projectiles"
+      ]
+     ]
+    },
+    {
+     "group": "IncreasedMana",
+     "type": "prefix",
+     "weight": 5,
+     "text": [
+      "+# to maximum Mana"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(49-68) to maximum Mana"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(129-158) to maximum Mana"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "+(249-298) to maximum Mana"
+      },
+      "top": {
+       "req_ilvl": 70,
+       "roll": "+(299-328) to maximum Mana"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(20-28) to maximum Mana"
+      ],
+      [
+       6,
+       "+(29-48) to maximum Mana"
+      ],
+      [
+       16,
+       "+(49-68) to maximum Mana"
+      ],
+      [
+       25,
+       "+(69-108) to maximum Mana"
+      ],
+      [
+       33,
+       "+(109-128) to maximum Mana"
+      ],
+      [
+       38,
+       "+(129-158) to maximum Mana"
+      ],
+      [
+       46,
+       "+(159-178) to maximum Mana"
+      ],
+      [
+       54,
+       "+(179-208) to maximum Mana"
+      ],
+      [
+       60,
+       "+(209-248) to maximum Mana"
+      ],
+      [
+       65,
+       "+(249-298) to maximum Mana"
+      ],
+      [
+       70,
+       "+(299-328) to maximum Mana"
+      ]
+     ]
+    }
+   ],
+   "bases": {
+    "lvl_1_15": [
+     {
+      "name": "Gothic Quarterstaff",
+      "req_level": 11,
+      "int": 9
+     },
+     {
+      "name": "Ashen Staff",
+      "req_level": 0,
+      "implicit": "Grants Skill: Level (1-20) Firebolt"
+     },
+     {
+      "name": "Wrapped Quarterstaff",
+      "req_level": 0
+     }
+    ],
+    "lvl_16_31": [
+     {
+      "name": "Steelpoint Quarterstaff",
+      "req_level": 28,
+      "int": 18
+     },
+     {
+      "name": "Chiming Staff",
+      "req_level": 25,
+      "int": 46,
+      "implicit": "Grants Skill: Level (1-20) Sigil of Power"
+     },
+     {
+      "name": "Crescent Quarterstaff",
+      "req_level": 20,
+      "int": 14,
+      "implicit": "Freeze you inflict can be Consumed +1 times before being removed"
+     }
+    ],
+    "lvl_33_45": [
+     {
+      "name": "Hefty Quarterstaff",
+      "req_level": 45,
+      "int": 26,
+      "implicit": "(20-50)% chance to Daze on Hit"
+     },
+     {
+      "name": "Reaching Quarterstaff",
+      "req_level": 45,
+      "int": 26,
+      "implicit": "16% increased Melee Strike Range with this weapon"
+     },
+     {
+      "name": "Barrier Quarterstaff",
+      "req_level": 37,
+      "int": 22,
+      "implicit": "+(12-18)% to Block chance"
+     }
+    ],
+    "lvl_46_60": [
+     {
+      "name": "Bladed Quarterstaff",
+      "req_level": 59,
+      "int": 33
+     },
+     {
+      "name": "Sanctified Staff",
+      "req_level": 58,
+      "int": 102,
+      "implicit": "Grants Skill: Level (1-20) Consecrate"
+     },
+     {
+      "name": "Graceful Quarterstaff",
+      "req_level": 58,
+      "int": 32,
+      "implicit": "Gain 1 Tailwind after expending a total of 10 Combo"
+     }
+    ],
+    "lvl_61_plus": [
+     {
+      "name": "Aegis Quarterstaff",
+      "req_level": 79,
+      "int": 50,
+      "implicit": "+(12-18)% to Block chance"
+     },
+     {
+      "name": "Bolting Quarterstaff",
+      "req_level": 78,
+      "int": 50
+     },
+     {
+      "name": "Dreaming Quarterstaff",
+      "req_level": 78,
+      "int": 50,
+      "implicit": "50% increased Broken Stance Magnitude"
+     }
+    ]
+   },
+   "base_pick": "Ashen Staff (Firebolt) early, Pyrophyte Staff (16, Solar Orb) next."
+  },
+  "sceptre": {
+   "affixes": [
+    {
+     "group": "LocalIncreasedSpiritPercent",
+     "type": "prefix",
+     "weight": 10,
+     "text": [
+      "#% increased Spirit"
+     ],
+     "why": "more minions",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(33-38)% increased Spirit"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(39-44)% increased Spirit"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(51-55)% increased Spirit"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "(61-65)% increased Spirit"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "(20-26)% increased Spirit"
+      ],
+      [
+       8,
+       "(27-32)% increased Spirit"
+      ],
+      [
+       16,
+       "(33-38)% increased Spirit"
+      ],
+      [
+       33,
+       "(39-44)% increased Spirit"
+      ],
+      [
+       46,
+       "(45-50)% increased Spirit"
+      ],
+      [
+       60,
+       "(51-55)% increased Spirit"
+      ],
+      [
+       75,
+       "(56-60)% increased Spirit"
+      ],
+      [
+       82,
+       "(61-65)% increased Spirit"
+      ]
+     ]
+    },
+    {
+     "group": "GlobalIncreaseMinionSpellSkillGemLevelWeapon",
+     "type": "prefix",
+     "weight": 10,
+     "text": [
+      "+# to Level of all Minion Skills"
+     ],
+     "why": "hounds, spirits, arsonists",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 2,
+       "roll": "+1 to Level of all Minion Skills"
+      },
+      "campaign": {
+       "req_ilvl": 25,
+       "roll": "+2 to Level of all Minion Skills"
+      },
+      "first_maps": {
+       "req_ilvl": 55,
+       "roll": "+3 to Level of all Minion Skills"
+      },
+      "top": {
+       "req_ilvl": 78,
+       "roll": "+4 to Level of all Minion Skills"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       2,
+       "+1 to Level of all Minion Skills"
+      ],
+      [
+       25,
+       "+2 to Level of all Minion Skills"
+      ],
+      [
+       55,
+       "+3 to Level of all Minion Skills"
+      ],
+      [
+       78,
+       "+4 to Level of all Minion Skills"
+      ]
+     ]
+    },
+    {
+     "group": "LocalIncreasedSpiritAndMana",
+     "type": "prefix",
+     "weight": 9,
+     "text": [
+      "#% increased Spirit",
+      "+# to maximum Mana"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 11,
+       "roll": "(15-18)% increased Spirit / +(21-24) to maximum Mana"
+      },
+      "campaign": {
+       "req_ilvl": 36,
+       "roll": "(23-26)% increased Spirit / +(29-33) to maximum Mana"
+      },
+      "first_maps": {
+       "req_ilvl": 58,
+       "roll": "(31-34)% increased Spirit / +(38-41) to maximum Mana"
+      },
+      "top": {
+       "req_ilvl": 70,
+       "roll": "(35-38)% increased Spirit / +(42-45) to maximum Mana"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       2,
+       "(10-14)% increased Spirit / +(17-20) to maximum Mana"
+      ],
+      [
+       11,
+       "(15-18)% increased Spirit / +(21-24) to maximum Mana"
+      ],
+      [
+       26,
+       "(19-22)% increased Spirit / +(25-28) to maximum Mana"
+      ],
+      [
+       36,
+       "(23-26)% increased Spirit / +(29-33) to maximum Mana"
+      ],
+      [
+       48,
+       "(27-30)% increased Spirit / +(34-37) to maximum Mana"
+      ],
+      [
+       58,
+       "(31-34)% increased Spirit / +(38-41) to maximum Mana"
+      ],
+      [
+       70,
+       "(35-38)% increased Spirit / +(42-45) to maximum Mana"
+      ]
+     ]
+    },
+    {
+     "group": "AlliesInPresenceAllDamage",
+     "type": "prefix",
+     "weight": 7,
+     "text": [
+      "Allies in your Presence deal #% increased Damage"
+     ],
+     "why": "buffs minions in presence",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "Allies in your Presence deal (45-54)% increased Damage"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "Allies in your Presence deal (55-64)% increased Damage"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "Allies in your Presence deal (75-89)% increased Damage"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "Allies in your Presence deal (105-119)% increased Damage"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "Allies in your Presence deal (25-34)% increased Damage"
+      ],
+      [
+       8,
+       "Allies in your Presence deal (35-44)% increased Damage"
+      ],
+      [
+       16,
+       "Allies in your Presence deal (45-54)% increased Damage"
+      ],
+      [
+       33,
+       "Allies in your Presence deal (55-64)% increased Damage"
+      ],
+      [
+       46,
+       "Allies in your Presence deal (65-74)% increased Damage"
+      ],
+      [
+       60,
+       "Allies in your Presence deal (75-89)% increased Damage"
+      ],
+      [
+       70,
+       "Allies in your Presence deal (90-104)% increased Damage"
+      ],
+      [
+       82,
+       "Allies in your Presence deal (105-119)% increased Damage"
+      ]
+     ]
+    },
+    {
+     "group": "AlliesInPresenceIncreasedCastSpeed",
+     "type": "suffix",
+     "weight": 6,
+     "text": [
+      "Allies in your Presence have #% increased Cast Speed"
+     ],
+     "why": "caster minions",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 6,
+       "roll": "Allies in your Presence have (5-8)% increased Cast Speed"
+      },
+      "campaign": {
+       "req_ilvl": 36,
+       "roll": "Allies in your Presence have (13-16)% increased Cast Speed"
+      },
+      "first_maps": {
+       "req_ilvl": 56,
+       "roll": "Allies in your Presence have (17-20)% increased Cast Speed"
+      },
+      "top": {
+       "req_ilvl": 56,
+       "roll": "Allies in your Presence have (17-20)% increased Cast Speed"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       6,
+       "Allies in your Presence have (5-8)% increased Cast Speed"
+      ],
+      [
+       21,
+       "Allies in your Presence have (9-12)% increased Cast Speed"
+      ],
+      [
+       36,
+       "Allies in your Presence have (13-16)% increased Cast Speed"
+      ],
+      [
+       56,
+       "Allies in your Presence have (17-20)% increased Cast Speed"
+      ]
+     ]
+    },
+    {
+     "group": "MinionLife",
+     "type": "suffix",
+     "weight": 5,
+     "text": [
+      "Minions have #% increased maximum Life"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "Minions have (26-30)% increased maximum Life"
+      },
+      "campaign": {
+       "req_ilvl": 32,
+       "roll": "Minions have (31-35)% increased maximum Life"
+      },
+      "first_maps": {
+       "req_ilvl": 64,
+       "roll": "Minions have (41-45)% increased maximum Life"
+      },
+      "top": {
+       "req_ilvl": 80,
+       "roll": "Minions have (46-50)% increased maximum Life"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       2,
+       "Minions have (21-25)% increased maximum Life"
+      ],
+      [
+       16,
+       "Minions have (26-30)% increased maximum Life"
+      ],
+      [
+       32,
+       "Minions have (31-35)% increased maximum Life"
+      ],
+      [
+       48,
+       "Minions have (36-40)% increased maximum Life"
+      ],
+      [
+       64,
+       "Minions have (41-45)% increased maximum Life"
+      ],
+      [
+       80,
+       "Minions have (46-50)% increased maximum Life"
+      ]
+     ]
+    },
+    {
+     "group": "AlliesInPresenceAllResistances",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "Allies in your Presence have +#% to all Elemental Resistances"
+     ],
+     "why": "minion survival",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "Allies in your Presence have +(3-5)% to all Elemental Resistances"
+      },
+      "campaign": {
+       "req_ilvl": 40,
+       "roll": "Allies in your Presence have +(9-11)% to all Elemental Resistances"
+      },
+      "first_maps": {
+       "req_ilvl": 54,
+       "roll": "Allies in your Presence have +(12-14)% to all Elemental Resistances"
+      },
+      "top": {
+       "req_ilvl": 80,
+       "roll": "Allies in your Presence have +(17-18)% to all Elemental Resistances"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       12,
+       "Allies in your Presence have +(3-5)% to all Elemental Resistances"
+      ],
+      [
+       26,
+       "Allies in your Presence have +(6-8)% to all Elemental Resistances"
+      ],
+      [
+       40,
+       "Allies in your Presence have +(9-11)% to all Elemental Resistances"
+      ],
+      [
+       54,
+       "Allies in your Presence have +(12-14)% to all Elemental Resistances"
+      ],
+      [
+       68,
+       "Allies in your Presence have +(15-16)% to all Elemental Resistances"
+      ],
+      [
+       80,
+       "Allies in your Presence have +(17-18)% to all Elemental Resistances"
+      ]
+     ]
+    },
+    {
+     "group": "AlliesInPresenceLifeRegeneration",
+     "type": "suffix",
+     "weight": 3,
+     "text": [
+      "Allies in your Presence Regenerate # Life per second"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 11,
+       "roll": "Allies in your Presence Regenerate (3.1-4) Life per second"
+      },
+      "campaign": {
+       "req_ilvl": 35,
+       "roll": "Allies in your Presence Regenerate (9.1-13) Life per second"
+      },
+      "first_maps": {
+       "req_ilvl": 58,
+       "roll": "Allies in your Presence Regenerate (18.1-23) Life per second"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "Allies in your Presence Regenerate (29.1-33) Life per second"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "Allies in your Presence Regenerate (1-2) Life per second"
+      ],
+      [
+       5,
+       "Allies in your Presence Regenerate (2.1-3) Life per second"
+      ],
+      [
+       11,
+       "Allies in your Presence Regenerate (3.1-4) Life per second"
+      ],
+      [
+       17,
+       "Allies in your Presence Regenerate (4.1-6) Life per second"
+      ],
+      [
+       26,
+       "Allies in your Presence Regenerate (6.1-9) Life per second"
+      ],
+      [
+       35,
+       "Allies in your Presence Regenerate (9.1-13) Life per second"
+      ],
+      [
+       47,
+       "Allies in your Presence Regenerate (13.1-18) Life per second"
+      ],
+      [
+       58,
+       "Allies in your Presence Regenerate (18.1-23) Life per second"
+      ],
+      [
+       68,
+       "Allies in your Presence Regenerate (23.1-29) Life per second"
+      ],
+      [
+       75,
+       "Allies in your Presence Regenerate (29.1-33) Life per second"
+      ]
+     ]
+    },
+    {
+     "group": "AlliesInPresenceAddedFireDamage",
+     "type": "prefix",
+     "weight": 2,
+     "text": [
+      "Allies in your Presence deal # to # added Attack Fire Damage"
+     ],
+     "why": "attack damage only",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "Allies in your Presence deal (6-8) to (10-13) added Attack Fire Damage"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "Allies in your Presence deal (9-11) to (14-17) added Attack Fire Damage"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "Allies in your Presence deal (20-24) to (31-38) added Attack Fire Damage"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "Allies in your Presence deal (25-29) to (39-45) added Attack Fire Damage"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "Allies in your Presence deal (1-2) to (3-4) added Attack Fire Damage"
+      ],
+      [
+       8,
+       "Allies in your Presence deal (3-5) to (6-9) added Attack Fire Damage"
+      ],
+      [
+       16,
+       "Allies in your Presence deal (6-8) to (10-13) added Attack Fire Damage"
+      ],
+      [
+       33,
+       "Allies in your Presence deal (9-11) to (14-17) added Attack Fire Damage"
+      ],
+      [
+       46,
+       "Allies in your Presence deal (12-13) to (18-20) added Attack Fire Damage"
+      ],
+      [
+       54,
+       "Allies in your Presence deal (14-16) to (21-26) added Attack Fire Damage"
+      ],
+      [
+       60,
+       "Allies in your Presence deal (17-19) to (27-30) added Attack Fire Damage"
+      ],
+      [
+       65,
+       "Allies in your Presence deal (20-24) to (31-38) added Attack Fire Damage"
+      ],
+      [
+       75,
+       "Allies in your Presence deal (25-29) to (39-45) added Attack Fire Damage"
+      ]
+     ]
+    },
+    {
+     "group": "PresenceRadius",
+     "type": "suffix",
+     "weight": 2,
+     "text": [
+      "#% increased Presence Area of Effect"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 40,
+       "roll": "(46-55)% increased Presence Area of Effect"
+      },
+      "first_maps": {
+       "req_ilvl": 56,
+       "roll": "(56-65)% increased Presence Area of Effect"
+      },
+      "top": {
+       "req_ilvl": 72,
+       "roll": "(66-80)% increased Presence Area of Effect"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       23,
+       "(36-45)% increased Presence Area of Effect"
+      ],
+      [
+       40,
+       "(46-55)% increased Presence Area of Effect"
+      ],
+      [
+       56,
+       "(56-65)% increased Presence Area of Effect"
+      ],
+      [
+       72,
+       "(66-80)% increased Presence Area of Effect"
+      ]
+     ]
+    }
+   ],
+   "bases": {
+    "lvl_1_15": [
+     {
+      "name": "Lupine Sceptre",
+      "req_level": 12,
+      "int": 24,
+      "implicit": "Grants Skill: Level (1-20) Skeletal Warrior Minion"
+     },
+     {
+      "name": "Stoic Sceptre",
+      "req_level": 6,
+      "int": 12,
+      "implicit": "Grants Skill: Level (1-20) Discipline"
+     },
+     {
+      "name": "Rattling Sceptre",
+      "req_level": 0,
+      "implicit": "Grants Skill: Level (1-20) Skeletal Warrior Minion"
+     }
+    ],
+    "lvl_16_31": [
+     {
+      "name": "Shrine Sceptre",
+      "req_level": 26,
+      "int": 38,
+      "implicit": "Grants Skill: Level (1-20) Purity of Fire"
+     },
+     {
+      "name": "Shrine Sceptre",
+      "req_level": 26,
+      "int": 38,
+      "implicit": "Grants Skill: Level (1-20) Purity of Ice"
+     },
+     {
+      "name": "Shrine Sceptre",
+      "req_level": 26,
+      "int": 38,
+      "implicit": "Grants Skill: Level (1-20) Purity of Lightning"
+     }
+    ],
+    "lvl_33_45": [
+     {
+      "name": "Devotional Sceptre",
+      "req_level": 45,
+      "int": 63,
+      "implicit": "Grants Skill: Level (1-20) Skeletal Warrior Minion"
+     },
+     {
+      "name": "Clasped Sceptre",
+      "req_level": 36,
+      "int": 65,
+      "implicit": "Grants Skill: Level (1-20) Heart of Ice"
+     },
+     {
+      "name": "Devouring Sceptre",
+      "req_level": 33,
+      "int": 60,
+      "implicit": "Grants Skill: Level (1-20) Skeletal Warrior Minion"
+     }
+    ],
+    "lvl_46_60": [
+     {
+      "name": "Chronal Sceptre",
+      "req_level": 58,
+      "int": 102,
+      "implicit": "Grants Skill: Level (1-20) Transience"
+     },
+     {
+      "name": "Aromatic Sceptre",
+      "req_level": 54,
+      "int": 96,
+      "implicit": "Grants Skill: Level (1-20) Skeletal Warrior Minion"
+     },
+     {
+      "name": "Wrath Sceptre",
+      "req_level": 49,
+      "int": 87,
+      "implicit": "Grants Skill: Level (1-20) Fulmination"
+     }
+    ],
+    "lvl_61_plus": [
+     {
+      "name": "Hallowed Sceptre",
+      "req_level": 61,
+      "int": 108,
+      "implicit": "Grants Skill: Level (1-20) Skeletal Warrior Minion"
+     }
+    ]
+   },
+   "base_pick": "Every sceptre has 100 base Spirit. Rattling Sceptre at level 1; keep whichever has the best Spirit and minion mods."
+  },
+  "focus": {
+   "affixes": [
+    {
+     "group": "GlobalIncreaseSpellSkillGemLevel",
+     "type": "prefix",
+     "weight": 9,
+     "text": [
+      "+# to Level of all Spell Skills"
+     ],
+     "why": "+1 only",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "+1 to Level of all Spell Skills"
+      },
+      "first_maps": {
+       "req_ilvl": 33,
+       "roll": "+1 to Level of all Spell Skills"
+      },
+      "top": {
+       "req_ilvl": 33,
+       "roll": "+1 to Level of all Spell Skills"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       33,
+       "+1 to Level of all Spell Skills"
+      ]
+     ]
+    },
+    {
+     "group": "FocusMoreSpellDamage",
+     "type": "prefix",
+     "weight": 8,
+     "text": [
+      "#% more Spell Damage"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "(13-15)% more Spell Damage"
+      },
+      "campaign": {
+       "req_ilvl": 40,
+       "roll": "(18-19)% more Spell Damage"
+      },
+      "first_maps": {
+       "req_ilvl": 55,
+       "roll": "(20-21)% more Spell Damage"
+      },
+      "top": {
+       "req_ilvl": 55,
+       "roll": "(20-21)% more Spell Damage"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "(10-12)% more Spell Damage"
+      ],
+      [
+       12,
+       "(13-15)% more Spell Damage"
+      ],
+      [
+       25,
+       "(16-17)% more Spell Damage"
+      ],
+      [
+       40,
+       "(18-19)% more Spell Damage"
+      ],
+      [
+       55,
+       "(20-21)% more Spell Damage"
+      ]
+     ]
+    },
+    {
+     "group": "LocalEnergyShield",
+     "type": "prefix",
+     "weight": 7,
+     "text": [
+      "+# to maximum Energy Shield"
+     ],
+     "why": "defence",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(25-30) to maximum Energy Shield"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "+(36-41) to maximum Energy Shield"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "+(74-80) to maximum Energy Shield"
+      },
+      "top": {
+       "req_ilvl": 70,
+       "roll": "+(81-90) to maximum Energy Shield"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-17) to maximum Energy Shield"
+      ],
+      [
+       8,
+       "+(18-24) to maximum Energy Shield"
+      ],
+      [
+       16,
+       "+(25-30) to maximum Energy Shield"
+      ],
+      [
+       25,
+       "+(31-35) to maximum Energy Shield"
+      ],
+      [
+       33,
+       "+(36-41) to maximum Energy Shield"
+      ],
+      [
+       46,
+       "+(42-47) to maximum Energy Shield"
+      ],
+      [
+       54,
+       "+(48-60) to maximum Energy Shield"
+      ],
+      [
+       60,
+       "+(61-73) to maximum Energy Shield"
+      ],
+      [
+       65,
+       "+(74-80) to maximum Energy Shield"
+      ],
+      [
+       70,
+       "+(81-90) to maximum Energy Shield"
+      ]
+     ]
+    },
+    {
+     "group": "IncreasedCastSpeed",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "#% increased Cast Speed"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 15,
+       "roll": "(13-15)% increased Cast Speed"
+      },
+      "campaign": {
+       "req_ilvl": 45,
+       "roll": "(19-21)% increased Cast Speed"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(22-24)% increased Cast Speed"
+      },
+      "top": {
+       "req_ilvl": 70,
+       "roll": "(25-27)% increased Cast Speed"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "(9-12)% increased Cast Speed"
+      ],
+      [
+       15,
+       "(13-15)% increased Cast Speed"
+      ],
+      [
+       30,
+       "(16-18)% increased Cast Speed"
+      ],
+      [
+       45,
+       "(19-21)% increased Cast Speed"
+      ],
+      [
+       60,
+       "(22-24)% increased Cast Speed"
+      ],
+      [
+       70,
+       "(25-27)% increased Cast Speed"
+      ]
+     ]
+    },
+    {
+     "group": "FireResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Fire Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "+(11-15)% to Fire Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 36,
+       "roll": "+(21-25)% to Fire Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Fire Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Fire Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Fire Resistance"
+      ],
+      [
+       12,
+       "+(11-15)% to Fire Resistance"
+      ],
+      [
+       24,
+       "+(16-20)% to Fire Resistance"
+      ],
+      [
+       36,
+       "+(21-25)% to Fire Resistance"
+      ],
+      [
+       48,
+       "+(26-30)% to Fire Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Fire Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Fire Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Fire Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "ColdResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Cold Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 14,
+       "roll": "+(11-15)% to Cold Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(21-25)% to Cold Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Cold Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Cold Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Cold Resistance"
+      ],
+      [
+       14,
+       "+(11-15)% to Cold Resistance"
+      ],
+      [
+       26,
+       "+(16-20)% to Cold Resistance"
+      ],
+      [
+       38,
+       "+(21-25)% to Cold Resistance"
+      ],
+      [
+       50,
+       "+(26-30)% to Cold Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Cold Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Cold Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Cold Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "LightningResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Lightning Resistance"
+     ],
+     "why": "cap 75%, biggest campaign threat",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 13,
+       "roll": "+(11-15)% to Lightning Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 37,
+       "roll": "+(21-25)% to Lightning Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Lightning Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Lightning Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Lightning Resistance"
+      ],
+      [
+       13,
+       "+(11-15)% to Lightning Resistance"
+      ],
+      [
+       25,
+       "+(16-20)% to Lightning Resistance"
+      ],
+      [
+       37,
+       "+(21-25)% to Lightning Resistance"
+      ],
+      [
+       49,
+       "+(26-30)% to Lightning Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Lightning Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Lightning Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Lightning Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "LocalEnergyShieldPercent",
+     "type": "prefix",
+     "weight": 6,
+     "text": [
+      "#% increased Energy Shield"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(27-42)% increased Energy Shield"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(43-55)% increased Energy Shield"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "(92-100)% increased Energy Shield"
+      },
+      "top": {
+       "req_ilvl": 65,
+       "roll": "(92-100)% increased Energy Shield"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       2,
+       "(15-26)% increased Energy Shield"
+      ],
+      [
+       16,
+       "(27-42)% increased Energy Shield"
+      ],
+      [
+       33,
+       "(43-55)% increased Energy Shield"
+      ],
+      [
+       46,
+       "(56-67)% increased Energy Shield"
+      ],
+      [
+       54,
+       "(68-79)% increased Energy Shield"
+      ],
+      [
+       60,
+       "(80-91)% increased Energy Shield"
+      ],
+      [
+       65,
+       "(92-100)% increased Energy Shield"
+      ]
+     ]
+    },
+    {
+     "group": "SpellCriticalStrikeChance",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "#% increased Critical Hit Chance for Spells"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 11,
+       "roll": "(27-33)% increased Critical Hit Chance for Spells"
+      },
+      "campaign": {
+       "req_ilvl": 41,
+       "roll": "(47-53)% increased Critical Hit Chance for Spells"
+      },
+      "first_maps": {
+       "req_ilvl": 59,
+       "roll": "(54-59)% increased Critical Hit Chance for Spells"
+      },
+      "top": {
+       "req_ilvl": 59,
+       "roll": "(54-59)% increased Critical Hit Chance for Spells"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       11,
+       "(27-33)% increased Critical Hit Chance for Spells"
+      ],
+      [
+       21,
+       "(34-39)% increased Critical Hit Chance for Spells"
+      ],
+      [
+       28,
+       "(40-46)% increased Critical Hit Chance for Spells"
+      ],
+      [
+       41,
+       "(47-53)% increased Critical Hit Chance for Spells"
+      ],
+      [
+       59,
+       "(54-59)% increased Critical Hit Chance for Spells"
+      ]
+     ]
+    },
+    {
+     "group": "IncreasedMana",
+     "type": "prefix",
+     "weight": 4,
+     "text": [
+      "+# to maximum Mana"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(25-34) to maximum Mana"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(65-79) to maximum Mana"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "+(125-149) to maximum Mana"
+      },
+      "top": {
+       "req_ilvl": 70,
+       "roll": "+(150-164) to maximum Mana"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-14) to maximum Mana"
+      ],
+      [
+       6,
+       "+(15-24) to maximum Mana"
+      ],
+      [
+       16,
+       "+(25-34) to maximum Mana"
+      ],
+      [
+       25,
+       "+(35-54) to maximum Mana"
+      ],
+      [
+       33,
+       "+(55-64) to maximum Mana"
+      ],
+      [
+       38,
+       "+(65-79) to maximum Mana"
+      ],
+      [
+       46,
+       "+(80-89) to maximum Mana"
+      ],
+      [
+       54,
+       "+(90-104) to maximum Mana"
+      ],
+      [
+       60,
+       "+(105-124) to maximum Mana"
+      ],
+      [
+       65,
+       "+(125-149) to maximum Mana"
+      ],
+      [
+       70,
+       "+(150-164) to maximum Mana"
+      ]
+     ]
+    },
+    {
+     "group": "ChaosResistance",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "+#% to Chaos Resistance"
+     ],
+     "why": "no penalty, nice to have",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(4-7)% to Chaos Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(12-15)% to Chaos Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 56,
+       "roll": "+(16-19)% to Chaos Resistance"
+      },
+      "top": {
+       "req_ilvl": 81,
+       "roll": "+(24-27)% to Chaos Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       16,
+       "+(4-7)% to Chaos Resistance"
+      ],
+      [
+       30,
+       "+(8-11)% to Chaos Resistance"
+      ],
+      [
+       44,
+       "+(12-15)% to Chaos Resistance"
+      ],
+      [
+       56,
+       "+(16-19)% to Chaos Resistance"
+      ],
+      [
+       68,
+       "+(20-23)% to Chaos Resistance"
+      ],
+      [
+       81,
+       "+(24-27)% to Chaos Resistance"
+      ]
+     ]
+    }
+   ],
+   "bases": {
+    "lvl_1_15": [
+     {
+      "name": "Antler Focus",
+      "req_level": 10,
+      "int": 17,
+      "base_es": 18
+     },
+     {
+      "name": "Woven Focus",
+      "req_level": 6,
+      "int": 11,
+      "base_es": 15
+     },
+     {
+      "name": "Twig Focus",
+      "req_level": 0,
+      "base_es": 12
+     }
+    ],
+    "lvl_16_31": [
+     {
+      "name": "Crystal Focus",
+      "req_level": 26,
+      "int": 38,
+      "base_es": 29
+     },
+     {
+      "name": "Tonal Focus",
+      "req_level": 22,
+      "int": 33,
+      "base_es": 26
+     },
+     {
+      "name": "Engraved Focus",
+      "req_level": 16,
+      "int": 25,
+      "base_es": 22
+     }
+    ],
+    "lvl_33_45": [
+     {
+      "name": "Wreath Focus",
+      "req_level": 45,
+      "int": 64,
+      "base_es": 42
+     },
+     {
+      "name": "Plumed Focus",
+      "req_level": 36,
+      "int": 52,
+      "base_es": 36
+     },
+     {
+      "name": "Voodoo Focus",
+      "req_level": 33,
+      "int": 48,
+      "base_es": 34
+     }
+    ],
+    "lvl_46_60": [
+     {
+      "name": "Cultist Focus",
+      "req_level": 59,
+      "int": 83,
+      "base_es": 52
+     },
+     {
+      "name": "Radiant Focus",
+      "req_level": 57,
+      "int": 81,
+      "base_es": 51
+     },
+     {
+      "name": "Attuned Focus",
+      "req_level": 54,
+      "int": 77,
+      "base_es": 49
+     }
+    ],
+    "lvl_61_plus": [
+     {
+      "name": "Tasalian Focus",
+      "req_level": 80,
+      "int": 115,
+      "base_es": 91
+     },
+     {
+      "name": "Sacred Focus",
+      "req_level": 75,
+      "int": 107,
+      "base_es": 81
+     },
+     {
+      "name": "Leyline Focus",
+      "req_level": 70,
+      "int": 99,
+      "base_es": 71
+     }
+    ]
+   }
+  },
+  "shield": {
+   "affixes": [
+    {
+     "group": "IncreasedLife",
+     "type": "prefix",
+     "weight": 9,
+     "text": [
+      "+# to maximum Life"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(30-39) to maximum Life"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(80-99) to maximum Life"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "+(160-179) to maximum Life"
+      },
+      "top": {
+       "req_ilvl": 70,
+       "roll": "+(180-199) to maximum Life"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-19) to maximum Life"
+      ],
+      [
+       6,
+       "+(20-29) to maximum Life"
+      ],
+      [
+       16,
+       "+(30-39) to maximum Life"
+      ],
+      [
+       24,
+       "+(40-59) to maximum Life"
+      ],
+      [
+       33,
+       "+(60-79) to maximum Life"
+      ],
+      [
+       38,
+       "+(80-99) to maximum Life"
+      ],
+      [
+       46,
+       "+(100-119) to maximum Life"
+      ],
+      [
+       54,
+       "+(120-139) to maximum Life"
+      ],
+      [
+       60,
+       "+(140-159) to maximum Life"
+      ],
+      [
+       65,
+       "+(160-179) to maximum Life"
+      ],
+      [
+       70,
+       "+(180-199) to maximum Life"
+      ]
+     ]
+    },
+    {
+     "group": "AllResistances",
+     "type": "suffix",
+     "weight": 8,
+     "text": [
+      "+#% to all Elemental Resistances"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "+(3-5)% to all Elemental Resistances"
+      },
+      "campaign": {
+       "req_ilvl": 40,
+       "roll": "+(9-11)% to all Elemental Resistances"
+      },
+      "first_maps": {
+       "req_ilvl": 54,
+       "roll": "+(12-14)% to all Elemental Resistances"
+      },
+      "top": {
+       "req_ilvl": 80,
+       "roll": "+(17-18)% to all Elemental Resistances"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       12,
+       "+(3-5)% to all Elemental Resistances"
+      ],
+      [
+       26,
+       "+(6-8)% to all Elemental Resistances"
+      ],
+      [
+       40,
+       "+(9-11)% to all Elemental Resistances"
+      ],
+      [
+       54,
+       "+(12-14)% to all Elemental Resistances"
+      ],
+      [
+       68,
+       "+(15-16)% to all Elemental Resistances"
+      ],
+      [
+       80,
+       "+(17-18)% to all Elemental Resistances"
+      ]
+     ]
+    },
+    {
+     "group": "FireResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Fire Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "+(11-15)% to Fire Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 36,
+       "roll": "+(21-25)% to Fire Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Fire Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Fire Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Fire Resistance"
+      ],
+      [
+       12,
+       "+(11-15)% to Fire Resistance"
+      ],
+      [
+       24,
+       "+(16-20)% to Fire Resistance"
+      ],
+      [
+       36,
+       "+(21-25)% to Fire Resistance"
+      ],
+      [
+       48,
+       "+(26-30)% to Fire Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Fire Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Fire Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Fire Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "ColdResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Cold Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 14,
+       "roll": "+(11-15)% to Cold Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(21-25)% to Cold Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Cold Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Cold Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Cold Resistance"
+      ],
+      [
+       14,
+       "+(11-15)% to Cold Resistance"
+      ],
+      [
+       26,
+       "+(16-20)% to Cold Resistance"
+      ],
+      [
+       38,
+       "+(21-25)% to Cold Resistance"
+      ],
+      [
+       50,
+       "+(26-30)% to Cold Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Cold Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Cold Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Cold Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "LightningResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Lightning Resistance"
+     ],
+     "why": "cap 75%, biggest campaign threat",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 13,
+       "roll": "+(11-15)% to Lightning Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 37,
+       "roll": "+(21-25)% to Lightning Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Lightning Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Lightning Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Lightning Resistance"
+      ],
+      [
+       13,
+       "+(11-15)% to Lightning Resistance"
+      ],
+      [
+       25,
+       "+(16-20)% to Lightning Resistance"
+      ],
+      [
+       37,
+       "+(21-25)% to Lightning Resistance"
+      ],
+      [
+       49,
+       "+(26-30)% to Lightning Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Lightning Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Lightning Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Lightning Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "LocalArmourAndEnergyShield",
+     "type": "prefix",
+     "weight": 6,
+     "text": [
+      "#% increased Armour and Energy Shield"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(27-42)% increased Armour and Energy Shield"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(43-55)% increased Armour and Energy Shield"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "(92-100)% increased Armour and Energy Shield"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "(101-110)% increased Armour and Energy Shield"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       2,
+       "(15-26)% increased Armour and Energy Shield"
+      ],
+      [
+       16,
+       "(27-42)% increased Armour and Energy Shield"
+      ],
+      [
+       33,
+       "(43-55)% increased Armour and Energy Shield"
+      ],
+      [
+       46,
+       "(56-67)% increased Armour and Energy Shield"
+      ],
+      [
+       54,
+       "(68-79)% increased Armour and Energy Shield"
+      ],
+      [
+       60,
+       "(80-91)% increased Armour and Energy Shield"
+      ],
+      [
+       65,
+       "(92-100)% increased Armour and Energy Shield"
+      ],
+      [
+       75,
+       "(101-110)% increased Armour and Energy Shield"
+      ]
+     ]
+    },
+    {
+     "group": "MaximumFireResist",
+     "type": "suffix",
+     "weight": 5,
+     "text": [
+      "+#% to Maximum Fire Resistance"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "top": {
+       "req_ilvl": 81,
+       "roll": "+3% to Maximum Fire Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       68,
+       "+1% to Maximum Fire Resistance"
+      ],
+      [
+       75,
+       "+2% to Maximum Fire Resistance"
+      ],
+      [
+       81,
+       "+3% to Maximum Fire Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "LocalIncreasedBlockPercentage",
+     "type": "prefix",
+     "weight": 4,
+     "text": [
+      "#% increased Block chance"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 1,
+       "roll": "(15-19)% increased Block chance"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(20-24)% increased Block chance"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "(25-30)% increased Block chance"
+      },
+      "top": {
+       "req_ilvl": 65,
+       "roll": "(25-30)% increased Block chance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "(15-19)% increased Block chance"
+      ],
+      [
+       33,
+       "(20-24)% increased Block chance"
+      ],
+      [
+       65,
+       "(25-30)% increased Block chance"
+      ]
+     ]
+    },
+    {
+     "group": "ChaosResistance",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "+#% to Chaos Resistance"
+     ],
+     "why": "no penalty, nice to have",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(4-7)% to Chaos Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(12-15)% to Chaos Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 56,
+       "roll": "+(16-19)% to Chaos Resistance"
+      },
+      "top": {
+       "req_ilvl": 81,
+       "roll": "+(24-27)% to Chaos Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       16,
+       "+(4-7)% to Chaos Resistance"
+      ],
+      [
+       30,
+       "+(8-11)% to Chaos Resistance"
+      ],
+      [
+       44,
+       "+(12-15)% to Chaos Resistance"
+      ],
+      [
+       56,
+       "+(16-19)% to Chaos Resistance"
+      ],
+      [
+       68,
+       "+(20-23)% to Chaos Resistance"
+      ],
+      [
+       81,
+       "+(24-27)% to Chaos Resistance"
+      ]
+     ]
+    }
+   ],
+   "bases": {
+    "lvl_1_15": [
+     {
+      "name": "Sigil Crest Shield",
+      "req_level": 7,
+      "int": 8,
+      "base_es": 9,
+      "implicit": "Grants Skill: Raise Shield"
+     },
+     {
+      "name": "Blazon Crest Shield",
+      "req_level": 0,
+      "base_es": 6,
+      "implicit": "Grants Skill: Raise Shield"
+     }
+    ],
+    "lvl_16_31": [
+     {
+      "name": "Jingling Crest Shield",
+      "req_level": 28,
+      "int": 23,
+      "base_es": 17,
+      "implicit": "Grants Skill: Raise Shield"
+     },
+     {
+      "name": "Emblem Crest Shield",
+      "req_level": 16,
+      "int": 15,
+      "base_es": 12,
+      "implicit": "Grants Skill: Raise Shield"
+     }
+    ],
+    "lvl_33_45": [
+     {
+      "name": "Wayward Crest Shield",
+      "req_level": 45,
+      "int": 36,
+      "base_es": 23,
+      "implicit": "Grants Skill: Raise Shield"
+     },
+     {
+      "name": "Painted Crest Shield",
+      "req_level": 45,
+      "int": 36,
+      "base_es": 23,
+      "implicit": "Grants Skill: Raise Shield"
+     },
+     {
+      "name": "Omen Crest Shield",
+      "req_level": 36,
+      "int": 30,
+      "base_es": 20,
+      "implicit": "Grants Skill: Raise Shield"
+     }
+    ],
+    "lvl_46_60": [
+     {
+      "name": "Quartered Crest Shield",
+      "req_level": 59,
+      "int": 46,
+      "base_es": 29,
+      "implicit": "Grants Skill: Raise Shield"
+     },
+     {
+      "name": "Empyreal Crest Shield",
+      "req_level": 57,
+      "int": 45,
+      "base_es": 28,
+      "implicit": "Grants Skill: Raise Shield"
+     },
+     {
+      "name": "Stoic Crest Shield",
+      "req_level": 54,
+      "int": 42,
+      "base_es": 27,
+      "implicit": "Grants Skill: Raise Shield"
+     }
+    ],
+    "lvl_61_plus": [
+     {
+      "name": "Blacksteel Crest Shield",
+      "req_level": 80,
+      "int": 63,
+      "base_es": 40,
+      "implicit": "Grants Skill: Raise Shield"
+     },
+     {
+      "name": "Vaal Crest Shield",
+      "req_level": 75,
+      "int": 59,
+      "base_es": 37,
+      "implicit": "Grants Skill: Raise Shield"
+     },
+     {
+      "name": "Sekheman Crest Shield",
+      "req_level": 70,
+      "int": 54,
+      "base_es": 34,
+      "implicit": "Grants Skill: Raise Shield"
+     }
+    ]
+   },
+   "note": "Shields need Strength; a focus or sceptre is better for this build. Unverified whether any caster benefit justifies it."
+  },
+  "helmet": {
+   "affixes": [
+    {
+     "group": "IncreasedLife",
+     "type": "prefix",
+     "weight": 10,
+     "text": [
+      "+# to maximum Life"
+     ],
+     "why": "squishy caster",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(30-39) to maximum Life"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(80-99) to maximum Life"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "+(160-179) to maximum Life"
+      },
+      "top": {
+       "req_ilvl": 65,
+       "roll": "+(160-179) to maximum Life"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-19) to maximum Life"
+      ],
+      [
+       6,
+       "+(20-29) to maximum Life"
+      ],
+      [
+       16,
+       "+(30-39) to maximum Life"
+      ],
+      [
+       24,
+       "+(40-59) to maximum Life"
+      ],
+      [
+       33,
+       "+(60-79) to maximum Life"
+      ],
+      [
+       38,
+       "+(80-99) to maximum Life"
+      ],
+      [
+       46,
+       "+(100-119) to maximum Life"
+      ],
+      [
+       54,
+       "+(120-139) to maximum Life"
+      ],
+      [
+       60,
+       "+(140-159) to maximum Life"
+      ],
+      [
+       65,
+       "+(160-179) to maximum Life"
+      ]
+     ]
+    },
+    {
+     "group": "GlobalIncreaseMinionSpellSkillGemLevel",
+     "type": "suffix",
+     "weight": 9,
+     "text": [
+      "+# to Level of all Minion Skills"
+     ],
+     "why": "minion levels",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 5,
+       "roll": "+1 to Level of all Minion Skills"
+      },
+      "campaign": {
+       "req_ilvl": 41,
+       "roll": "+2 to Level of all Minion Skills"
+      },
+      "first_maps": {
+       "req_ilvl": 41,
+       "roll": "+2 to Level of all Minion Skills"
+      },
+      "top": {
+       "req_ilvl": 41,
+       "roll": "+2 to Level of all Minion Skills"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       5,
+       "+1 to Level of all Minion Skills"
+      ],
+      [
+       41,
+       "+2 to Level of all Minion Skills"
+      ]
+     ]
+    },
+    {
+     "group": "LocalEnergyShield",
+     "type": "prefix",
+     "weight": 7,
+     "text": [
+      "+# to maximum Energy Shield"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(25-30) to maximum Energy Shield"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "+(36-41) to maximum Energy Shield"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(61-73) to maximum Energy Shield"
+      },
+      "top": {
+       "req_ilvl": 60,
+       "roll": "+(61-73) to maximum Energy Shield"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-17) to maximum Energy Shield"
+      ],
+      [
+       8,
+       "+(18-24) to maximum Energy Shield"
+      ],
+      [
+       16,
+       "+(25-30) to maximum Energy Shield"
+      ],
+      [
+       25,
+       "+(31-35) to maximum Energy Shield"
+      ],
+      [
+       33,
+       "+(36-41) to maximum Energy Shield"
+      ],
+      [
+       46,
+       "+(42-47) to maximum Energy Shield"
+      ],
+      [
+       54,
+       "+(48-60) to maximum Energy Shield"
+      ],
+      [
+       60,
+       "+(61-73) to maximum Energy Shield"
+      ]
+     ]
+    },
+    {
+     "group": "LocalIncreasedEnergyShieldAndLife",
+     "type": "prefix",
+     "weight": 7,
+     "text": [
+      "#% increased Energy Shield",
+      "+# to maximum Life"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(14-20)% increased Energy Shield / +(11-19) to maximum Life"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(21-26)% increased Energy Shield / +(20-25) to maximum Life"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(33-38)% increased Energy Shield / +(33-41) to maximum Life"
+      },
+      "top": {
+       "req_ilvl": 78,
+       "roll": "(39-42)% increased Energy Shield / +(42-49) to maximum Life"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       8,
+       "(6-13)% increased Energy Shield / +(7-10) to maximum Life"
+      ],
+      [
+       16,
+       "(14-20)% increased Energy Shield / +(11-19) to maximum Life"
+      ],
+      [
+       33,
+       "(21-26)% increased Energy Shield / +(20-25) to maximum Life"
+      ],
+      [
+       46,
+       "(27-32)% increased Energy Shield / +(26-32) to maximum Life"
+      ],
+      [
+       60,
+       "(33-38)% increased Energy Shield / +(33-41) to maximum Life"
+      ],
+      [
+       78,
+       "(39-42)% increased Energy Shield / +(42-49) to maximum Life"
+      ]
+     ]
+    },
+    {
+     "group": "FireResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Fire Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "+(11-15)% to Fire Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 36,
+       "roll": "+(21-25)% to Fire Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Fire Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Fire Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Fire Resistance"
+      ],
+      [
+       12,
+       "+(11-15)% to Fire Resistance"
+      ],
+      [
+       24,
+       "+(16-20)% to Fire Resistance"
+      ],
+      [
+       36,
+       "+(21-25)% to Fire Resistance"
+      ],
+      [
+       48,
+       "+(26-30)% to Fire Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Fire Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Fire Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Fire Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "ColdResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Cold Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 14,
+       "roll": "+(11-15)% to Cold Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(21-25)% to Cold Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Cold Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Cold Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Cold Resistance"
+      ],
+      [
+       14,
+       "+(11-15)% to Cold Resistance"
+      ],
+      [
+       26,
+       "+(16-20)% to Cold Resistance"
+      ],
+      [
+       38,
+       "+(21-25)% to Cold Resistance"
+      ],
+      [
+       50,
+       "+(26-30)% to Cold Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Cold Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Cold Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Cold Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "LightningResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Lightning Resistance"
+     ],
+     "why": "cap 75%, biggest campaign threat",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 13,
+       "roll": "+(11-15)% to Lightning Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 37,
+       "roll": "+(21-25)% to Lightning Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Lightning Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Lightning Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Lightning Resistance"
+      ],
+      [
+       13,
+       "+(11-15)% to Lightning Resistance"
+      ],
+      [
+       25,
+       "+(16-20)% to Lightning Resistance"
+      ],
+      [
+       37,
+       "+(21-25)% to Lightning Resistance"
+      ],
+      [
+       49,
+       "+(26-30)% to Lightning Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Lightning Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Lightning Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Lightning Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "LocalEnergyShieldPercent",
+     "type": "prefix",
+     "weight": 6,
+     "text": [
+      "#% increased Energy Shield"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(27-42)% increased Energy Shield"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(43-55)% increased Energy Shield"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "(92-100)% increased Energy Shield"
+      },
+      "top": {
+       "req_ilvl": 65,
+       "roll": "(92-100)% increased Energy Shield"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       2,
+       "(15-26)% increased Energy Shield"
+      ],
+      [
+       16,
+       "(27-42)% increased Energy Shield"
+      ],
+      [
+       33,
+       "(43-55)% increased Energy Shield"
+      ],
+      [
+       46,
+       "(56-67)% increased Energy Shield"
+      ],
+      [
+       54,
+       "(68-79)% increased Energy Shield"
+      ],
+      [
+       60,
+       "(80-91)% increased Energy Shield"
+      ],
+      [
+       65,
+       "(92-100)% increased Energy Shield"
+      ]
+     ]
+    },
+    {
+     "group": "ChaosResistance",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "+#% to Chaos Resistance"
+     ],
+     "why": "no penalty, nice to have",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(4-7)% to Chaos Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(12-15)% to Chaos Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 56,
+       "roll": "+(16-19)% to Chaos Resistance"
+      },
+      "top": {
+       "req_ilvl": 81,
+       "roll": "+(24-27)% to Chaos Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       16,
+       "+(4-7)% to Chaos Resistance"
+      ],
+      [
+       30,
+       "+(8-11)% to Chaos Resistance"
+      ],
+      [
+       44,
+       "+(12-15)% to Chaos Resistance"
+      ],
+      [
+       56,
+       "+(16-19)% to Chaos Resistance"
+      ],
+      [
+       68,
+       "+(20-23)% to Chaos Resistance"
+      ],
+      [
+       81,
+       "+(24-27)% to Chaos Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "Intelligence",
+     "type": "suffix",
+     "weight": 3,
+     "text": [
+      "+# to Intelligence"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 11,
+       "roll": "+(9-12) to Intelligence"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(21-24) to Intelligence"
+      },
+      "first_maps": {
+       "req_ilvl": 55,
+       "roll": "+(25-27) to Intelligence"
+      },
+      "top": {
+       "req_ilvl": 81,
+       "roll": "+(34-36) to Intelligence"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(5-8) to Intelligence"
+      ],
+      [
+       11,
+       "+(9-12) to Intelligence"
+      ],
+      [
+       22,
+       "+(13-16) to Intelligence"
+      ],
+      [
+       33,
+       "+(17-20) to Intelligence"
+      ],
+      [
+       44,
+       "+(21-24) to Intelligence"
+      ],
+      [
+       55,
+       "+(25-27) to Intelligence"
+      ],
+      [
+       66,
+       "+(28-30) to Intelligence"
+      ],
+      [
+       74,
+       "+(31-33) to Intelligence"
+      ],
+      [
+       81,
+       "+(34-36) to Intelligence"
+      ]
+     ]
+    },
+    {
+     "group": "IncreasedMana",
+     "type": "prefix",
+     "weight": 3,
+     "text": [
+      "+# to maximum Mana"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(25-34) to maximum Mana"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(65-79) to maximum Mana"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "+(125-149) to maximum Mana"
+      },
+      "top": {
+       "req_ilvl": 65,
+       "roll": "+(125-149) to maximum Mana"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-14) to maximum Mana"
+      ],
+      [
+       6,
+       "+(15-24) to maximum Mana"
+      ],
+      [
+       16,
+       "+(25-34) to maximum Mana"
+      ],
+      [
+       25,
+       "+(35-54) to maximum Mana"
+      ],
+      [
+       33,
+       "+(55-64) to maximum Mana"
+      ],
+      [
+       38,
+       "+(65-79) to maximum Mana"
+      ],
+      [
+       46,
+       "+(80-89) to maximum Mana"
+      ],
+      [
+       54,
+       "+(90-104) to maximum Mana"
+      ],
+      [
+       60,
+       "+(105-124) to maximum Mana"
+      ],
+      [
+       65,
+       "+(125-149) to maximum Mana"
+      ]
+     ]
+    }
+   ],
+   "bases": {
+    "lvl_1_15": [
+     {
+      "name": "Wicker Tiara",
+      "req_level": 10,
+      "int": 17,
+      "base_es": 29
+     },
+     {
+      "name": "Twig Circlet",
+      "req_level": 0,
+      "base_es": 19
+     }
+    ],
+    "lvl_16_31": [
+     {
+      "name": "Chain Tiara",
+      "req_level": 26,
+      "int": 38,
+      "base_es": 47
+     },
+     {
+      "name": "Beaded Circlet",
+      "req_level": 16,
+      "int": 25,
+      "base_es": 35
+     }
+    ],
+    "lvl_33_45": [
+     {
+      "name": "Vermeil Circlet",
+      "req_level": 45,
+      "int": 64,
+      "base_es": 68
+     },
+     {
+      "name": "Druidic Circlet",
+      "req_level": 45,
+      "int": 64,
+      "base_es": 68
+     },
+     {
+      "name": "Gold Circlet",
+      "req_level": 40,
+      "int": 58,
+      "base_es": 62
+     }
+    ],
+    "lvl_46_60": [
+     {
+      "name": "Twilight Tiara",
+      "req_level": 59,
+      "int": 83,
+      "base_es": 84
+     },
+     {
+      "name": "Jungle Tiara",
+      "req_level": 59,
+      "int": 83,
+      "base_es": 84
+     },
+     {
+      "name": "Noble Circlet",
+      "req_level": 54,
+      "int": 77,
+      "base_es": 78
+     }
+    ],
+    "lvl_61_plus": [
+     {
+      "name": "Ancestral Tiara",
+      "req_level": 80,
+      "int": 115,
+      "base_es": 109
+     },
+     {
+      "name": "Kamasan Tiara",
+      "req_level": 75,
+      "int": 107,
+      "base_es": 103
+     },
+     {
+      "name": "Sorcerous Tiara",
+      "req_level": 70,
+      "int": 99,
+      "base_es": 97
+     }
+    ]
+   }
+  },
+  "body": {
+   "affixes": [
+    {
+     "group": "IncreasedLife",
+     "type": "prefix",
+     "weight": 10,
+     "text": [
+      "+# to maximum Life"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(30-39) to maximum Life"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(80-99) to maximum Life"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "+(160-179) to maximum Life"
+      },
+      "top": {
+       "req_ilvl": 80,
+       "roll": "+(225-250) to maximum Life"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-19) to maximum Life"
+      ],
+      [
+       6,
+       "+(20-29) to maximum Life"
+      ],
+      [
+       16,
+       "+(30-39) to maximum Life"
+      ],
+      [
+       24,
+       "+(40-59) to maximum Life"
+      ],
+      [
+       33,
+       "+(60-79) to maximum Life"
+      ],
+      [
+       38,
+       "+(80-99) to maximum Life"
+      ],
+      [
+       46,
+       "+(100-119) to maximum Life"
+      ],
+      [
+       54,
+       "+(120-139) to maximum Life"
+      ],
+      [
+       60,
+       "+(140-159) to maximum Life"
+      ],
+      [
+       65,
+       "+(160-179) to maximum Life"
+      ],
+      [
+       70,
+       "+(180-199) to maximum Life"
+      ],
+      [
+       75,
+       "+(200-224) to maximum Life"
+      ],
+      [
+       80,
+       "+(225-250) to maximum Life"
+      ]
+     ]
+    },
+    {
+     "group": "BaseSpirit",
+     "type": "prefix",
+     "weight": 10,
+     "text": [
+      "+# to Spirit"
+     ],
+     "why": "extra minion slot",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(30-33) to Spirit"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "+(38-42) to Spirit"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "+(54-56) to Spirit"
+      },
+      "top": {
+       "req_ilvl": 78,
+       "roll": "+(57-61) to Spirit"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       16,
+       "+(30-33) to Spirit"
+      ],
+      [
+       25,
+       "+(34-37) to Spirit"
+      ],
+      [
+       33,
+       "+(38-42) to Spirit"
+      ],
+      [
+       46,
+       "+(43-46) to Spirit"
+      ],
+      [
+       54,
+       "+(47-50) to Spirit"
+      ],
+      [
+       60,
+       "+(51-53) to Spirit"
+      ],
+      [
+       65,
+       "+(54-56) to Spirit"
+      ],
+      [
+       78,
+       "+(57-61) to Spirit"
+      ]
+     ]
+    },
+    {
+     "group": "LocalIncreasedEnergyShieldAndLife",
+     "type": "prefix",
+     "weight": 8,
+     "text": [
+      "#% increased Energy Shield",
+      "+# to maximum Life"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(14-20)% increased Energy Shield / +(11-19) to maximum Life"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(21-26)% increased Energy Shield / +(20-25) to maximum Life"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(33-38)% increased Energy Shield / +(33-41) to maximum Life"
+      },
+      "top": {
+       "req_ilvl": 78,
+       "roll": "(39-42)% increased Energy Shield / +(42-49) to maximum Life"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       8,
+       "(6-13)% increased Energy Shield / +(7-10) to maximum Life"
+      ],
+      [
+       16,
+       "(14-20)% increased Energy Shield / +(11-19) to maximum Life"
+      ],
+      [
+       33,
+       "(21-26)% increased Energy Shield / +(20-25) to maximum Life"
+      ],
+      [
+       46,
+       "(27-32)% increased Energy Shield / +(26-32) to maximum Life"
+      ],
+      [
+       60,
+       "(33-38)% increased Energy Shield / +(33-41) to maximum Life"
+      ],
+      [
+       78,
+       "(39-42)% increased Energy Shield / +(42-49) to maximum Life"
+      ]
+     ]
+    },
+    {
+     "group": "LocalEnergyShield",
+     "type": "prefix",
+     "weight": 7,
+     "text": [
+      "+# to maximum Energy Shield"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(25-30) to maximum Energy Shield"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "+(36-41) to maximum Energy Shield"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "+(74-80) to maximum Energy Shield"
+      },
+      "top": {
+       "req_ilvl": 79,
+       "roll": "+(91-96) to maximum Energy Shield"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-17) to maximum Energy Shield"
+      ],
+      [
+       8,
+       "+(18-24) to maximum Energy Shield"
+      ],
+      [
+       16,
+       "+(25-30) to maximum Energy Shield"
+      ],
+      [
+       25,
+       "+(31-35) to maximum Energy Shield"
+      ],
+      [
+       33,
+       "+(36-41) to maximum Energy Shield"
+      ],
+      [
+       46,
+       "+(42-47) to maximum Energy Shield"
+      ],
+      [
+       54,
+       "+(48-60) to maximum Energy Shield"
+      ],
+      [
+       60,
+       "+(61-73) to maximum Energy Shield"
+      ],
+      [
+       65,
+       "+(74-80) to maximum Energy Shield"
+      ],
+      [
+       70,
+       "+(81-90) to maximum Energy Shield"
+      ],
+      [
+       79,
+       "+(91-96) to maximum Energy Shield"
+      ]
+     ]
+    },
+    {
+     "group": "LocalEnergyShieldPercent",
+     "type": "prefix",
+     "weight": 7,
+     "text": [
+      "#% increased Energy Shield"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(27-42)% increased Energy Shield"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(43-55)% increased Energy Shield"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "(92-100)% increased Energy Shield"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "(101-110)% increased Energy Shield"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       2,
+       "(15-26)% increased Energy Shield"
+      ],
+      [
+       16,
+       "(27-42)% increased Energy Shield"
+      ],
+      [
+       33,
+       "(43-55)% increased Energy Shield"
+      ],
+      [
+       46,
+       "(56-67)% increased Energy Shield"
+      ],
+      [
+       54,
+       "(68-79)% increased Energy Shield"
+      ],
+      [
+       60,
+       "(80-91)% increased Energy Shield"
+      ],
+      [
+       65,
+       "(92-100)% increased Energy Shield"
+      ],
+      [
+       75,
+       "(101-110)% increased Energy Shield"
+      ]
+     ]
+    },
+    {
+     "group": "LocalIncreasedEnergyShieldAndBase",
+     "type": "prefix",
+     "weight": 7,
+     "text": [
+      "+# to maximum Energy Shield",
+      "#% increased Energy Shield"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(8-13) to maximum Energy Shield / (14-20)% increased Energy Shield"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "+(14-16) to maximum Energy Shield / (21-26)% increased Energy Shield"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(21-25) to maximum Energy Shield / (33-38)% increased Energy Shield"
+      },
+      "top": {
+       "req_ilvl": 78,
+       "roll": "+(26-30) to maximum Energy Shield / (39-42)% increased Energy Shield"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       8,
+       "+(4-7) to maximum Energy Shield / (6-13)% increased Energy Shield"
+      ],
+      [
+       16,
+       "+(8-13) to maximum Energy Shield / (14-20)% increased Energy Shield"
+      ],
+      [
+       33,
+       "+(14-16) to maximum Energy Shield / (21-26)% increased Energy Shield"
+      ],
+      [
+       46,
+       "+(17-20) to maximum Energy Shield / (27-32)% increased Energy Shield"
+      ],
+      [
+       60,
+       "+(21-25) to maximum Energy Shield / (33-38)% increased Energy Shield"
+      ],
+      [
+       78,
+       "+(26-30) to maximum Energy Shield / (39-42)% increased Energy Shield"
+      ]
+     ]
+    },
+    {
+     "group": "FireResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Fire Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "+(11-15)% to Fire Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 36,
+       "roll": "+(21-25)% to Fire Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Fire Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Fire Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Fire Resistance"
+      ],
+      [
+       12,
+       "+(11-15)% to Fire Resistance"
+      ],
+      [
+       24,
+       "+(16-20)% to Fire Resistance"
+      ],
+      [
+       36,
+       "+(21-25)% to Fire Resistance"
+      ],
+      [
+       48,
+       "+(26-30)% to Fire Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Fire Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Fire Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Fire Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "ColdResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Cold Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 14,
+       "roll": "+(11-15)% to Cold Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(21-25)% to Cold Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Cold Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Cold Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Cold Resistance"
+      ],
+      [
+       14,
+       "+(11-15)% to Cold Resistance"
+      ],
+      [
+       26,
+       "+(16-20)% to Cold Resistance"
+      ],
+      [
+       38,
+       "+(21-25)% to Cold Resistance"
+      ],
+      [
+       50,
+       "+(26-30)% to Cold Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Cold Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Cold Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Cold Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "LightningResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Lightning Resistance"
+     ],
+     "why": "cap 75%, biggest campaign threat",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 13,
+       "roll": "+(11-15)% to Lightning Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 37,
+       "roll": "+(21-25)% to Lightning Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Lightning Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Lightning Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Lightning Resistance"
+      ],
+      [
+       13,
+       "+(11-15)% to Lightning Resistance"
+      ],
+      [
+       25,
+       "+(16-20)% to Lightning Resistance"
+      ],
+      [
+       37,
+       "+(21-25)% to Lightning Resistance"
+      ],
+      [
+       49,
+       "+(26-30)% to Lightning Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Lightning Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Lightning Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Lightning Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "ChaosResistance",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "+#% to Chaos Resistance"
+     ],
+     "why": "no penalty, nice to have",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(4-7)% to Chaos Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(12-15)% to Chaos Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 56,
+       "roll": "+(16-19)% to Chaos Resistance"
+      },
+      "top": {
+       "req_ilvl": 81,
+       "roll": "+(24-27)% to Chaos Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       16,
+       "+(4-7)% to Chaos Resistance"
+      ],
+      [
+       30,
+       "+(8-11)% to Chaos Resistance"
+      ],
+      [
+       44,
+       "+(12-15)% to Chaos Resistance"
+      ],
+      [
+       56,
+       "+(16-19)% to Chaos Resistance"
+      ],
+      [
+       68,
+       "+(20-23)% to Chaos Resistance"
+      ],
+      [
+       81,
+       "+(24-27)% to Chaos Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "ReducedBurnDuration",
+     "type": "suffix",
+     "weight": 2,
+     "text": [
+      "#% reduced Ignite Duration on you"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 37,
+       "roll": "(41-45)% reduced Ignite Duration on you"
+      },
+      "first_maps": {
+       "req_ilvl": 64,
+       "roll": "(51-55)% reduced Ignite Duration on you"
+      },
+      "top": {
+       "req_ilvl": 76,
+       "roll": "(56-60)% reduced Ignite Duration on you"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       21,
+       "(36-40)% reduced Ignite Duration on you"
+      ],
+      [
+       37,
+       "(41-45)% reduced Ignite Duration on you"
+      ],
+      [
+       50,
+       "(46-50)% reduced Ignite Duration on you"
+      ],
+      [
+       64,
+       "(51-55)% reduced Ignite Duration on you"
+      ],
+      [
+       76,
+       "(56-60)% reduced Ignite Duration on you"
+      ]
+     ]
+    }
+   ],
+   "bases": {
+    "lvl_1_15": [
+     {
+      "name": "Hexer's Robe",
+      "req_level": 11,
+      "int": 21,
+      "base_es": 45
+     },
+     {
+      "name": "Feathered Robe",
+      "req_level": 5,
+      "int": 11,
+      "base_es": 35
+     },
+     {
+      "name": "Tattered Robe",
+      "req_level": 0,
+      "base_es": 28
+     }
+    ],
+    "lvl_16_31": [
+     {
+      "name": "Keth Raiment",
+      "req_level": 28,
+      "int": 47,
+      "base_es": 74
+     },
+     {
+      "name": "Silk Robe",
+      "req_level": 22,
+      "int": 37,
+      "base_es": 64
+     },
+     {
+      "name": "Bone Raiment",
+      "req_level": 16,
+      "int": 28,
+      "base_es": 54
+     }
+    ],
+    "lvl_33_45": [
+     {
+      "name": "Elementalist Robe",
+      "req_level": 45,
+      "int": 72,
+      "base_es": 103
+     },
+     {
+      "name": "Avian Robe",
+      "req_level": 45,
+      "int": 72,
+      "base_es": 103
+     },
+     {
+      "name": "Altar Robe",
+      "req_level": 40,
+      "int": 65,
+      "base_es": 95
+     }
+    ],
+    "lvl_46_60": [
+     {
+      "name": "Adherent's Raiment",
+      "req_level": 59,
+      "int": 94,
+      "base_es": 127
+     },
+     {
+      "name": "Scholar's Raiment",
+      "req_level": 58,
+      "int": 92,
+      "base_es": 126
+     },
+     {
+      "name": "Imperial Robe",
+      "req_level": 54,
+      "int": 86,
+      "base_es": 119
+     }
+    ],
+    "lvl_61_plus": [
+     {
+      "name": "Feathered Raiment",
+      "req_level": 80,
+      "int": 121,
+      "base_es": 153,
+      "implicit": "(5-10)% of Damage is taken from Mana before Life"
+     },
+     {
+      "name": "Sacramental Robe",
+      "req_level": 75,
+      "int": 121,
+      "base_es": 153,
+      "implicit": "(20-25)% increased Energy Shield Recharge Rate"
+     },
+     {
+      "name": "Enlightened Robe",
+      "req_level": 73,
+      "int": 121,
+      "base_es": 138,
+      "implicit": "(25-35)% increased effect of Arcane Surge on you"
+     }
+    ]
+   }
+  },
+  "gloves": {
+   "affixes": [
+    {
+     "group": "IncreasedLife",
+     "type": "prefix",
+     "weight": 9,
+     "text": [
+      "+# to maximum Life"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(30-39) to maximum Life"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(80-99) to maximum Life"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(140-159) to maximum Life"
+      },
+      "top": {
+       "req_ilvl": 60,
+       "roll": "+(140-159) to maximum Life"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-19) to maximum Life"
+      ],
+      [
+       6,
+       "+(20-29) to maximum Life"
+      ],
+      [
+       16,
+       "+(30-39) to maximum Life"
+      ],
+      [
+       24,
+       "+(40-59) to maximum Life"
+      ],
+      [
+       33,
+       "+(60-79) to maximum Life"
+      ],
+      [
+       38,
+       "+(80-99) to maximum Life"
+      ],
+      [
+       46,
+       "+(100-119) to maximum Life"
+      ],
+      [
+       54,
+       "+(120-139) to maximum Life"
+      ],
+      [
+       60,
+       "+(140-159) to maximum Life"
+      ]
+     ]
+    },
+    {
+     "group": "LocalIncreasedEnergyShieldAndLife",
+     "type": "prefix",
+     "weight": 7,
+     "text": [
+      "#% increased Energy Shield",
+      "+# to maximum Life"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(14-20)% increased Energy Shield / +(11-19) to maximum Life"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(21-26)% increased Energy Shield / +(20-25) to maximum Life"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(33-38)% increased Energy Shield / +(33-41) to maximum Life"
+      },
+      "top": {
+       "req_ilvl": 78,
+       "roll": "(39-42)% increased Energy Shield / +(42-49) to maximum Life"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       8,
+       "(6-13)% increased Energy Shield / +(7-10) to maximum Life"
+      ],
+      [
+       16,
+       "(14-20)% increased Energy Shield / +(11-19) to maximum Life"
+      ],
+      [
+       33,
+       "(21-26)% increased Energy Shield / +(20-25) to maximum Life"
+      ],
+      [
+       46,
+       "(27-32)% increased Energy Shield / +(26-32) to maximum Life"
+      ],
+      [
+       60,
+       "(33-38)% increased Energy Shield / +(33-41) to maximum Life"
+      ],
+      [
+       78,
+       "(39-42)% increased Energy Shield / +(42-49) to maximum Life"
+      ]
+     ]
+    },
+    {
+     "group": "FireResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Fire Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "+(11-15)% to Fire Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 36,
+       "roll": "+(21-25)% to Fire Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Fire Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Fire Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Fire Resistance"
+      ],
+      [
+       12,
+       "+(11-15)% to Fire Resistance"
+      ],
+      [
+       24,
+       "+(16-20)% to Fire Resistance"
+      ],
+      [
+       36,
+       "+(21-25)% to Fire Resistance"
+      ],
+      [
+       48,
+       "+(26-30)% to Fire Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Fire Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Fire Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Fire Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "ColdResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Cold Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 14,
+       "roll": "+(11-15)% to Cold Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(21-25)% to Cold Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Cold Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Cold Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Cold Resistance"
+      ],
+      [
+       14,
+       "+(11-15)% to Cold Resistance"
+      ],
+      [
+       26,
+       "+(16-20)% to Cold Resistance"
+      ],
+      [
+       38,
+       "+(21-25)% to Cold Resistance"
+      ],
+      [
+       50,
+       "+(26-30)% to Cold Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Cold Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Cold Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Cold Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "LightningResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Lightning Resistance"
+     ],
+     "why": "cap 75%, biggest campaign threat",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 13,
+       "roll": "+(11-15)% to Lightning Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 37,
+       "roll": "+(21-25)% to Lightning Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Lightning Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Lightning Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Lightning Resistance"
+      ],
+      [
+       13,
+       "+(11-15)% to Lightning Resistance"
+      ],
+      [
+       25,
+       "+(16-20)% to Lightning Resistance"
+      ],
+      [
+       37,
+       "+(21-25)% to Lightning Resistance"
+      ],
+      [
+       49,
+       "+(26-30)% to Lightning Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Lightning Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Lightning Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Lightning Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "LocalEnergyShield",
+     "type": "prefix",
+     "weight": 6,
+     "text": [
+      "+# to maximum Energy Shield"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(25-30) to maximum Energy Shield"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "+(36-41) to maximum Energy Shield"
+      },
+      "first_maps": {
+       "req_ilvl": 54,
+       "roll": "+(48-60) to maximum Energy Shield"
+      },
+      "top": {
+       "req_ilvl": 54,
+       "roll": "+(48-60) to maximum Energy Shield"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-17) to maximum Energy Shield"
+      ],
+      [
+       8,
+       "+(18-24) to maximum Energy Shield"
+      ],
+      [
+       16,
+       "+(25-30) to maximum Energy Shield"
+      ],
+      [
+       25,
+       "+(31-35) to maximum Energy Shield"
+      ],
+      [
+       33,
+       "+(36-41) to maximum Energy Shield"
+      ],
+      [
+       46,
+       "+(42-47) to maximum Energy Shield"
+      ],
+      [
+       54,
+       "+(48-60) to maximum Energy Shield"
+      ]
+     ]
+    },
+    {
+     "group": "LocalEnergyShieldPercent",
+     "type": "prefix",
+     "weight": 5,
+     "text": [
+      "#% increased Energy Shield"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(27-42)% increased Energy Shield"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(43-55)% increased Energy Shield"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "(92-100)% increased Energy Shield"
+      },
+      "top": {
+       "req_ilvl": 65,
+       "roll": "(92-100)% increased Energy Shield"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       2,
+       "(15-26)% increased Energy Shield"
+      ],
+      [
+       16,
+       "(27-42)% increased Energy Shield"
+      ],
+      [
+       33,
+       "(43-55)% increased Energy Shield"
+      ],
+      [
+       46,
+       "(56-67)% increased Energy Shield"
+      ],
+      [
+       54,
+       "(68-79)% increased Energy Shield"
+      ],
+      [
+       60,
+       "(80-91)% increased Energy Shield"
+      ],
+      [
+       65,
+       "(92-100)% increased Energy Shield"
+      ]
+     ]
+    },
+    {
+     "group": "ChaosResistance",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "+#% to Chaos Resistance"
+     ],
+     "why": "no penalty, nice to have",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(4-7)% to Chaos Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(12-15)% to Chaos Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 56,
+       "roll": "+(16-19)% to Chaos Resistance"
+      },
+      "top": {
+       "req_ilvl": 81,
+       "roll": "+(24-27)% to Chaos Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       16,
+       "+(4-7)% to Chaos Resistance"
+      ],
+      [
+       30,
+       "+(8-11)% to Chaos Resistance"
+      ],
+      [
+       44,
+       "+(12-15)% to Chaos Resistance"
+      ],
+      [
+       56,
+       "+(16-19)% to Chaos Resistance"
+      ],
+      [
+       68,
+       "+(20-23)% to Chaos Resistance"
+      ],
+      [
+       81,
+       "+(24-27)% to Chaos Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "Intelligence",
+     "type": "suffix",
+     "weight": 3,
+     "text": [
+      "+# to Intelligence"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 11,
+       "roll": "+(9-12) to Intelligence"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(21-24) to Intelligence"
+      },
+      "first_maps": {
+       "req_ilvl": 55,
+       "roll": "+(25-27) to Intelligence"
+      },
+      "top": {
+       "req_ilvl": 74,
+       "roll": "+(31-33) to Intelligence"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(5-8) to Intelligence"
+      ],
+      [
+       11,
+       "+(9-12) to Intelligence"
+      ],
+      [
+       22,
+       "+(13-16) to Intelligence"
+      ],
+      [
+       33,
+       "+(17-20) to Intelligence"
+      ],
+      [
+       44,
+       "+(21-24) to Intelligence"
+      ],
+      [
+       55,
+       "+(25-27) to Intelligence"
+      ],
+      [
+       66,
+       "+(28-30) to Intelligence"
+      ],
+      [
+       74,
+       "+(31-33) to Intelligence"
+      ]
+     ]
+    },
+    {
+     "group": "IncreasedMana",
+     "type": "prefix",
+     "weight": 3,
+     "text": [
+      "+# to maximum Mana"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(25-34) to maximum Mana"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(65-79) to maximum Mana"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(105-124) to maximum Mana"
+      },
+      "top": {
+       "req_ilvl": 60,
+       "roll": "+(105-124) to maximum Mana"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-14) to maximum Mana"
+      ],
+      [
+       6,
+       "+(15-24) to maximum Mana"
+      ],
+      [
+       16,
+       "+(25-34) to maximum Mana"
+      ],
+      [
+       25,
+       "+(35-54) to maximum Mana"
+      ],
+      [
+       33,
+       "+(55-64) to maximum Mana"
+      ],
+      [
+       38,
+       "+(65-79) to maximum Mana"
+      ],
+      [
+       46,
+       "+(80-89) to maximum Mana"
+      ],
+      [
+       54,
+       "+(90-104) to maximum Mana"
+      ],
+      [
+       60,
+       "+(105-124) to maximum Mana"
+      ]
+     ]
+    },
+    {
+     "group": "Dexterity",
+     "type": "suffix",
+     "weight": 2,
+     "text": [
+      "+# to Dexterity"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 11,
+       "roll": "+(9-12) to Dexterity"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(21-24) to Dexterity"
+      },
+      "first_maps": {
+       "req_ilvl": 55,
+       "roll": "+(25-27) to Dexterity"
+      },
+      "top": {
+       "req_ilvl": 81,
+       "roll": "+(34-36) to Dexterity"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(5-8) to Dexterity"
+      ],
+      [
+       11,
+       "+(9-12) to Dexterity"
+      ],
+      [
+       22,
+       "+(13-16) to Dexterity"
+      ],
+      [
+       33,
+       "+(17-20) to Dexterity"
+      ],
+      [
+       44,
+       "+(21-24) to Dexterity"
+      ],
+      [
+       55,
+       "+(25-27) to Dexterity"
+      ],
+      [
+       66,
+       "+(28-30) to Dexterity"
+      ],
+      [
+       74,
+       "+(31-33) to Dexterity"
+      ],
+      [
+       81,
+       "+(34-36) to Dexterity"
+      ]
+     ]
+    }
+   ],
+   "bases": {
+    "lvl_1_15": [
+     {
+      "name": "Sombre Gloves",
+      "req_level": 12,
+      "int": 17,
+      "base_es": 15
+     },
+     {
+      "name": "Torn Gloves",
+      "req_level": 0,
+      "base_es": 9
+     }
+    ],
+    "lvl_16_31": [
+     {
+      "name": "Jewelled Gloves",
+      "req_level": 26,
+      "int": 34,
+      "base_es": 23
+     },
+     {
+      "name": "Stitched Gloves",
+      "req_level": 16,
+      "int": 22,
+      "base_es": 18
+     }
+    ],
+    "lvl_33_45": [
+     {
+      "name": "Pauascale Gloves",
+      "req_level": 45,
+      "int": 56,
+      "base_es": 34
+     },
+     {
+      "name": "Ominous Gloves",
+      "req_level": 45,
+      "int": 56,
+      "base_es": 34
+     },
+     {
+      "name": "Intricate Gloves",
+      "req_level": 33,
+      "int": 42,
+      "base_es": 27
+     }
+    ],
+    "lvl_46_60": [
+     {
+      "name": "Gold Gloves",
+      "req_level": 59,
+      "int": 73,
+      "base_es": 42
+     },
+     {
+      "name": "Embroidered Gloves",
+      "req_level": 54,
+      "int": 67,
+      "base_es": 39
+     },
+     {
+      "name": "Baroque Gloves",
+      "req_level": 54,
+      "int": 67,
+      "base_es": 39
+     }
+    ],
+    "lvl_61_plus": [
+     {
+      "name": "Sirenscale Gloves",
+      "req_level": 80,
+      "int": 101,
+      "base_es": 54
+     },
+     {
+      "name": "Vaal Gloves",
+      "req_level": 75,
+      "int": 94,
+      "base_es": 51
+     },
+     {
+      "name": "Opulent Gloves",
+      "req_level": 70,
+      "int": 87,
+      "base_es": 48
+     }
+    ]
+   }
+  },
+  "boots": {
+   "affixes": [
+    {
+     "group": "MovementVelocity",
+     "type": "prefix",
+     "weight": 10,
+     "text": [
+      "#% increased Movement Speed"
+     ],
+     "why": "never skip",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "15% increased Movement Speed"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "20% increased Movement Speed"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "30% increased Movement Speed"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "35% increased Movement Speed"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "10% increased Movement Speed"
+      ],
+      [
+       16,
+       "15% increased Movement Speed"
+      ],
+      [
+       33,
+       "20% increased Movement Speed"
+      ],
+      [
+       46,
+       "25% increased Movement Speed"
+      ],
+      [
+       65,
+       "30% increased Movement Speed"
+      ],
+      [
+       82,
+       "35% increased Movement Speed"
+      ]
+     ]
+    },
+    {
+     "group": "IncreasedLife",
+     "type": "prefix",
+     "weight": 9,
+     "text": [
+      "+# to maximum Life"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(30-39) to maximum Life"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(80-99) to maximum Life"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(140-159) to maximum Life"
+      },
+      "top": {
+       "req_ilvl": 60,
+       "roll": "+(140-159) to maximum Life"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-19) to maximum Life"
+      ],
+      [
+       6,
+       "+(20-29) to maximum Life"
+      ],
+      [
+       16,
+       "+(30-39) to maximum Life"
+      ],
+      [
+       24,
+       "+(40-59) to maximum Life"
+      ],
+      [
+       33,
+       "+(60-79) to maximum Life"
+      ],
+      [
+       38,
+       "+(80-99) to maximum Life"
+      ],
+      [
+       46,
+       "+(100-119) to maximum Life"
+      ],
+      [
+       54,
+       "+(120-139) to maximum Life"
+      ],
+      [
+       60,
+       "+(140-159) to maximum Life"
+      ]
+     ]
+    },
+    {
+     "group": "FireResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Fire Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "+(11-15)% to Fire Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 36,
+       "roll": "+(21-25)% to Fire Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Fire Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Fire Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Fire Resistance"
+      ],
+      [
+       12,
+       "+(11-15)% to Fire Resistance"
+      ],
+      [
+       24,
+       "+(16-20)% to Fire Resistance"
+      ],
+      [
+       36,
+       "+(21-25)% to Fire Resistance"
+      ],
+      [
+       48,
+       "+(26-30)% to Fire Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Fire Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Fire Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Fire Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "ColdResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Cold Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 14,
+       "roll": "+(11-15)% to Cold Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(21-25)% to Cold Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Cold Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Cold Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Cold Resistance"
+      ],
+      [
+       14,
+       "+(11-15)% to Cold Resistance"
+      ],
+      [
+       26,
+       "+(16-20)% to Cold Resistance"
+      ],
+      [
+       38,
+       "+(21-25)% to Cold Resistance"
+      ],
+      [
+       50,
+       "+(26-30)% to Cold Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Cold Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Cold Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Cold Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "LightningResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Lightning Resistance"
+     ],
+     "why": "cap 75%, biggest campaign threat",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 13,
+       "roll": "+(11-15)% to Lightning Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 37,
+       "roll": "+(21-25)% to Lightning Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Lightning Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Lightning Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Lightning Resistance"
+      ],
+      [
+       13,
+       "+(11-15)% to Lightning Resistance"
+      ],
+      [
+       25,
+       "+(16-20)% to Lightning Resistance"
+      ],
+      [
+       37,
+       "+(21-25)% to Lightning Resistance"
+      ],
+      [
+       49,
+       "+(26-30)% to Lightning Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Lightning Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Lightning Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Lightning Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "LocalEnergyShield",
+     "type": "prefix",
+     "weight": 6,
+     "text": [
+      "+# to maximum Energy Shield"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(25-30) to maximum Energy Shield"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "+(36-41) to maximum Energy Shield"
+      },
+      "first_maps": {
+       "req_ilvl": 54,
+       "roll": "+(48-60) to maximum Energy Shield"
+      },
+      "top": {
+       "req_ilvl": 54,
+       "roll": "+(48-60) to maximum Energy Shield"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-17) to maximum Energy Shield"
+      ],
+      [
+       8,
+       "+(18-24) to maximum Energy Shield"
+      ],
+      [
+       16,
+       "+(25-30) to maximum Energy Shield"
+      ],
+      [
+       25,
+       "+(31-35) to maximum Energy Shield"
+      ],
+      [
+       33,
+       "+(36-41) to maximum Energy Shield"
+      ],
+      [
+       46,
+       "+(42-47) to maximum Energy Shield"
+      ],
+      [
+       54,
+       "+(48-60) to maximum Energy Shield"
+      ]
+     ]
+    },
+    {
+     "group": "LocalEnergyShieldPercent",
+     "type": "prefix",
+     "weight": 5,
+     "text": [
+      "#% increased Energy Shield"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(27-42)% increased Energy Shield"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(43-55)% increased Energy Shield"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "(92-100)% increased Energy Shield"
+      },
+      "top": {
+       "req_ilvl": 65,
+       "roll": "(92-100)% increased Energy Shield"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       2,
+       "(15-26)% increased Energy Shield"
+      ],
+      [
+       16,
+       "(27-42)% increased Energy Shield"
+      ],
+      [
+       33,
+       "(43-55)% increased Energy Shield"
+      ],
+      [
+       46,
+       "(56-67)% increased Energy Shield"
+      ],
+      [
+       54,
+       "(68-79)% increased Energy Shield"
+      ],
+      [
+       60,
+       "(80-91)% increased Energy Shield"
+      ],
+      [
+       65,
+       "(92-100)% increased Energy Shield"
+      ]
+     ]
+    },
+    {
+     "group": "ChaosResistance",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "+#% to Chaos Resistance"
+     ],
+     "why": "no penalty, nice to have",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(4-7)% to Chaos Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(12-15)% to Chaos Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 56,
+       "roll": "+(16-19)% to Chaos Resistance"
+      },
+      "top": {
+       "req_ilvl": 81,
+       "roll": "+(24-27)% to Chaos Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       16,
+       "+(4-7)% to Chaos Resistance"
+      ],
+      [
+       30,
+       "+(8-11)% to Chaos Resistance"
+      ],
+      [
+       44,
+       "+(12-15)% to Chaos Resistance"
+      ],
+      [
+       56,
+       "+(16-19)% to Chaos Resistance"
+      ],
+      [
+       68,
+       "+(20-23)% to Chaos Resistance"
+      ],
+      [
+       81,
+       "+(24-27)% to Chaos Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "ReducedFreezeDuration",
+     "type": "suffix",
+     "weight": 3,
+     "text": [
+      "#% reduced Freeze Duration on you"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 36,
+       "roll": "(41-45)% reduced Freeze Duration on you"
+      },
+      "first_maps": {
+       "req_ilvl": 63,
+       "roll": "(51-55)% reduced Freeze Duration on you"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "(56-60)% reduced Freeze Duration on you"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       20,
+       "(36-40)% reduced Freeze Duration on you"
+      ],
+      [
+       36,
+       "(41-45)% reduced Freeze Duration on you"
+      ],
+      [
+       49,
+       "(46-50)% reduced Freeze Duration on you"
+      ],
+      [
+       63,
+       "(51-55)% reduced Freeze Duration on you"
+      ],
+      [
+       75,
+       "(56-60)% reduced Freeze Duration on you"
+      ]
+     ]
+    }
+   ],
+   "bases": {
+    "lvl_1_15": [
+     {
+      "name": "Wrapped Sandals",
+      "req_level": 11,
+      "int": 17,
+      "base_es": 22
+     },
+     {
+      "name": "Straw Sandals",
+      "req_level": 0,
+      "base_es": 14
+     }
+    ],
+    "lvl_16_31": [
+     {
+      "name": "Silk Slippers",
+      "req_level": 27,
+      "int": 38,
+      "base_es": 36
+     },
+     {
+      "name": "Lattice Sandals",
+      "req_level": 16,
+      "int": 23,
+      "base_es": 27
+     }
+    ],
+    "lvl_33_45": [
+     {
+      "name": "Flax Sandals",
+      "req_level": 45,
+      "int": 60,
+      "base_es": 51
+     },
+     {
+      "name": "Laced Sandals",
+      "req_level": 45,
+      "int": 60,
+      "base_es": 51
+     },
+     {
+      "name": "Feathered Sandals",
+      "req_level": 33,
+      "int": 45,
+      "base_es": 41
+     }
+    ],
+    "lvl_46_60": [
+     {
+      "name": "Dunerunner Sandals",
+      "req_level": 59,
+      "int": 78,
+      "base_es": 63
+     },
+     {
+      "name": "Studded Sandals",
+      "req_level": 54,
+      "int": 72,
+      "base_es": 58
+     },
+     {
+      "name": "Elegant Slippers",
+      "req_level": 54,
+      "int": 72,
+      "base_es": 58
+     }
+    ],
+    "lvl_61_plus": [
+     {
+      "name": "Sekhema Sandals",
+      "req_level": 80,
+      "int": 108,
+      "base_es": 83
+     },
+     {
+      "name": "Sandsworn Sandals",
+      "req_level": 75,
+      "int": 101,
+      "base_es": 78
+     },
+     {
+      "name": "Luxurious Slippers",
+      "req_level": 70,
+      "int": 93,
+      "base_es": 73
+     }
+    ]
+   }
+  },
+  "belt": {
+   "affixes": [
+    {
+     "group": "IncreasedLife",
+     "type": "prefix",
+     "weight": 9,
+     "text": [
+      "+# to maximum Life"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(30-39) to maximum Life"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(80-99) to maximum Life"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "+(160-179) to maximum Life"
+      },
+      "top": {
+       "req_ilvl": 65,
+       "roll": "+(160-179) to maximum Life"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-19) to maximum Life"
+      ],
+      [
+       6,
+       "+(20-29) to maximum Life"
+      ],
+      [
+       16,
+       "+(30-39) to maximum Life"
+      ],
+      [
+       24,
+       "+(40-59) to maximum Life"
+      ],
+      [
+       33,
+       "+(60-79) to maximum Life"
+      ],
+      [
+       38,
+       "+(80-99) to maximum Life"
+      ],
+      [
+       46,
+       "+(100-119) to maximum Life"
+      ],
+      [
+       54,
+       "+(120-139) to maximum Life"
+      ],
+      [
+       60,
+       "+(140-159) to maximum Life"
+      ],
+      [
+       65,
+       "+(160-179) to maximum Life"
+      ]
+     ]
+    },
+    {
+     "group": "GlobalIncreaseMinionSpellSkillGemLevel",
+     "type": "suffix",
+     "weight": 8,
+     "text": [
+      "+# to Level of all Minion Skills"
+     ],
+     "why": "rare, strong",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 36,
+       "roll": "+1 to Level of all Minion Skills"
+      },
+      "first_maps": {
+       "req_ilvl": 64,
+       "roll": "+2 to Level of all Minion Skills"
+      },
+      "top": {
+       "req_ilvl": 64,
+       "roll": "+2 to Level of all Minion Skills"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       36,
+       "+1 to Level of all Minion Skills"
+      ],
+      [
+       64,
+       "+2 to Level of all Minion Skills"
+      ]
+     ]
+    },
+    {
+     "group": "FireResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Fire Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "+(11-15)% to Fire Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 36,
+       "roll": "+(21-25)% to Fire Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Fire Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Fire Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Fire Resistance"
+      ],
+      [
+       12,
+       "+(11-15)% to Fire Resistance"
+      ],
+      [
+       24,
+       "+(16-20)% to Fire Resistance"
+      ],
+      [
+       36,
+       "+(21-25)% to Fire Resistance"
+      ],
+      [
+       48,
+       "+(26-30)% to Fire Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Fire Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Fire Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Fire Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "ColdResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Cold Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 14,
+       "roll": "+(11-15)% to Cold Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(21-25)% to Cold Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Cold Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Cold Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Cold Resistance"
+      ],
+      [
+       14,
+       "+(11-15)% to Cold Resistance"
+      ],
+      [
+       26,
+       "+(16-20)% to Cold Resistance"
+      ],
+      [
+       38,
+       "+(21-25)% to Cold Resistance"
+      ],
+      [
+       50,
+       "+(26-30)% to Cold Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Cold Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Cold Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Cold Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "LightningResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Lightning Resistance"
+     ],
+     "why": "cap 75%, biggest campaign threat",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 13,
+       "roll": "+(11-15)% to Lightning Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 37,
+       "roll": "+(21-25)% to Lightning Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Lightning Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Lightning Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Lightning Resistance"
+      ],
+      [
+       13,
+       "+(11-15)% to Lightning Resistance"
+      ],
+      [
+       25,
+       "+(16-20)% to Lightning Resistance"
+      ],
+      [
+       37,
+       "+(21-25)% to Lightning Resistance"
+      ],
+      [
+       49,
+       "+(26-30)% to Lightning Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Lightning Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Lightning Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Lightning Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "MinionCommandSkillDamage",
+     "type": "prefix",
+     "weight": 6,
+     "text": [
+      "Minions deal #% increased Damage with Command Skills"
+     ],
+     "why": "hound explode",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "Minions deal (29-36)% increased Damage with Command Skills"
+      },
+      "first_maps": {
+       "req_ilvl": 63,
+       "roll": "Minions deal (45-52)% increased Damage with Command Skills"
+      },
+      "top": {
+       "req_ilvl": 81,
+       "roll": "Minions deal (53-61)% increased Damage with Command Skills"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       18,
+       "Minions deal (13-20)% increased Damage with Command Skills"
+      ],
+      [
+       35,
+       "Minions deal (21-28)% increased Damage with Command Skills"
+      ],
+      [
+       44,
+       "Minions deal (29-36)% increased Damage with Command Skills"
+      ],
+      [
+       52,
+       "Minions deal (37-44)% increased Damage with Command Skills"
+      ],
+      [
+       63,
+       "Minions deal (45-52)% increased Damage with Command Skills"
+      ],
+      [
+       81,
+       "Minions deal (53-61)% increased Damage with Command Skills"
+      ]
+     ]
+    },
+    {
+     "group": "MinionReviveSpeed",
+     "type": "prefix",
+     "weight": 5,
+     "text": [
+      "Minions Revive #% faster"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 45,
+       "roll": "Minions Revive (3-5)% faster"
+      },
+      "first_maps": {
+       "req_ilvl": 63,
+       "roll": "Minions Revive (7-9)% faster"
+      },
+      "top": {
+       "req_ilvl": 76,
+       "roll": "Minions Revive (10-12)% faster"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       24,
+       "Minions Revive (1-2)% faster"
+      ],
+      [
+       45,
+       "Minions Revive (3-5)% faster"
+      ],
+      [
+       63,
+       "Minions Revive (7-9)% faster"
+      ],
+      [
+       76,
+       "Minions Revive (10-12)% faster"
+      ]
+     ]
+    },
+    {
+     "group": "MinionLife",
+     "type": "prefix",
+     "weight": 5,
+     "text": [
+      "Minions have #% increased maximum Life"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 41,
+       "roll": "Minions have (15-18)% increased maximum Life"
+      },
+      "first_maps": {
+       "req_ilvl": 52,
+       "roll": "Minions have (19-22)% increased maximum Life"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "Minions have (27-30)% increased maximum Life"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       18,
+       "Minions have (7-10)% increased maximum Life"
+      ],
+      [
+       29,
+       "Minions have (11-14)% increased maximum Life"
+      ],
+      [
+       41,
+       "Minions have (15-18)% increased maximum Life"
+      ],
+      [
+       52,
+       "Minions have (19-22)% increased maximum Life"
+      ],
+      [
+       67,
+       "Minions have (23-26)% increased maximum Life"
+      ],
+      [
+       75,
+       "Minions have (27-30)% increased maximum Life"
+      ]
+     ]
+    },
+    {
+     "group": "SpellCooldownRecovery",
+     "type": "prefix",
+     "weight": 5,
+     "text": [
+      "Spells have #% increased Cooldown Recovery Rate"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "Spells have (2-4)% increased Cooldown Recovery Rate"
+      },
+      "campaign": {
+       "req_ilvl": 41,
+       "roll": "Spells have (11-15)% increased Cooldown Recovery Rate"
+      },
+      "first_maps": {
+       "req_ilvl": 59,
+       "roll": "Spells have (16-20)% increased Cooldown Recovery Rate"
+      },
+      "top": {
+       "req_ilvl": 74,
+       "roll": "Spells have (21-25)% increased Cooldown Recovery Rate"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       12,
+       "Spells have (2-4)% increased Cooldown Recovery Rate"
+      ],
+      [
+       28,
+       "Spells have (6-10)% increased Cooldown Recovery Rate"
+      ],
+      [
+       41,
+       "Spells have (11-15)% increased Cooldown Recovery Rate"
+      ],
+      [
+       59,
+       "Spells have (16-20)% increased Cooldown Recovery Rate"
+      ],
+      [
+       74,
+       "Spells have (21-25)% increased Cooldown Recovery Rate"
+      ]
+     ]
+    },
+    {
+     "group": "MinionAreaOfEffect",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "Minions have #% increased Area of Effect"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 36,
+       "roll": "Minions have (9-12)% increased Area of Effect"
+      },
+      "first_maps": {
+       "req_ilvl": 61,
+       "roll": "Minions have (17-20)% increased Area of Effect"
+      },
+      "top": {
+       "req_ilvl": 73,
+       "roll": "Minions have (21-24)% increased Area of Effect"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       23,
+       "Minions have (5-8)% increased Area of Effect"
+      ],
+      [
+       36,
+       "Minions have (9-12)% increased Area of Effect"
+      ],
+      [
+       49,
+       "Minions have (13-16)% increased Area of Effect"
+      ],
+      [
+       61,
+       "Minions have (17-20)% increased Area of Effect"
+      ],
+      [
+       73,
+       "Minions have (21-24)% increased Area of Effect"
+      ]
+     ]
+    },
+    {
+     "group": "SpellDamageDuringManaFlaskEffect",
+     "type": "prefix",
+     "weight": 4,
+     "text": [
+      "#% increased Spell Damage during any Flask Effect"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "(20-25)% increased Spell Damage during any Flask Effect"
+      },
+      "campaign": {
+       "req_ilvl": 39,
+       "roll": "(32-37)% increased Spell Damage during any Flask Effect"
+      },
+      "first_maps": {
+       "req_ilvl": 53,
+       "roll": "(38-43)% increased Spell Damage during any Flask Effect"
+      },
+      "top": {
+       "req_ilvl": 80,
+       "roll": "(50-55)% increased Spell Damage during any Flask Effect"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       12,
+       "(20-25)% increased Spell Damage during any Flask Effect"
+      ],
+      [
+       26,
+       "(26-31)% increased Spell Damage during any Flask Effect"
+      ],
+      [
+       39,
+       "(32-37)% increased Spell Damage during any Flask Effect"
+      ],
+      [
+       53,
+       "(38-43)% increased Spell Damage during any Flask Effect"
+      ],
+      [
+       67,
+       "(44-49)% increased Spell Damage during any Flask Effect"
+      ],
+      [
+       80,
+       "(50-55)% increased Spell Damage during any Flask Effect"
+      ]
+     ]
+    },
+    {
+     "group": "BeltFlaskLifeRecoveryRate",
+     "type": "prefix",
+     "weight": 4,
+     "text": [
+      "#% increased Flask Life Recovery rate"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(11-16)% increased Flask Life Recovery rate"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(17-22)% increased Flask Life Recovery rate"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(29-34)% increased Flask Life Recovery rate"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "(35-40)% increased Flask Life Recovery rate"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "(5-10)% increased Flask Life Recovery rate"
+      ],
+      [
+       16,
+       "(11-16)% increased Flask Life Recovery rate"
+      ],
+      [
+       33,
+       "(17-22)% increased Flask Life Recovery rate"
+      ],
+      [
+       46,
+       "(23-28)% increased Flask Life Recovery rate"
+      ],
+      [
+       60,
+       "(29-34)% increased Flask Life Recovery rate"
+      ],
+      [
+       75,
+       "(35-40)% increased Flask Life Recovery rate"
+      ]
+     ]
+    },
+    {
+     "group": "ChaosResistance",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "+#% to Chaos Resistance"
+     ],
+     "why": "no penalty, nice to have",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(4-7)% to Chaos Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(12-15)% to Chaos Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 56,
+       "roll": "+(16-19)% to Chaos Resistance"
+      },
+      "top": {
+       "req_ilvl": 81,
+       "roll": "+(24-27)% to Chaos Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       16,
+       "+(4-7)% to Chaos Resistance"
+      ],
+      [
+       30,
+       "+(8-11)% to Chaos Resistance"
+      ],
+      [
+       44,
+       "+(12-15)% to Chaos Resistance"
+      ],
+      [
+       56,
+       "+(16-19)% to Chaos Resistance"
+      ],
+      [
+       68,
+       "+(20-23)% to Chaos Resistance"
+      ],
+      [
+       81,
+       "+(24-27)% to Chaos Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "Strength",
+     "type": "suffix",
+     "weight": 3,
+     "text": [
+      "+# to Strength"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 11,
+       "roll": "+(9-12) to Strength"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(21-24) to Strength"
+      },
+      "first_maps": {
+       "req_ilvl": 55,
+       "roll": "+(25-27) to Strength"
+      },
+      "top": {
+       "req_ilvl": 81,
+       "roll": "+(34-36) to Strength"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(5-8) to Strength"
+      ],
+      [
+       11,
+       "+(9-12) to Strength"
+      ],
+      [
+       22,
+       "+(13-16) to Strength"
+      ],
+      [
+       33,
+       "+(17-20) to Strength"
+      ],
+      [
+       44,
+       "+(21-24) to Strength"
+      ],
+      [
+       55,
+       "+(25-27) to Strength"
+      ],
+      [
+       66,
+       "+(28-30) to Strength"
+      ],
+      [
+       74,
+       "+(31-33) to Strength"
+      ],
+      [
+       81,
+       "+(34-36) to Strength"
+      ]
+     ]
+    },
+    {
+     "group": "BeltReducedCharmChargesUsed",
+     "type": "suffix",
+     "weight": 2,
+     "text": [
+      "#% reduced Charm Charges used"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 3,
+       "roll": "(8-10)% reduced Charm Charges used"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(14-16)% reduced Charm Charges used"
+      },
+      "first_maps": {
+       "req_ilvl": 50,
+       "roll": "(17-19)% reduced Charm Charges used"
+      },
+      "top": {
+       "req_ilvl": 81,
+       "roll": "(23-25)% reduced Charm Charges used"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       3,
+       "(8-10)% reduced Charm Charges used"
+      ],
+      [
+       18,
+       "(11-13)% reduced Charm Charges used"
+      ],
+      [
+       33,
+       "(14-16)% reduced Charm Charges used"
+      ],
+      [
+       50,
+       "(17-19)% reduced Charm Charges used"
+      ],
+      [
+       72,
+       "(20-22)% reduced Charm Charges used"
+      ],
+      [
+       81,
+       "(23-25)% reduced Charm Charges used"
+      ]
+     ]
+    }
+   ],
+   "bases": {
+    "notes": [
+     "Early: Rawhide Belt (life flask) or Linen Belt (mana flask)",
+     "Mid: Long Belt 20 (charm duration), Ornate Belt 31, Double Belt 44",
+     "Late: Utility Belt 55, Fine Belt 62 (flask charges)"
+    ]
+   }
+  },
+  "amulet": {
+   "affixes": [
+    {
+     "group": "GlobalIncreaseSpellSkillGemLevel",
+     "type": "suffix",
+     "weight": 10,
+     "text": [
+      "+# to Level of all Spell Skills"
+     ],
+     "why": "all spells",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 10,
+       "roll": "+1 to Level of all Spell Skills"
+      },
+      "campaign": {
+       "req_ilvl": 41,
+       "roll": "+2 to Level of all Spell Skills"
+      },
+      "first_maps": {
+       "req_ilvl": 41,
+       "roll": "+2 to Level of all Spell Skills"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "+3 to Level of all Spell Skills"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       10,
+       "+1 to Level of all Spell Skills"
+      ],
+      [
+       41,
+       "+2 to Level of all Spell Skills"
+      ],
+      [
+       75,
+       "+3 to Level of all Spell Skills"
+      ]
+     ]
+    },
+    {
+     "group": "BaseSpirit",
+     "type": "prefix",
+     "weight": 10,
+     "text": [
+      "+# to Spirit"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(30-33) to Spirit"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "+(38-42) to Spirit"
+      },
+      "first_maps": {
+       "req_ilvl": 54,
+       "roll": "+(47-50) to Spirit"
+      },
+      "top": {
+       "req_ilvl": 54,
+       "roll": "+(47-50) to Spirit"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       16,
+       "+(30-33) to Spirit"
+      ],
+      [
+       25,
+       "+(34-37) to Spirit"
+      ],
+      [
+       33,
+       "+(38-42) to Spirit"
+      ],
+      [
+       46,
+       "+(43-46) to Spirit"
+      ],
+      [
+       54,
+       "+(47-50) to Spirit"
+      ]
+     ]
+    },
+    {
+     "group": "GlobalIncreaseMinionSpellSkillGemLevel",
+     "type": "suffix",
+     "weight": 9,
+     "text": [
+      "+# to Level of all Minion Skills"
+     ],
+     "why": "or minion levels",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 5,
+       "roll": "+1 to Level of all Minion Skills"
+      },
+      "campaign": {
+       "req_ilvl": 41,
+       "roll": "+2 to Level of all Minion Skills"
+      },
+      "first_maps": {
+       "req_ilvl": 41,
+       "roll": "+2 to Level of all Minion Skills"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "+3 to Level of all Minion Skills"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       5,
+       "+1 to Level of all Minion Skills"
+      ],
+      [
+       41,
+       "+2 to Level of all Minion Skills"
+      ],
+      [
+       75,
+       "+3 to Level of all Minion Skills"
+      ]
+     ]
+    },
+    {
+     "group": "IncreasedLife",
+     "type": "prefix",
+     "weight": 8,
+     "text": [
+      "+# to maximum Life"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(30-39) to maximum Life"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(80-99) to maximum Life"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(140-159) to maximum Life"
+      },
+      "top": {
+       "req_ilvl": 60,
+       "roll": "+(140-159) to maximum Life"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-19) to maximum Life"
+      ],
+      [
+       6,
+       "+(20-29) to maximum Life"
+      ],
+      [
+       16,
+       "+(30-39) to maximum Life"
+      ],
+      [
+       24,
+       "+(40-59) to maximum Life"
+      ],
+      [
+       33,
+       "+(60-79) to maximum Life"
+      ],
+      [
+       38,
+       "+(80-99) to maximum Life"
+      ],
+      [
+       46,
+       "+(100-119) to maximum Life"
+      ],
+      [
+       54,
+       "+(120-139) to maximum Life"
+      ],
+      [
+       60,
+       "+(140-159) to maximum Life"
+      ]
+     ]
+    },
+    {
+     "group": "SpellDamage",
+     "type": "prefix",
+     "weight": 7,
+     "text": [
+      "#% increased Spell Damage"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(15-20)% increased Spell Damage"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(21-26)% increased Spell Damage"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(33-38)% increased Spell Damage"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "(39-45)% increased Spell Damage"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "(9-14)% increased Spell Damage"
+      ],
+      [
+       16,
+       "(15-20)% increased Spell Damage"
+      ],
+      [
+       33,
+       "(21-26)% increased Spell Damage"
+      ],
+      [
+       46,
+       "(27-32)% increased Spell Damage"
+      ],
+      [
+       60,
+       "(33-38)% increased Spell Damage"
+      ],
+      [
+       75,
+       "(39-45)% increased Spell Damage"
+      ]
+     ]
+    },
+    {
+     "group": "IncreasedCastSpeed",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "#% increased Cast Speed"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 1,
+       "roll": "(9-12)% increased Cast Speed"
+      },
+      "campaign": {
+       "req_ilvl": 35,
+       "roll": "(15-16)% increased Cast Speed"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(19-20)% increased Cast Speed"
+      },
+      "top": {
+       "req_ilvl": 66,
+       "roll": "(21-24)% increased Cast Speed"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "(9-12)% increased Cast Speed"
+      ],
+      [
+       18,
+       "(13-14)% increased Cast Speed"
+      ],
+      [
+       35,
+       "(15-16)% increased Cast Speed"
+      ],
+      [
+       51,
+       "(17-18)% increased Cast Speed"
+      ],
+      [
+       60,
+       "(19-20)% increased Cast Speed"
+      ],
+      [
+       66,
+       "(21-24)% increased Cast Speed"
+      ]
+     ]
+    },
+    {
+     "group": "FireResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Fire Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "+(11-15)% to Fire Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 36,
+       "roll": "+(21-25)% to Fire Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Fire Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Fire Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Fire Resistance"
+      ],
+      [
+       12,
+       "+(11-15)% to Fire Resistance"
+      ],
+      [
+       24,
+       "+(16-20)% to Fire Resistance"
+      ],
+      [
+       36,
+       "+(21-25)% to Fire Resistance"
+      ],
+      [
+       48,
+       "+(26-30)% to Fire Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Fire Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Fire Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Fire Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "ColdResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Cold Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 14,
+       "roll": "+(11-15)% to Cold Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(21-25)% to Cold Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Cold Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Cold Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Cold Resistance"
+      ],
+      [
+       14,
+       "+(11-15)% to Cold Resistance"
+      ],
+      [
+       26,
+       "+(16-20)% to Cold Resistance"
+      ],
+      [
+       38,
+       "+(21-25)% to Cold Resistance"
+      ],
+      [
+       50,
+       "+(26-30)% to Cold Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Cold Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Cold Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Cold Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "LightningResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Lightning Resistance"
+     ],
+     "why": "cap 75%, biggest campaign threat",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 13,
+       "roll": "+(11-15)% to Lightning Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 37,
+       "roll": "+(21-25)% to Lightning Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Lightning Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Lightning Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Lightning Resistance"
+      ],
+      [
+       13,
+       "+(11-15)% to Lightning Resistance"
+      ],
+      [
+       25,
+       "+(16-20)% to Lightning Resistance"
+      ],
+      [
+       37,
+       "+(21-25)% to Lightning Resistance"
+      ],
+      [
+       49,
+       "+(26-30)% to Lightning Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Lightning Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Lightning Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Lightning Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "AllResistances",
+     "type": "suffix",
+     "weight": 6,
+     "text": [
+      "+#% to all Elemental Resistances"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "+(3-5)% to all Elemental Resistances"
+      },
+      "campaign": {
+       "req_ilvl": 40,
+       "roll": "+(9-11)% to all Elemental Resistances"
+      },
+      "first_maps": {
+       "req_ilvl": 54,
+       "roll": "+(12-14)% to all Elemental Resistances"
+      },
+      "top": {
+       "req_ilvl": 80,
+       "roll": "+(17-18)% to all Elemental Resistances"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       12,
+       "+(3-5)% to all Elemental Resistances"
+      ],
+      [
+       26,
+       "+(6-8)% to all Elemental Resistances"
+      ],
+      [
+       40,
+       "+(9-11)% to all Elemental Resistances"
+      ],
+      [
+       54,
+       "+(12-14)% to all Elemental Resistances"
+      ],
+      [
+       68,
+       "+(15-16)% to all Elemental Resistances"
+      ],
+      [
+       80,
+       "+(17-18)% to all Elemental Resistances"
+      ]
+     ]
+    },
+    {
+     "group": "MaximumLifeIncreasePercent",
+     "type": "prefix",
+     "weight": 6,
+     "text": [
+      "#% increased maximum Life"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(3-4)% increased maximum Life"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(5-6)% increased maximum Life"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "(7-8)% increased maximum Life"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       33,
+       "(3-4)% increased maximum Life"
+      ],
+      [
+       60,
+       "(5-6)% increased maximum Life"
+      ],
+      [
+       75,
+       "(7-8)% increased maximum Life"
+      ]
+     ]
+    },
+    {
+     "group": "GlobalEnergyShieldPercent",
+     "type": "prefix",
+     "weight": 5,
+     "text": [
+      "#% increased maximum Energy Shield"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(15-20)% increased maximum Energy Shield"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(21-26)% increased maximum Energy Shield"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "(39-44)% increased maximum Energy Shield"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "(45-50)% increased maximum Energy Shield"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       2,
+       "(10-14)% increased maximum Energy Shield"
+      ],
+      [
+       16,
+       "(15-20)% increased maximum Energy Shield"
+      ],
+      [
+       33,
+       "(21-26)% increased maximum Energy Shield"
+      ],
+      [
+       46,
+       "(27-32)% increased maximum Energy Shield"
+      ],
+      [
+       54,
+       "(33-38)% increased maximum Energy Shield"
+      ],
+      [
+       65,
+       "(39-44)% increased maximum Energy Shield"
+      ],
+      [
+       75,
+       "(45-50)% increased maximum Energy Shield"
+      ]
+     ]
+    },
+    {
+     "group": "AllAttributes",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "+# to all Attributes"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 11,
+       "roll": "+(5-7) to all Attributes"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(14-16) to all Attributes"
+      },
+      "first_maps": {
+       "req_ilvl": 55,
+       "roll": "+(17-18) to all Attributes"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(23-24) to all Attributes"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(2-4) to all Attributes"
+      ],
+      [
+       11,
+       "+(5-7) to all Attributes"
+      ],
+      [
+       22,
+       "+(8-10) to all Attributes"
+      ],
+      [
+       33,
+       "+(11-13) to all Attributes"
+      ],
+      [
+       44,
+       "+(14-16) to all Attributes"
+      ],
+      [
+       55,
+       "+(17-18) to all Attributes"
+      ],
+      [
+       66,
+       "+(19-20) to all Attributes"
+      ],
+      [
+       75,
+       "+(21-22) to all Attributes"
+      ],
+      [
+       82,
+       "+(23-24) to all Attributes"
+      ]
+     ]
+    },
+    {
+     "group": "ChaosResistance",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "+#% to Chaos Resistance"
+     ],
+     "why": "no penalty, nice to have",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(4-7)% to Chaos Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(12-15)% to Chaos Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 56,
+       "roll": "+(16-19)% to Chaos Resistance"
+      },
+      "top": {
+       "req_ilvl": 81,
+       "roll": "+(24-27)% to Chaos Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       16,
+       "+(4-7)% to Chaos Resistance"
+      ],
+      [
+       30,
+       "+(8-11)% to Chaos Resistance"
+      ],
+      [
+       44,
+       "+(12-15)% to Chaos Resistance"
+      ],
+      [
+       56,
+       "+(16-19)% to Chaos Resistance"
+      ],
+      [
+       68,
+       "+(20-23)% to Chaos Resistance"
+      ],
+      [
+       81,
+       "+(24-27)% to Chaos Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "Intelligence",
+     "type": "suffix",
+     "weight": 3,
+     "text": [
+      "+# to Intelligence"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 11,
+       "roll": "+(9-12) to Intelligence"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(21-24) to Intelligence"
+      },
+      "first_maps": {
+       "req_ilvl": 55,
+       "roll": "+(25-27) to Intelligence"
+      },
+      "top": {
+       "req_ilvl": 74,
+       "roll": "+(31-33) to Intelligence"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(5-8) to Intelligence"
+      ],
+      [
+       11,
+       "+(9-12) to Intelligence"
+      ],
+      [
+       22,
+       "+(13-16) to Intelligence"
+      ],
+      [
+       33,
+       "+(17-20) to Intelligence"
+      ],
+      [
+       44,
+       "+(21-24) to Intelligence"
+      ],
+      [
+       55,
+       "+(25-27) to Intelligence"
+      ],
+      [
+       66,
+       "+(28-30) to Intelligence"
+      ],
+      [
+       74,
+       "+(31-33) to Intelligence"
+      ]
+     ]
+    }
+   ],
+   "bases": {
+    "notes": [
+     "Azure Amulet: mana regen",
+     "Lapis Amulet: +Int for gem requirements",
+     "Bloodstone Amulet 18: +30-40 life",
+     "Solar Amulet 30: +10-15 Spirit (best for this build)",
+     "Pearlescent Amulet 30: +7-10% all res (Act 4 Siren Pearl)"
+    ]
+   }
+  },
+  "ring": {
+   "affixes": [
+    {
+     "group": "IncreasedLife",
+     "type": "prefix",
+     "weight": 9,
+     "text": [
+      "+# to maximum Life"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(30-39) to maximum Life"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(80-99) to maximum Life"
+      },
+      "first_maps": {
+       "req_ilvl": 54,
+       "roll": "+(120-139) to maximum Life"
+      },
+      "top": {
+       "req_ilvl": 54,
+       "roll": "+(120-139) to maximum Life"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-19) to maximum Life"
+      ],
+      [
+       6,
+       "+(20-29) to maximum Life"
+      ],
+      [
+       16,
+       "+(30-39) to maximum Life"
+      ],
+      [
+       24,
+       "+(40-59) to maximum Life"
+      ],
+      [
+       33,
+       "+(60-79) to maximum Life"
+      ],
+      [
+       38,
+       "+(80-99) to maximum Life"
+      ],
+      [
+       46,
+       "+(100-119) to maximum Life"
+      ],
+      [
+       54,
+       "+(120-139) to maximum Life"
+      ]
+     ]
+    },
+    {
+     "group": "FireDamagePercentage",
+     "type": "prefix",
+     "weight": 8,
+     "text": [
+      "#% increased Fire Damage"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "(13-17)% increased Fire Damage"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "(18-22)% increased Fire Damage"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "(29-34)% increased Fire Damage"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "(35-40)% increased Fire Damage"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       8,
+       "(8-12)% increased Fire Damage"
+      ],
+      [
+       16,
+       "(13-17)% increased Fire Damage"
+      ],
+      [
+       33,
+       "(18-22)% increased Fire Damage"
+      ],
+      [
+       46,
+       "(23-28)% increased Fire Damage"
+      ],
+      [
+       65,
+       "(29-34)% increased Fire Damage"
+      ],
+      [
+       75,
+       "(35-40)% increased Fire Damage"
+      ]
+     ]
+    },
+    {
+     "group": "GlobalIncreaseSpellSkillGemLevel",
+     "type": "suffix",
+     "weight": 8,
+     "text": [
+      "+# to Level of all Spell Skills"
+     ],
+     "why": "+1 spell levels",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 45,
+       "roll": "+1 to Level of all Spell Skills"
+      },
+      "first_maps": {
+       "req_ilvl": 45,
+       "roll": "+1 to Level of all Spell Skills"
+      },
+      "top": {
+       "req_ilvl": 45,
+       "roll": "+1 to Level of all Spell Skills"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       45,
+       "+1 to Level of all Spell Skills"
+      ]
+     ]
+    },
+    {
+     "group": "AllResistances",
+     "type": "suffix",
+     "weight": 8,
+     "text": [
+      "+#% to all Elemental Resistances"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "+(3-5)% to all Elemental Resistances"
+      },
+      "campaign": {
+       "req_ilvl": 40,
+       "roll": "+(9-11)% to all Elemental Resistances"
+      },
+      "first_maps": {
+       "req_ilvl": 54,
+       "roll": "+(12-14)% to all Elemental Resistances"
+      },
+      "top": {
+       "req_ilvl": 68,
+       "roll": "+(15-16)% to all Elemental Resistances"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       12,
+       "+(3-5)% to all Elemental Resistances"
+      ],
+      [
+       26,
+       "+(6-8)% to all Elemental Resistances"
+      ],
+      [
+       40,
+       "+(9-11)% to all Elemental Resistances"
+      ],
+      [
+       54,
+       "+(12-14)% to all Elemental Resistances"
+      ],
+      [
+       68,
+       "+(15-16)% to all Elemental Resistances"
+      ]
+     ]
+    },
+    {
+     "group": "SpellDamage",
+     "type": "prefix",
+     "weight": 7,
+     "text": [
+      "#% increased Spell Damage"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 9,
+       "roll": "(6-9)% increased Spell Damage"
+      },
+      "campaign": {
+       "req_ilvl": 31,
+       "roll": "(14-17)% increased Spell Damage"
+      },
+      "first_maps": {
+       "req_ilvl": 63,
+       "roll": "(26-29)% increased Spell Damage"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "(35-39)% increased Spell Damage"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       9,
+       "(6-9)% increased Spell Damage"
+      ],
+      [
+       20,
+       "(10-13)% increased Spell Damage"
+      ],
+      [
+       31,
+       "(14-17)% increased Spell Damage"
+      ],
+      [
+       46,
+       "(18-21)% increased Spell Damage"
+      ],
+      [
+       55,
+       "(22-25)% increased Spell Damage"
+      ],
+      [
+       63,
+       "(26-29)% increased Spell Damage"
+      ],
+      [
+       71,
+       "(30-34)% increased Spell Damage"
+      ],
+      [
+       82,
+       "(35-39)% increased Spell Damage"
+      ]
+     ]
+    },
+    {
+     "group": "IncreasedCastSpeed",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "#% increased Cast Speed"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 1,
+       "roll": "(9-12)% increased Cast Speed"
+      },
+      "campaign": {
+       "req_ilvl": 35,
+       "roll": "(15-16)% increased Cast Speed"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "(19-20)% increased Cast Speed"
+      },
+      "top": {
+       "req_ilvl": 60,
+       "roll": "(19-20)% increased Cast Speed"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "(9-12)% increased Cast Speed"
+      ],
+      [
+       18,
+       "(13-14)% increased Cast Speed"
+      ],
+      [
+       35,
+       "(15-16)% increased Cast Speed"
+      ],
+      [
+       51,
+       "(17-18)% increased Cast Speed"
+      ],
+      [
+       60,
+       "(19-20)% increased Cast Speed"
+      ]
+     ]
+    },
+    {
+     "group": "SpellAreaOfEffectPercent",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "Spell Skills have #% increased Area of Effect"
+     ],
+     "why": "bigger AoE",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 23,
+       "roll": "Spell Skills have (6-8)% increased Area of Effect"
+      },
+      "first_maps": {
+       "req_ilvl": 48,
+       "roll": "Spell Skills have (9-11)% increased Area of Effect"
+      },
+      "top": {
+       "req_ilvl": 69,
+       "roll": "Spell Skills have (12-14)% increased Area of Effect"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       23,
+       "Spell Skills have (6-8)% increased Area of Effect"
+      ],
+      [
+       48,
+       "Spell Skills have (9-11)% increased Area of Effect"
+      ],
+      [
+       69,
+       "Spell Skills have (12-14)% increased Area of Effect"
+      ]
+     ]
+    },
+    {
+     "group": "FireResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Fire Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 12,
+       "roll": "+(11-15)% to Fire Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 36,
+       "roll": "+(21-25)% to Fire Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Fire Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Fire Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Fire Resistance"
+      ],
+      [
+       12,
+       "+(11-15)% to Fire Resistance"
+      ],
+      [
+       24,
+       "+(16-20)% to Fire Resistance"
+      ],
+      [
+       36,
+       "+(21-25)% to Fire Resistance"
+      ],
+      [
+       48,
+       "+(26-30)% to Fire Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Fire Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Fire Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Fire Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "ColdResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Cold Resistance"
+     ],
+     "why": "cap 75%",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 14,
+       "roll": "+(11-15)% to Cold Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(21-25)% to Cold Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Cold Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Cold Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Cold Resistance"
+      ],
+      [
+       14,
+       "+(11-15)% to Cold Resistance"
+      ],
+      [
+       26,
+       "+(16-20)% to Cold Resistance"
+      ],
+      [
+       38,
+       "+(21-25)% to Cold Resistance"
+      ],
+      [
+       50,
+       "+(26-30)% to Cold Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Cold Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Cold Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Cold Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "LightningResistance",
+     "type": "suffix",
+     "weight": 7,
+     "text": [
+      "+#% to Lightning Resistance"
+     ],
+     "why": "cap 75%, biggest campaign threat",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 13,
+       "roll": "+(11-15)% to Lightning Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 37,
+       "roll": "+(21-25)% to Lightning Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 60,
+       "roll": "+(31-35)% to Lightning Resistance"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "+(41-45)% to Lightning Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(6-10)% to Lightning Resistance"
+      ],
+      [
+       13,
+       "+(11-15)% to Lightning Resistance"
+      ],
+      [
+       25,
+       "+(16-20)% to Lightning Resistance"
+      ],
+      [
+       37,
+       "+(21-25)% to Lightning Resistance"
+      ],
+      [
+       49,
+       "+(26-30)% to Lightning Resistance"
+      ],
+      [
+       60,
+       "+(31-35)% to Lightning Resistance"
+      ],
+      [
+       71,
+       "+(36-40)% to Lightning Resistance"
+      ],
+      [
+       82,
+       "+(41-45)% to Lightning Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "MinionDamage",
+     "type": "prefix",
+     "weight": 6,
+     "text": [
+      "Minions deal #% increased Damage"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 13,
+       "roll": "Minions deal (7-9)% increased Damage"
+      },
+      "campaign": {
+       "req_ilvl": 33,
+       "roll": "Minions deal (13-15)% increased Damage"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "Minions deal (22-24)% increased Damage"
+      },
+      "top": {
+       "req_ilvl": 82,
+       "roll": "Minions deal (28-31)% increased Damage"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       13,
+       "Minions deal (7-9)% increased Damage"
+      ],
+      [
+       26,
+       "Minions deal (10-12)% increased Damage"
+      ],
+      [
+       33,
+       "Minions deal (13-15)% increased Damage"
+      ],
+      [
+       46,
+       "Minions deal (16-18)% increased Damage"
+      ],
+      [
+       54,
+       "Minions deal (19-21)% increased Damage"
+      ],
+      [
+       65,
+       "Minions deal (22-24)% increased Damage"
+      ],
+      [
+       70,
+       "Minions deal (25-27)% increased Damage"
+      ],
+      [
+       82,
+       "Minions deal (28-31)% increased Damage"
+      ]
+     ]
+    },
+    {
+     "group": "MinionAttackSpeedAndCastSpeed",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "Minions have #% increased Attack and Cast Speed"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "campaign": {
+       "req_ilvl": 31,
+       "roll": "Minions have (3-4)% increased Attack and Cast Speed"
+      },
+      "first_maps": {
+       "req_ilvl": 53,
+       "roll": "Minions have (5-6)% increased Attack and Cast Speed"
+      },
+      "top": {
+       "req_ilvl": 80,
+       "roll": "Minions have (9-10)% increased Attack and Cast Speed"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       31,
+       "Minions have (3-4)% increased Attack and Cast Speed"
+      ],
+      [
+       53,
+       "Minions have (5-6)% increased Attack and Cast Speed"
+      ],
+      [
+       69,
+       "Minions have (7-8)% increased Attack and Cast Speed"
+      ],
+      [
+       80,
+       "Minions have (9-10)% increased Attack and Cast Speed"
+      ]
+     ]
+    },
+    {
+     "group": "IncreasedMana",
+     "type": "prefix",
+     "weight": 4,
+     "text": [
+      "+# to maximum Mana"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(25-34) to maximum Mana"
+      },
+      "campaign": {
+       "req_ilvl": 38,
+       "roll": "+(65-79) to maximum Mana"
+      },
+      "first_maps": {
+       "req_ilvl": 65,
+       "roll": "+(125-149) to maximum Mana"
+      },
+      "top": {
+       "req_ilvl": 75,
+       "roll": "+(165-179) to maximum Mana"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(10-14) to maximum Mana"
+      ],
+      [
+       6,
+       "+(15-24) to maximum Mana"
+      ],
+      [
+       16,
+       "+(25-34) to maximum Mana"
+      ],
+      [
+       25,
+       "+(35-54) to maximum Mana"
+      ],
+      [
+       33,
+       "+(55-64) to maximum Mana"
+      ],
+      [
+       38,
+       "+(65-79) to maximum Mana"
+      ],
+      [
+       46,
+       "+(80-89) to maximum Mana"
+      ],
+      [
+       54,
+       "+(90-104) to maximum Mana"
+      ],
+      [
+       60,
+       "+(105-124) to maximum Mana"
+      ],
+      [
+       65,
+       "+(125-149) to maximum Mana"
+      ],
+      [
+       70,
+       "+(150-164) to maximum Mana"
+      ],
+      [
+       75,
+       "+(165-179) to maximum Mana"
+      ]
+     ]
+    },
+    {
+     "group": "ChaosResistance",
+     "type": "suffix",
+     "weight": 4,
+     "text": [
+      "+#% to Chaos Resistance"
+     ],
+     "why": "no penalty, nice to have",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 16,
+       "roll": "+(4-7)% to Chaos Resistance"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(12-15)% to Chaos Resistance"
+      },
+      "first_maps": {
+       "req_ilvl": 56,
+       "roll": "+(16-19)% to Chaos Resistance"
+      },
+      "top": {
+       "req_ilvl": 81,
+       "roll": "+(24-27)% to Chaos Resistance"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       16,
+       "+(4-7)% to Chaos Resistance"
+      ],
+      [
+       30,
+       "+(8-11)% to Chaos Resistance"
+      ],
+      [
+       44,
+       "+(12-15)% to Chaos Resistance"
+      ],
+      [
+       56,
+       "+(16-19)% to Chaos Resistance"
+      ],
+      [
+       68,
+       "+(20-23)% to Chaos Resistance"
+      ],
+      [
+       81,
+       "+(24-27)% to Chaos Resistance"
+      ]
+     ]
+    },
+    {
+     "group": "Intelligence",
+     "type": "suffix",
+     "weight": 3,
+     "text": [
+      "+# to Intelligence"
+     ],
+     "why": "",
+     "tiers_by_stage": {
+      "early_act1": {
+       "req_ilvl": 11,
+       "roll": "+(9-12) to Intelligence"
+      },
+      "campaign": {
+       "req_ilvl": 44,
+       "roll": "+(21-24) to Intelligence"
+      },
+      "first_maps": {
+       "req_ilvl": 55,
+       "roll": "+(25-27) to Intelligence"
+      },
+      "top": {
+       "req_ilvl": 74,
+       "roll": "+(31-33) to Intelligence"
+      }
+     },
+     "all_tiers_ilvl_roll": [
+      [
+       1,
+       "+(5-8) to Intelligence"
+      ],
+      [
+       11,
+       "+(9-12) to Intelligence"
+      ],
+      [
+       22,
+       "+(13-16) to Intelligence"
+      ],
+      [
+       33,
+       "+(17-20) to Intelligence"
+      ],
+      [
+       44,
+       "+(21-24) to Intelligence"
+      ],
+      [
+       55,
+       "+(25-27) to Intelligence"
+      ],
+      [
+       66,
+       "+(28-30) to Intelligence"
+      ],
+      [
+       74,
+       "+(31-33) to Intelligence"
+      ]
+     ]
+    }
+   ],
+   "bases": {
+    "notes": [
+     "Ruby/Sapphire/Topaz Ring (8/12/16): +20-30% res implicit, best early",
+     "Pearl Ring 32: 7-10% cast speed",
+     "Prismatic Ring 35: all res",
+     "Unset Ring 44: +1 Skill Slot (luxury, more minion/skill slots)",
+     "Vitalic Ring 40: 4-6% life"
+    ]
+   }
+  },
+  "jewels": {
+   "affixes": [
+    {
+     "text": [
+      "#% increased Area of Effect"
+     ],
+     "roll": "(4-6)% increased Area of Effect",
+     "weight": 8,
+     "type": "prefix",
+     "rolls_on": [
+      "Ruby",
+      "Sapphire"
+     ]
+    },
+    {
+     "text": [
+      "#% increased Cast Speed"
+     ],
+     "roll": "(2-4)% increased Cast Speed",
+     "weight": 8,
+     "type": "suffix",
+     "rolls_on": [
+      "Sapphire"
+     ]
+    },
+    {
+     "text": [
+      "#% increased Fire Damage"
+     ],
+     "roll": "(8-12)% increased Fire Damage",
+     "weight": 8,
+     "type": "prefix",
+     "rolls_on": [
+      "Ruby"
+     ]
+    },
+    {
+     "text": [
+      "Minions deal #% increased Damage"
+     ],
+     "roll": "Minions deal (8-12)% increased Damage",
+     "weight": 8,
+     "type": "prefix",
+     "rolls_on": [
+      "Sapphire"
+     ]
+    },
+    {
+     "text": [
+      "Damage Penetrates #% Fire Resistance"
+     ],
+     "roll": "Damage Penetrates (6-9)% Fire Resistance",
+     "weight": 7,
+     "type": "prefix",
+     "rolls_on": [
+      "Ruby"
+     ]
+    },
+    {
+     "text": [
+      "#% increased Spell Damage"
+     ],
+     "roll": "(8-12)% increased Spell Damage",
+     "weight": 7,
+     "type": "prefix",
+     "rolls_on": [
+      "Sapphire"
+     ]
+    },
+    {
+     "text": [
+      "#% increased maximum Energy Shield"
+     ],
+     "roll": "(12-18)% increased maximum Energy Shield",
+     "weight": 6,
+     "type": "prefix",
+     "rolls_on": [
+      "Sapphire"
+     ]
+    },
+    {
+     "text": [
+      "#% increased Ignite Magnitude"
+     ],
+     "roll": "(8-12)% increased Ignite Magnitude",
+     "weight": 6,
+     "type": "prefix",
+     "rolls_on": [
+      "Ruby",
+      "Sapphire"
+     ]
+    },
+    {
+     "text": [
+      "Minions have #% increased maximum Life"
+     ],
+     "roll": "Minions have (8-12)% increased maximum Life",
+     "weight": 6,
+     "type": "prefix",
+     "rolls_on": [
+      "Ruby"
+     ]
+    },
+    {
+     "text": [
+      "+#% to Maximum Fire Resistance"
+     ],
+     "roll": "+1% to Maximum Fire Resistance",
+     "weight": 5,
+     "type": "suffix",
+     "rolls_on": [
+      "Ruby"
+     ]
+    },
+    {
+     "text": [
+      "Minions have #% increased Area of Effect"
+     ],
+     "roll": "Minions have (5-8)% increased Area of Effect",
+     "weight": 5,
+     "type": "prefix",
+     "rolls_on": [
+      "Ruby"
+     ]
+    },
+    {
+     "text": [
+      "Minions have #% increased Attack and Cast Speed"
+     ],
+     "roll": "Minions have (2-4)% increased Attack and Cast Speed",
+     "weight": 5,
+     "type": "suffix",
+     "rolls_on": [
+      "Sapphire"
+     ]
+    },
+    {
+     "text": [
+      "#% increased Flammability Magnitude"
+     ],
+     "roll": "(12-18)% increased Flammability Magnitude",
+     "weight": 4,
+     "type": "suffix",
+     "rolls_on": [
+      "Ruby",
+      "Sapphire"
+     ]
+    },
+    {
+     "text": [
+      "Minions have +#% to all Elemental Resistances"
+     ],
+     "roll": "Minions have +(6-9)% to all Elemental Resistances",
+     "weight": 4,
+     "type": "suffix",
+     "rolls_on": [
+      "Sapphire"
+     ]
+    },
+    {
+     "text": [
+      "Minions Revive #% faster"
+     ],
+     "roll": "Minions Revive (8-12)% faster",
+     "weight": 4,
+     "type": "suffix",
+     "rolls_on": []
+    },
+    {
+     "text": [
+      "Triggered Spells deal #% increased Spell Damage"
+     ],
+     "roll": "Triggered Spells deal (12-16)% increased Spell Damage",
+     "weight": 2,
+     "type": "prefix",
+     "rolls_on": [
+      "Sapphire"
+     ]
+    }
+   ],
+   "bases": [
+    "Ruby",
+    "Sapphire",
+    "Emerald",
+    "Diamond",
+    "Time-Lost variants (radius, endgame)"
+   ],
+   "note": "rolls_on: str pool=Ruby, int pool=Sapphire (inferred from PoB weightKey tags); Diamond rolls the general pool"
+  },
+  "charms": {
+   "bases": [
+    {
+     "name": "Thawing Charm",
+     "use": "Freeze",
+     "priority": 1
+    },
+    {
+     "name": "Staunching Charm",
+     "use": "Bleed",
+     "priority": 2
+    },
+    {
+     "name": "Topaz Charm",
+     "use": "+25% lightning res on lightning hit",
+     "priority": 3
+    },
+    {
+     "name": "Ruby Charm",
+     "use": "+25% fire res on fire hit",
+     "priority": 3
+    },
+    {
+     "name": "Sapphire Charm",
+     "use": "+25% cold res",
+     "priority": 4
+    },
+    {
+     "name": "Stone Charm",
+     "use": "Stun",
+     "priority": 4
+    },
+    {
+     "name": "Antidote Charm",
+     "use": "Poison",
+     "priority": 5
+    }
+   ],
+   "affixes": [
+    "(63-70)% increased Charges gained is top; also reduced Charges per use, increased Duration, Also grants # Guard, Recover # Life when Used"
+   ],
+   "note": "Charm slots come from belt (+1 from Act 2 Ancient Vows)"
+  },
+  "flasks": {
+   "life": "Highest base you meet the level for. Prefer #% increased Amount Recovered / #% increased Recovery rate, then #% increased Charges gained.",
+   "mana": "Same; Gains # Charges per Second is strong for boss fights.",
+   "affix_notes": [
+    "Amount Recovered up to (76-80)% at ilvl 83",
+    "Charges gained up to (63-70)%",
+    "Gains 0.15 / 0.2 / 0.25 Charges per Second at ilvl 8 / 26 / 45"
+   ]
+  }
+ },
+ "runes": [
+  {
+   "rune": "Lesser Desert Rune / Desert Rune / Greater / Perfect",
+   "socket_in": "wand or staff",
+   "effect": "Gain 12 / 14 / 16 / 18% of Damage as Extra Fire Damage, 30% increased Ignite Magnitude",
+   "why": "default weapon rune"
+  },
+  {
+   "rune": "Lesser..Perfect Iron Rune",
+   "socket_in": "wand or staff",
+   "effect": "25 / 40 / 50 / 60% increased Spell Damage",
+   "why": "alternative to Desert"
+  },
+  {
+   "rune": "Desert / Glacial / Storm Rune",
+   "socket_in": "armour",
+   "effect": "+10/14/18(/22)% matching resistance, +20 life, +20 mana",
+   "why": "plug resistances; do this before Lumerius"
+  },
+  {
+   "rune": "Greater Body Rune",
+   "socket_in": "armour / wand",
+   "effect": "armour: +75 and +20 life; wand: +60 ES, 5% life",
+   "why": "survival"
+  },
+  {
+   "rune": "Rune of the Blossom (ilvl 15)",
+   "socket_in": "body armour",
+   "effect": "+50 Spirit, -1 per 2 levels",
+   "why": "early minions; fades later"
+  },
+  {
+   "rune": "Soul Core of Azcapa",
+   "socket_in": "weapon",
+   "effect": "+15 to Spirit",
+   "why": "more Spirit"
+  },
+  {
+   "rune": "Soul Core of Puhuarte",
+   "socket_in": "weapon / gloves",
+   "effect": "weapon: 40% increased Ignite Magnitude; gloves: +2% max Fire Resistance",
+   "why": "ignite"
+  },
+  {
+   "rune": "Soul Core of Citaqualotl",
+   "socket_in": "armour",
+   "effect": "+6% all Elemental Resistances",
+   "why": "capping"
+  },
+  {
+   "rune": "Xipocado's Soul Core of Dominion (lvl 50)",
+   "socket_in": "wand / staff / sceptre",
+   "effect": "Minions deal 40% increased Damage with Command Skills",
+   "why": "hound explosions"
+  },
+  {
+   "rune": "Hedgewitch Assandra's Rune of Wisdom (lvl 50)",
+   "socket_in": "wand / staff",
+   "effect": "+1 to Level of all Spell Skills",
+   "why": "luxury"
+  },
+  {
+   "rune": "Passion of Aldur",
+   "socket_in": "caster weapon",
+   "effect": "Transforms Cold and Lightning modifiers into Fire; 25% increased Fire Damage",
+   "why": "turns off-element rolls into fire (luxury)"
+  },
+  {
+   "rune": "Idol of Ralakesh (lvl 50)",
+   "socket_in": "helmet",
+   "effect": "8% Reservation Efficiency of Minion Skills, Minions Revive 8% faster",
+   "why": "more minions"
+  },
+  {
+   "rune": "Legacy of Candlemaker (lvl 65)",
+   "socket_in": "gloves",
+   "effect": "40% increased Fire Damage, Flammability doubled, 20% Ignite Duration",
+   "why": "luxury"
+  }
+ ],
+ "uniques": [
+  {
+   "name": "Dusk Vigil",
+   "slot": "staff",
+   "base": "Ashen Staff",
+   "req_level": 0,
+   "why": "Gain (30-50)% extra Fire, (52-59)% more Spell Damage, grants Firebolt + Ember Fusillade",
+   "cost": "cheap/early",
+   "rating": "great",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "The Searing Touch",
+   "slot": "staff",
+   "base": "Pyrophyte Staff",
+   "req_level": 16,
+   "why": "(51-62)% more Spell Fire Damage, cast speed, +100% Flammability and Ignite Magnitude, ignites spread",
+   "cost": "cheap/early",
+   "rating": "great",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Lifesprig",
+   "slot": "wand",
+   "base": "Attuned Wand",
+   "req_level": 0,
+   "why": "+(1-3) to all Spell Skills, cast speed",
+   "cost": "cheap/early",
+   "rating": "good",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Ashcaller",
+   "slot": "wand",
+   "base": "Searing Wand",
+   "req_level": 45,
+   "why": "Gain 50% extra Fire, (49-59)% more Spell Fire Damage, Spirits of Ngamahu",
+   "cost": "mid",
+   "rating": "great",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Sire of Shards",
+   "slot": "staff",
+   "base": "Chiming Staff",
+   "req_level": 25,
+   "why": "Spells fire 4 extra projectiles in a circle: Fireball nova (changes how aiming works)",
+   "cost": "mid",
+   "rating": "situational/fun",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Enfolding Dawn",
+   "slot": "body",
+   "base": "Pilgrim Vestments",
+   "req_level": 0,
+   "why": "+100 Spirit and +(10-20)% all res with no level requirement; no inherent bonus from Intelligence. Armour/ES body (check attribute needs)",
+   "cost": "cheap/early",
+   "rating": "great",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Bones of Ullr",
+   "slot": "boots",
+   "base": "Lattice Sandals",
+   "req_level": 16,
+   "why": "(20-30)% Reservation Efficiency of Undead minion skills (arsonists, raging spirits), ES, life",
+   "cost": "cheap/early",
+   "rating": "great (low move speed 5-15%)",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Carrion Call",
+   "slot": "focus",
+   "base": "Engraved Focus",
+   "req_level": 16,
+   "why": "Minions (20-30)% damage and life; minion res equal yours",
+   "cost": "cheap/early",
+   "rating": "good",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Cracklecreep",
+   "slot": "ring",
+   "base": "Ruby Ring",
+   "req_level": 8,
+   "why": "Fire res, (20-30)% fire damage, ignites spread",
+   "cost": "cheap/early",
+   "rating": "great",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Candlemaker",
+   "slot": "gloves",
+   "base": "Sombre Gloves",
+   "req_level": 12,
+   "why": "(30-50)% increased Fire Damage, fire res, grants Candlemaker channel skill; reduced cold dmg",
+   "cost": "cheap/early",
+   "rating": "good",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Fireflower",
+   "slot": "amulet",
+   "base": "Solar Amulet",
+   "req_level": 52,
+   "why": "+(1-4) to Level of all Fire Skills, Spirit; you take 100 Fire damage when you Ignite",
+   "cost": "mid-luxury",
+   "rating": "strong but dangerous on a squishy",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Serpent's Egg (Hatched Fire)",
+   "slot": "amulet",
+   "base": "Gold Amulet",
+   "req_level": 0,
+   "why": "+(1-2) Fire Spell levels",
+   "cost": "mid (hatching method unverified)",
+   "rating": "good",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Idol of Uldurn",
+   "slot": "amulet",
+   "base": "Crimson Amulet",
+   "req_level": 24,
+   "why": "Skills have +1 to Limit, life, (10-15)% Spirit",
+   "cost": "mid",
+   "rating": "test for Raging Spirit/Flame Wall limits (interaction unverified)",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Heartbound Loop",
+   "slot": "ring",
+   "base": "Pearl Ring",
+   "req_level": 32,
+   "why": "cast speed, minion life, revive speed; 300 phys damage to you on minion death",
+   "cost": "cheap",
+   "rating": "risky with exploding minions",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Cloak of Flame",
+   "slot": "body",
+   "base": "Silk Robe",
+   "req_level": 22,
+   "why": "fire res, 50% of physical taken as fire (strong once fire res is high)",
+   "cost": "cheap/early",
+   "rating": "good defence",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Necromantle",
+   "slot": "body",
+   "base": "Bone Raiment",
+   "req_level": 16,
+   "why": "minion ES, chaos res, revive 50% faster, life",
+   "cost": "cheap",
+   "rating": "good for minion survival",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Solerai's Radiance",
+   "slot": "belt",
+   "base": "Plate Belt",
+   "req_level": 45,
+   "why": "ignites on blinded targets deal damage (80-100)% faster, fire res",
+   "cost": "mid",
+   "rating": "good",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Siegebreaker",
+   "slot": "belt",
+   "base": "Ornate Belt",
+   "req_level": 50,
+   "why": "life, minion life and regen",
+   "cost": "mid",
+   "rating": "good",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Silks of Veneration",
+   "slot": "body",
+   "base": "Arcane Raiment",
+   "req_level": 67,
+   "why": "big ES, Spirit, +1 max Infusions",
+   "cost": "luxury",
+   "rating": "good",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Sylvan's Effigy",
+   "slot": "sceptre",
+   "base": "Stoic Sceptre",
+   "req_level": 62,
+   "why": "(50-75)% increased Spirit; companion effects do not apply to the 1.0 hounds (no longer companions)",
+   "cost": "luxury",
+   "rating": "spirit only",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  },
+  {
+   "name": "Kaom's Heart",
+   "slot": "body",
+   "base": "Conqueror Plate",
+   "req_level": 0,
+   "why": "+1500 life but YOU HAVE NO SPIRIT",
+   "cost": "-",
+   "rating": "AVOID",
+   "refs": [
+    "pob/src/Data/Uniques"
+   ]
+  }
+ ],
+ "unique_gaps": "Gravecaller's Bell, Ashwalker, Moltenbone, Lord's Hand, Guardian's Offering are named in patch notes but absent from PoB data; stats unverified."
+}

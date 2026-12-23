@@ -1,0 +1,3413 @@
+{
+ "game_version": "1.0.0c",
+ "class": "Witch",
+ "ascendancy": "Infernalist",
+ "generated_by": "evalbuild (Path of Building PoE2, headless)",
+ "notes": {
+  "no_respec": true,
+  "level_9": "Raging Spirits need the first Uncut Spirit Gem from Freythorn (level 4, character level 10), so stage 1 has no burning minions beyond the sceptre's own skeletons.",
+  "wildfire": "Firestorm and Comet need character level 41. At 41-45 swap Fireball for Firestorm.",
+  "ascendancy_timing": "Third trial is about level 60 or later, so furnace (59) has 4 ascendancy points.",
+  "quest_points": "PoB's estimate: 4/8/12/16/20/24 at levels 16/33/46/54/61/65.",
+  "enemy": "boss = PoB 'Boss' at PoB's default enemy level; pack = normal monster.",
+  "gem_levels": "one step behind the highest gem the level allows",
+  "gear": "modest rares with no lineage gems or uniques; every value is an assumption."
+ },
+ "stages": [
+  {
+   "id": "spark",
+   "stage": 1,
+   "level": 9,
+   "when": "Act 1",
+   "points": {
+    "available": 8,
+    "used": 8,
+    "added_this_stage": 8
+   },
+   "passives_added_ordered": [
+    {
+     "id": 4739,
+     "name": "Spell and Minion Damage",
+     "type": "Normal",
+     "stats": [
+      "10% increased Spell Damage",
+      "Minions deal 10% increased Damage"
+     ]
+    },
+    {
+     "id": 18845,
+     "name": "Spell and Minion Damage",
+     "type": "Normal",
+     "stats": [
+      "10% increased Spell Damage",
+      "Minions deal 10% increased Damage"
+     ]
+    },
+    {
+     "id": 55807,
+     "name": "Minion Life",
+     "type": "Normal",
+     "stats": [
+      "Minions have 10% increased maximum Life"
+     ]
+    },
+    {
+     "id": 6686,
+     "name": "Minion Life",
+     "type": "Normal",
+     "stats": [
+      "Minions have 10% increased maximum Life"
+     ]
+    },
+    {
+     "id": 51184,
+     "name": "Raw Destruction",
+     "type": "Notable",
+     "stats": [
+      "16% increased Spell Damage",
+      "Minions deal 16% increased Damage",
+      "+10 to Intelligence"
+     ]
+    },
+    {
+     "id": 29502,
+     "name": "Cast Speed",
+     "type": "Normal",
+     "stats": [
+      "3% increased Cast Speed"
+     ]
+    },
+    {
+     "id": 36302,
+     "name": "Practiced Signs",
+     "type": "Notable",
+     "stats": [
+      "8% increased Cast Speed"
+     ]
+    },
+    {
+     "id": 41965,
+     "name": "Spell and Minion Damage",
+     "type": "Normal",
+     "stats": [
+      "8% increased Spell Damage",
+      "Minions deal 8% increased Damage"
+     ]
+    }
+   ],
+   "ascendancy": {
+    "points": 0,
+    "notables": [],
+    "node_ids_ordered": []
+   },
+   "skills": [
+    {
+     "label": "Fireball",
+     "gem": "Fireball",
+     "gem_level": 3,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Living Bomb",
+     "gem": "Living Bomb",
+     "gem_level": 3,
+     "supports": [
+      "Fire Attunement",
+      "Concentrated Area"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Flame Wall",
+     "gem": "Flame Wall",
+     "gem_level": 3,
+     "supports": [
+      "Fire Attunement",
+      "Ignite I"
+     ],
+     "sockets_used": 2
+    }
+   ],
+   "same_gem_note": null,
+   "spirit": {
+    "used": 0,
+    "available": 100,
+    "arsonists": 0
+   },
+   "rotation": "Living Bomb a target, lay a Flame Wall, throw Fireballs through it.",
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "base": "Withered Wand",
+     "mods": [
+      "25% increased Spell Damage",
+      "+1 to Level of all Fire Spell Skills"
+     ]
+    },
+    {
+     "slot": "Weapon 2",
+     "base": "Rattling Sceptre",
+     "mods": [
+      "+15 to maximum Mana"
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "base": "Twig Circlet",
+     "mods": [
+      "+10 to maximum Life",
+      "+8% to Fire Resistance"
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "base": "Tattered Robe",
+     "mods": [
+      "+12 to maximum Life"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "base": "Gauze Wraps",
+     "mods": [
+      "+8 to maximum Life"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "base": "Straw Sandals",
+     "mods": [
+      "10% increased Movement Speed",
+      "+8 to maximum Life"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "base": "Lapis Amulet",
+     "mods": [
+      "+12 to Intelligence",
+      "+8 to maximum Life",
+      "+8 to maximum Mana"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "base": "Lazuli Ring",
+     "mods": [
+      "+25 to maximum Mana",
+      "+8 to maximum Mana"
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "base": "Lazuli Ring",
+     "mods": [
+      "+25 to maximum Mana",
+      "+8 to maximum Mana",
+      "+8 to maximum Life"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "base": "Rawhide Belt",
+     "mods": [
+      "Has 1 Charm Slot",
+      "+10 to maximum Life",
+      "+14 to Strength"
+     ]
+    }
+   ],
+   "numbers": {
+    "defence": {
+     "life": 230,
+     "energy_shield": 81,
+     "mana": 229,
+     "mana_regen": 9.2,
+     "resistances": {
+      "fire": 8,
+      "cold": 0,
+      "lightning": 0,
+      "chaos": 0
+     },
+     "effective_hit_pool": 321.478,
+     "max_hit": {
+      "physical": 311,
+      "fire": 338,
+      "cold": 311,
+      "lightning": 311,
+      "chaos": 271
+     },
+     "attributes": {
+      "Str": 21,
+      "Dex": 7,
+      "Int": 37
+     }
+    },
+    "boss": {
+     "Fireball": 47
+    },
+    "pack_enemy": {
+     "Fireball": 68
+    },
+    "boss_total_estimate": 47,
+    "pack_total_estimate": 68,
+    "skills_boss_pob": [
+     {
+      "label": "Fireball",
+      "part": "Projectile",
+      "damage_per_cast": 51.1,
+      "dps": 47.268,
+      "ignite_dps": 11.573,
+      "casts_per_second": 0.925,
+      "mana_cost": 16,
+      "effective_level": 4
+     },
+     {
+      "label": "Fireball",
+      "part": "Explosion",
+      "damage_per_cast": 51.1,
+      "dps": 47.268,
+      "ignite_dps": 11.573,
+      "casts_per_second": 0.925,
+      "mana_cost": 16,
+      "radius_m": 1.7,
+      "effective_level": 4
+     },
+     {
+      "label": "Fireball",
+      "part": "Firebolts",
+      "damage_per_cast": 51.1,
+      "dps": 47.268,
+      "ignite_dps": 11.573,
+      "casts_per_second": 0.925,
+      "mana_cost": 16,
+      "effective_level": 4
+     },
+     {
+      "label": "Living Bomb",
+      "part": "Living Bomb",
+      "damage_per_cast": 71.904,
+      "dps": 133.022,
+      "ignite_dps": 23.199,
+      "casts_per_second": 1.85,
+      "mana_cost": 13,
+      "radius_m": 1.7,
+      "effective_level": 4
+     },
+     {
+      "label": "Flame Wall",
+      "part": "Wall",
+      "ignite_dps": 7.669,
+      "dot_dps": 2.952,
+      "casts_per_second": 1.11,
+      "mana_cost": 20,
+      "effective_level": 4
+     },
+     {
+      "label": "Flame Wall",
+      "part": "Projectile Damage",
+      "casts_per_second": 1.11,
+      "mana_cost": 20,
+      "effective_level": 4
+     }
+    ]
+   },
+   "how_to_read": "skills_boss_pob, defence and per-minion numbers are PoB output. boss/pack_enemy sums are HAND ESTIMATES: infused Firestorm uses bolt-placement geometry; Raging Spirits assume all 10 up; Spirits of Solerai assume the limit is up; hound explosion is not counted.",
+   "warnings": [
+    "Fire resistance 8% (uncapped)",
+    "Cold resistance 0% (uncapped)",
+    "Lightning resistance 0% (uncapped)"
+   ],
+   "pob_code": "eNrtXFt32zYSfo5-BY_2dF-a2KIulpyV2yPLl3hrJ17JiXefcmASklCDhAqAtpVfvwOAV4mUQDk929NtHhwKnG8wMwAGMwNIw59fAuo8YS4IC0-a7kGr6eDQYz4J5yfNz3cX7wbNn39qDG-RXHyanUaEqjftnxpvhvqDg4SHQ39MkRAfUYBPmlfhDPMQUSJk0_EWiCNPYn6NnzAdRZLdMB-IZogKDK8z2D2R3qLpUEV30jxuOgEi4ZR5j1hechYtQbamIxGfY_klkbb1FdqeCH42TO8m5-dNkOzN8JaiFeZTiaQj4M9JcwQaojn-QECmJ0QjoO65B27zcCv5acSFPEMBPFrBpkuM_ZSydXDc7lWR3nJ8PpthT5InPOZEjhco9LJeWlW4urQ3EZVkSQnmu-k_bLB2W5XEd0wienY7TWm7_YP2Ub-3nZ7J3WLATFicUrBkDe5X85BInAe47kGv30n_betsE9wbHAy6rYEN-JYRwcI9DLGHsOOIUlh9eWSlFSdYYP6EJCkKVz1ZWPBAwqLRLc1wg0I0ZiIbWvdoG-kt5uAyZAHR2gGYYo-Blyl00j0YWHRTDq7s75rMsD1lLVViQF1p9tPjfGpLV0sHTV5Pjv3kv0e8BmUtHWJAHWkmsAPYUU5ZRC0pZeaS2271Mv6tQFjJ7gy_pFT9LdzydJXL9CrMFOhs45YndLvVsj0x5Yh2G-WOk4dIWuxt2ouef7jNxGy7B93-wD3uHvdbbrty312sBPEQvUEvJIgC2PLu0CPOJOu4bvVinC9kCP53D-wF4bgS1hlUO2Xq79Eb7OJMVOHa_UrcR6XhPIL1Ybu_YL8OZrokPBeBbYkuDOXnkMe97IOJnYINVPnZzECdLV1g770ivgo9O-9dosIW_goxAb-kws8Him0he-s8wXMcxh2u7BS6xthbXEJsPkE26zSFjAIWhVIv2xqos4ijgudwt235mb3ax1uHUBFbDaEiLBvCav5FRI3xUMDy8Tg-aG8D1RyRFFJrRFKU_Yich5jPV9MFwTSz3MCKPDHBGC0tkHpI83CroS32V2sd5KE1rb8BrTUKG2j70bi38tCKqqYxVGxU135PSBSEHmwfWkNuN6pPyMdrWWx1NoIhzayFuOXsV5W003owUIPS-og9ezvDM6pgTM1JiFd2Wy1G2BYWRhwmLbfZ72H0DLHV4CXBmSm5TLAfeXZhY1pKOaXMe7RVI0VpY9eCjqRE3uMZ8-fYFqI7qYUoyjeNlkvYVtRKsGWgok6I00guHRnspv0EizjveFvbotM19ha01uzTeNu2jzWAvR4qXLZWJCO27iAdyBtwkAHEA7pQeMNyYe1B66gyzyqg7hfgDj4L0HL6SGhuzzjotFvulnKjwDBnJsgnkbjBEj5nBavKORFRalU80oTFklb1ImfPYLaFquSKetSQ0WTZT6UoHIffVtb8C-RWHZyHPmy6YEvrPtYRZd2cRrOZcB7g7zXMrJNm0_FY8IBk-iniAscfDOKOBLB9CXGGJHL8OMP-gjhBoXR1tXytsa0bBUbcWyRss08XiNIH8Gkx_-GhLu-rpzGintBdXoXLSDqhrtcHRHhflbyq9g6MJNcnBucXF-fju6sv57GUeYhQE_ZrGAUPqhpt_s8ilqnZskBvStFSYD89JSDwqCf7FKtdCjqLHoShPml-IfhZvzzDEhEqrLhBUpyU9fO8NJ_snQ0nCJg8TtQsyDM6D5Zq3mJfzQI7kXRpfEMYI4kKq9Rw21nKHELkWZndaoyE1EGqDZexTtTzTFSLnSpXwRLRNdPGbdZDfbdaYmO8TaNIeCcgtCAz4tkbOHe6UbCNB0sLeSsrHvpYoog3TTZgc1JQRMdtVlbVpxRrVjVtVvMLe2hVRJsma_AZVsu9hEX8woZRmi0V2aTNLFRHdDaczikeEaq2xbUp8pGFetWAO0oJbBjegEMzG_Uaw09ygXnyxoYTLDdTxhQbyzBpt7KVLkoVzKRarHTRxZA8VLfYuQ-ysfTjNqthKST9BZ-Yf2PpWtdYTKKQeLrZBp9EdAUOus1yGOMspzCEps3KEkmSWzBC3Gi16LTvHz0x4m-6rfWXr2ao05_vIJdKcL4DmzSFteJ1QZF4XFttcVslXPJoC_ozZN1Erl7HRK3X13FQy_Z1HFTMGVihJxvx0GRrFJQh00h4veM5Fnvj06h5bw4mtt8brlMP660DZqxKsMr2jvTV63hNZRSm9T4LpXZIZeE77HmZjbaWomb9x2dTm67NvHg9IwgDPtgGrpWc0gT-A0ZU3flg9HUM1w_nLIagkpequ0ZLFPoJt0910oVq6zEpgKlOA89UfVe8SkrY_oNVjs_wMMkrh2MWzsjcQeYylP4wxVJlhrq_tEV3YBqTxPIBRgKjMJHA5JnqXJ-oXnWfJkaOQwY7HBgSjAoTmq7qwOKedK_leAPAWixxyoTIEmf9qYSY64hFrdNbHMLkW2WZcyuhv6XIwwtGfcxj1Hih0mWV9YmNTLuMfuox7i3qABYQLtSg93HAwgvGgw3MFi20oZIwLAG0j3YAdIUuSe-tuykUAS0sbEDQst7TbvlyZdME1NnZU-7eXwLqWWDWpbPqSNXg7zF6DLEQtccrLt6Dc5igMN91fycynug5W-6CpEF22kl_B0LVuWsPWb6Qbm1JfeU1oz_eRZ5Ur2tLt1EotxaxeOBSo8u4yJQN7ZaeYOELibkJp6yGNkgvrY4jDkGcLGaV2VS04nGG-OP9gohloepoByWw8SsBRkHA1CTwrZxdCYNL-IN8vA8PmEcESVj7U0-X1eqpMEUeV4UygiikB0HeFVjBIegMsZ9uZ_VE19XR1WexPwOiwktdR_Uex-qkfIrpzM4GgswJ_TTT8w7wOr7f6HwcCcmCG-aDjTDXSbADI_VAs7BGEkmxTkkRyGXCjzcafFiC1iHLYRqzmEhHf1KPV8GScengF_XfLeJylQZjkcCXsLYgvsf-lcTBHX6RsQg6XlJtIg6S1HMcIjliwZ5VFTSZahB_J5I_Y7RkYT6WUsB8GDVB4O5X753JaHLeOFe2caYsnDcSuzv3EAI2_hUhqsnarYb2ahP823un1QBtKMwsKdSHdu8Hh4QexwiG29FHlo7xK40fXUcyRyMdNnMQvFELISbSNV2hDQqW1JtGLKLD1Qd1tpVudQWK9ibF8FCpWNS1XaLrJSeBAxEobUyQlOpWtTP18FJy3DDVrvcOuBc7zX90e0q_wMT0jsrZrbQpk7VTIutILJwxZ89h4-4Z4uQx4R7FsmGcomO8IkjYsZW2lZdW1SgaPw5-UG16UCZpwPk7Dkm3RM0xCdXi_YIJbdzBoOj5N2EPeF3TTtdW0_aGpvuOS69E4NsVmAsm0rJxiaJv2LnnkA414pAE5o-7LnjfUu7BdxP7qETsKWMS1jV9bEwlR8_OFJY4uKB1YV1Lad1Wft0nZ9WOjhD2VWW_SdUvm1QMUQeydi4b12hJhDOCzQUWT6bOIK-Om0yaq1CCbyJz5U_LtCg2WS_53YqtUXTsVB-UqA7bPczPU-XAr9G3iBJnAm6uaiBB8_amG_vd1CxT4rhsskrIGb-_Er_bvNxv-CCM2VT9F_CHFDtjxn3YpJ4XxIfRxFQ2dEnXmVJmVK60xQckHNfJqMtdv9tVbeAKcDiXi_-VGbLyznq8tRnFvBkqbRwCsCsDUY-3D58n1-pOg4n-7jXKSQO9AqS1FeJMn9FyLxwo0SkFtrcB2_X7au8pY3uLjJ1S4AdMAyxLAd1SwCnzV07-nGwN1StFXVLYOEQp4KiiGybL6ful9MbvlwIGpQDlZyqmz3E1oM5YakD5WLjlCLX8a3Rglr5bG9GujejURnRrI3q1EUc1EPrsrJatDKKOrUY1R2NUcyyu8bwWf0Vfh_8tZ6qKwv4OvkT8Q8DWROp52FIGqQSTKMSaCYcH863wjyxUZ5LQ-DHnjRxF6fzNrQHMeaXvgq4jtPFte3ULPq6IM9tmUljQNQH19JFJrO_oqdbkw1AXGCCgZ88j_0lldHeMUZFWHNByicPsNMjHQpIQxRcdqDnhGprsPK47xLfwZHy9UG_Qlzi4Nl_aDyFUS79Zl38f5xFAQagpWMDMQ94KXmXS6DpGtFSFEWhX97_g3ej6Gt6YJnG6OrudJrWNQuOFSlmK32E2R1WxvIWTI924XuSBDIZGPr4K4zuvqVgUPSjdVGr8gNR9W_W7BKPMGtoUa236ZCu-banuYsYSY3UFM33uxM-mnjQEXRyPcR4tZWzOVjNpyB3ZeaoGplkbBWBugVhpH_nGdrExVXVuVugNlshHEplJdAj9H2rh4SFTNv45ho5ZwOo-f94UvyXjCqLqy52Kb_LaXINt6juwMARXkNy_JDMg1xTbSrc_mYuqeS7xavlD2EccZvNzzELJGQXYGSwbnnxRIbaXm7dXRuoUaEutF_dQyv51Fi1lGXf3R7WymgVX4SwSlcbVJauRlOAjA_1Fu21WHfk-9rMDoNfZc41Z0ZJDs5Ze4XCuyZMKD0_Bpf1f-Byjr1I3GZYy31OwSulQb_LZb3g3-Py1RL7vEvkjunR1RqUPYMyFn0p_ntJBUIjRTleekivqV3vxArfv7Xb0GaGqDv-pIx2RhTpK3_vqWCdnjvJoJ8G_MtxJxfjLzfzJ3Yy-JVZpRXOHzLnabj5D9TqrGR6V_iN-TDJNkwaqxzuOcZIOapHjo2X1If9rcHFp1rRA8rlSRyrqh-HUC_1rb278A3AxpXnOEWl3o66OrOJvX-hCAvNVYtjtd47fHh0Njt66g0G397Z93Gu133baR8fHbztHHXjuusdHvbc91x103_a63W7_ba83aPWVR1I39hBfjYrCagNJ0C79fTn3a1yXH36eXJvZtJByKd4fHj4_Px8skVywGX4hFB94LDhcAiOwyjs9Wu8Up8MR_Dudn5-OT385u1z0_hn---bdr97Rr31v9tyeDeDtyYkxfNLD0PzmnYgHRN3l5MQ3yT18Tr9DkryANPvlo7GJ8u4yfYYYP3lOBrfADMYURkwPrhrSZGjV9-nirwVOJdeMqi8YfGMsSf475tO_9XxVT_-Jr88NDzd-O_C_OIr7zg==",
+   "check": {
+    "loads": true,
+    "errors": [],
+    "code_reimport_values_compared": 77,
+    "code_reimport_mismatches": 0
+   }
+  },
+  {
+   "id": "kindling",
+   "stage": 2,
+   "level": 23,
+   "when": "Act 2",
+   "points": {
+    "available": 26,
+    "used": 26,
+    "added_this_stage": 18
+   },
+   "passives_added_ordered": [
+    {
+     "id": 22314,
+     "name": "Spell and Minion Damage",
+     "type": "Normal",
+     "stats": [
+      "8% increased Spell Damage",
+      "Minions deal 8% increased Damage"
+     ]
+    },
+    {
+     "id": 22821,
+     "name": "Minion Damage",
+     "type": "Normal",
+     "stats": [
+      "Minions deal 10% increased Damage"
+     ]
+    },
+    {
+     "id": 3823,
+     "name": "Power of the Dead",
+     "type": "Notable",
+     "stats": [
+      "Minions deal 20% increased Damage",
+      "Minions have 4% increased Attack and Cast Speed"
+     ]
+    },
+    {
+     "id": 47555,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 39886,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 56935,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 34058,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 36286,
+     "name": "Spell and Minion Damage",
+     "type": "Normal",
+     "stats": [
+      "10% increased Spell Damage",
+      "Minions deal 10% increased Damage"
+     ]
+    },
+    {
+     "id": 14033,
+     "name": "Spell and Minion Damage",
+     "type": "Normal",
+     "stats": [
+      "10% increased Spell Damage",
+      "Minions deal 10% increased Damage"
+     ]
+    },
+    {
+     "id": 34553,
+     "name": "Emboldening Lead",
+     "type": "Notable",
+     "stats": [
+      "Minions deal 30% increased Damage if you've Hit Recently"
+     ]
+    },
+    {
+     "id": 47307,
+     "name": "Cast Speed",
+     "type": "Normal",
+     "stats": [
+      "3% increased Cast Speed"
+     ]
+    },
+    {
+     "id": 2254,
+     "name": "Pure Energy",
+     "type": "Notable",
+     "stats": [
+      "30% increased maximum Energy Shield",
+      "+10 to Intelligence"
+     ]
+    },
+    {
+     "id": 4456,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 42127,
+     "name": "Fire Penetration",
+     "type": "Normal",
+     "stats": [
+      "Damage Penetrates 6% Fire Resistance"
+     ]
+    },
+    {
+     "id": 41573,
+     "name": "Fire Penetration",
+     "type": "Normal",
+     "stats": [
+      "Damage Penetrates 6% Fire Resistance"
+     ]
+    },
+    {
+     "id": 24655,
+     "name": "Breath of Fire",
+     "type": "Notable",
+     "stats": [
+      "Damage Penetrates 15% Fire Resistance",
+      "+10 to Strength"
+     ]
+    },
+    {
+     "id": 41130,
+     "name": "Spell and Minion Damage",
+     "type": "Normal",
+     "stats": [
+      "10% increased Spell Damage",
+      "Minions deal 10% increased Damage"
+     ]
+    },
+    {
+     "id": 8397,
+     "name": "Empowering Remains",
+     "type": "Notable",
+     "stats": [
+      "40% increased Spell Damage if a Minion has been killed Recently"
+     ]
+    }
+   ],
+   "ascendancy": {
+    "points": 2,
+    "notables": [
+     "Loyal Hellhound"
+    ],
+    "node_ids_ordered": [
+     39470,
+     17754
+    ]
+   },
+   "skills": [
+    {
+     "label": "Fireball",
+     "gem": "Fireball",
+     "gem_level": 6,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Raging Spirits",
+     "gem": "Raging Spirits",
+     "gem_level": 6,
+     "supports": [
+      "Fire Attunement",
+      "Elemental Armament II"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Spirits of Solerai",
+     "gem": "Spirits of Solerai",
+     "gem_level": 6,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Skeletal Arsonist",
+     "gem": "Skeletal Arsonist",
+     "gem_level": 6,
+     "count": 1,
+     "supports": [
+      "Fire Attunement",
+      "Elemental Armament II"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Living Bomb",
+     "gem": "Living Bomb",
+     "gem_level": 6,
+     "supports": [
+      "Fire Attunement",
+      "Concentrated Area"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Flame Wall",
+     "gem": "Flame Wall",
+     "gem_level": 6,
+     "supports": [
+      "Fire Attunement",
+      "Ignite I"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Elemental Weakness",
+     "gem": "Elemental Weakness",
+     "gem_level": 7,
+     "supports": [],
+     "sockets_used": 0
+    }
+   ],
+   "same_gem_note": null,
+   "spirit": {
+    "used": 107,
+    "available": 140,
+    "arsonists": 1
+   },
+   "rotation": "Flame Wall wakes the spirits (one cast = 2 Raging Spirits), Living Bomb for infusions, Fireball to spend them.",
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "base": "Siphoning Wand",
+     "mods": [
+      "35% increased Spell Damage",
+      "+1 to Level of all Fire Spell Skills",
+      "20% increased Mana Regeneration Rate"
+     ]
+    },
+    {
+     "slot": "Weapon 2",
+     "base": "Omen Sceptre",
+     "mods": [
+      "10% increased Spirit",
+      "Allies in your Presence deal 15% increased Damage"
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "base": "Beaded Circlet",
+     "mods": [
+      "+25 to maximum Life",
+      "+10 to maximum Energy Shield",
+      "+14% to Fire Resistance"
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "base": "Silk Robe",
+     "mods": [
+      "+30 to maximum Life",
+      "20% increased Energy Shield",
+      "+14% to Lightning Resistance"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "base": "Stitched Gloves",
+     "mods": [
+      "+20 to maximum Life",
+      "+10% to Fire Resistance"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "base": "Lattice Sandals",
+     "mods": [
+      "15% increased Movement Speed",
+      "+20 to maximum Life",
+      "+12% to Cold Resistance"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "base": "Azure Amulet",
+     "mods": [
+      "25% increased Mana Regeneration Rate",
+      "+15 to maximum Life",
+      "+20 to maximum Mana"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "base": "Ruby Ring",
+     "mods": [
+      "+25% to Fire Resistance",
+      "+20 to maximum Mana",
+      "8% increased Fire Damage",
+      "+10 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "base": "Topaz Ring",
+     "mods": [
+      "+25% to Lightning Resistance",
+      "+20 to maximum Mana",
+      "+15 to maximum Life"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "base": "Rawhide Belt",
+     "mods": [
+      "Has 1 Charm Slot",
+      "+25 to maximum Life",
+      "+8% to Fire Resistance",
+      "+14 to Strength"
+     ]
+    }
+   ],
+   "numbers": {
+    "defence": {
+     "life": 574,
+     "energy_shield": 260,
+     "mana": 272,
+     "mana_regen": 15.8,
+     "resistances": {
+      "fire": 47,
+      "cold": 12,
+      "lightning": 29,
+      "chaos": 0
+     },
+     "effective_hit_pool": 991.713,
+     "max_hit": {
+      "physical": 834,
+      "fire": 1574,
+      "cold": 948,
+      "lightning": 1175,
+      "chaos": 704
+     },
+     "attributes": {
+      "Str": 56,
+      "Dex": 7,
+      "Int": 45
+     }
+    },
+    "boss": {
+     "Hound": 120,
+     "Fireball": 173,
+     "Raging Spirits x10": 889,
+     "Spirits of Solerai": 252,
+     "Arsonists": 65
+    },
+    "pack_enemy": {
+     "Hound": 120,
+     "Fireball": 255,
+     "Raging Spirits x10": 1336,
+     "Spirits of Solerai": 374,
+     "Arsonists": 98
+    },
+    "boss_total_estimate": 1500,
+    "pack_total_estimate": 2183,
+    "skills_boss_pob": [
+     {
+      "label": "Summon Infernal Hound",
+      "part": "Minion Info",
+      "dps_each": 120.345,
+      "combined_each": 120.345,
+      "effective_level": 7,
+      "life_each": 656
+     },
+     {
+      "label": "Fireball",
+      "part": "Projectile",
+      "damage_per_cast": 182.5,
+      "dps": 173.375,
+      "ignite_dps": 38.125,
+      "casts_per_second": 0.95,
+      "mana_cost": 24,
+      "effective_level": 7
+     },
+     {
+      "label": "Fireball",
+      "part": "Explosion",
+      "damage_per_cast": 182.5,
+      "dps": 173.375,
+      "ignite_dps": 38.125,
+      "casts_per_second": 0.95,
+      "mana_cost": 24,
+      "radius_m": 1.7,
+      "effective_level": 7
+     },
+     {
+      "label": "Fireball",
+      "part": "Firebolts",
+      "damage_per_cast": 182.5,
+      "dps": 173.375,
+      "ignite_dps": 38.785,
+      "casts_per_second": 0.95,
+      "mana_cost": 24,
+      "effective_level": 7
+     },
+     {
+      "label": "Raging Spirits",
+      "part": "Raging Spirits",
+      "dps_each": 78.093,
+      "combined_each": 88.925,
+      "effective_level": 6,
+      "life_each": 154
+     },
+     {
+      "label": "Spirits of Solerai",
+      "part": "Spirits of Solerai",
+      "casts_per_second": 1.14,
+      "effective_level": 7
+     },
+     {
+      "label": "Spirits of Solerai",
+      "part": "Spiritfire",
+      "damage_per_cast": 31.5,
+      "dps": 35.91,
+      "ignite_dps": 6.092,
+      "casts_per_second": 1.14,
+      "radius_m": 1.8,
+      "effective_level": 7
+     },
+     {
+      "label": "Skeletal Arsonist",
+      "part": "Minion Info",
+      "dps_each": 55.209,
+      "combined_each": 64.891,
+      "effective_level": 6,
+      "life_each": 308
+     },
+     {
+      "label": "Living Bomb",
+      "part": "Living Bomb",
+      "damage_per_cast": 279.27,
+      "dps": 530.613,
+      "ignite_dps": 85.595,
+      "casts_per_second": 1.9,
+      "mana_cost": 20,
+      "radius_m": 1.7,
+      "effective_level": 7
+     },
+     {
+      "label": "Flame Wall",
+      "part": "Wall",
+      "ignite_dps": 24.274,
+      "dot_dps": 8.172,
+      "casts_per_second": 1.14,
+      "mana_cost": 31,
+      "effective_level": 7
+     },
+     {
+      "label": "Flame Wall",
+      "part": "Projectile Damage",
+      "casts_per_second": 1.14,
+      "mana_cost": 31,
+      "effective_level": 7
+     },
+     {
+      "label": "Elemental Weakness",
+      "part": "Elemental Weakness",
+      "casts_per_second": 1.629,
+      "mana_cost": 82,
+      "radius_m": 2.1,
+      "effective_level": 8
+     }
+    ]
+   },
+   "how_to_read": "skills_boss_pob, defence and per-minion numbers are PoB output. boss/pack_enemy sums are HAND ESTIMATES: infused Firestorm uses bolt-placement geometry; Raging Spirits assume all 10 up; Spirits of Solerai assume the limit is up; hound explosion is not counted.",
+   "warnings": [
+    "Fire resistance 47% (uncapped)",
+    "Cold resistance 12% (uncapped)",
+    "Lightning resistance 29% (uncapped)"
+   ],
+   "pob_code": "eNrtXVt32ziSfo5-BY_2zL60Y4sX3bLOzJFlO_aOHWskJ96dlxyIhCW2QUIhQTvKr98CwKsESqDt3s7pJA8KCdZXAKoKhUIBpI__8S0gxiOOYp-G79vmYadt4NClnh8u3rc_3Z6_HbT_8ffW8QSx5c39SeIT_sT6e-vNsbgxUOzi0BsTFMcfUYDfty_DexyFiPgxaxvuEkXIZTi6wo-YjBJGr6kHRPeIxBgeF7A7n7nLtkE43fu2ZbeNAPnhjLoPmH2IaLKCxrUNhqIFZp-z5na-QNmjj58k19vp2VkbmvbmeELQGkczhpgRw8_79gi6iBb4wodGPSKSAHWnfbST9iSJYnaKArjcj5mtMPb2k40jn10nhPkr4uMop7fq6KG94yUK3aIFZqeW-S1liJxOZvubISmphixALcsTAn3T4supLxehz7A2-YT6MQ0btVqLeJwQApaqRTvFMY4eEfM1GzKmwdwPNWVyjUI0pjHTo5zgCMYTawSYYZfCEGxaR0PklX-P9Skb9SMFNG3N8_pxNtOla9QHQd6sHc9r_x2KGlA26kMKaNKaKXhHPcoZTYgmJSs8Y7dXP2i_lgmdbh3hKf6WU_XriC5DpsEK6qwQmvV1PlLuTjScWuTPE4Y1vd_ZxSSnHA7Nw75p9W17YNn9WjlNluvYdxG5Rt_8IAlgRrlFD7ho2cB26gfZYslC8KJ1WNPs18rq3I9wLa7bd-qdK_HqcENnUAtbIhrX4fqd2uo-8j4uErB83XkCe00ws5UflYIO09lD-SmM0lpyjG3rQtLRXsQV9mG3bzrWQPwOdznTYsTVqwaCHPcdJ74MXT0XrejNDv4cMQXnw-OvOcG6kPr-7wiWZF0LHKYVrvU6dIWxu_wAkekU6QzaHDIKaBIyMYYboE6TCFXciLlrXi_U3rd2qpATa6mQEypUuIN_FdFAHxyo1ofZPRzsQjVUSQ5ppJIcpa-SsxBHi_Vs6WNSEl2vo0OfCWGMVjpQodUyvqxdW7PGRmOhDG2ogC1oI0VsofUVcqflsDlVQ2HwIKip_B5RXG50f7dqJbXWmAVaD28uGmvNGsParhFiEtHfsct80gwG3SCkOeKZtZ3ie8JhlJskxC_7pZYiNiqoTxFEYLORVlrAfSeJtZSXBWsy7TDFXuLqhZFn9_e8w4_4hFD3QbcbOUoIuxF0xBhyH06pt8C6EFFJI0S1fbNktYKZhY8EXQY8CIWozS8tO5z-fuIbGMRl19vZFaxu8Det_cTa_PMIfKOSXbFcBaHfEx4_b9SiQ6xdQa7La3CRAUQFImV2TQuXbB6aZv0yhscUoPMp8vwkvsYM7gud1qo0IXoZMUGomVqa0Cfo85KnIuNm1LA-Kabl2qZEOPy-1uZfIdeq4Cz0YM4EWWrXsYlQVXPthzAwt9OoGxnUQe-wP-ibsJLrW4N-vw5czaeah_agl_97XdBW1tS0Ooe24wzNjgXrams3TpFD3aJU5lA1a1FnVBuAt_OrDfunGhJbxDuyrVu0e7Kt27wV2VbNPlQWtr08l6Sk2x3AKSG7A98tiHJBoEXdsG36wflJcn8fG3P4vQJf_r7dNlyQNmL5XRLFWN6cEeG1ETHuMHoIYR5Oedz6AUSRcXyKGDK8NPH1GUU-Cpkpdm02Ci1RGGMUucusouLuHBEyh9ACSjn_4yOxz8Svxoi4sajyMlwlzAjFxlHgx-4X3gO-BwSMWCS2rs7Oz8_Gt5efz9JWliHxg0_IlzAJ5nwPRv5fRJMzGTmCJAhBqxh7-XaVD5czjp1hHixCZck8ltTv2599_CQenmKGfBJrcbvw8x2mMi_Bp3imwwmWLW7kc2deZnQWrPj0gz1uHXpNEi5tqzGyJdz-uLr1JCW9cZmVDBrHKGbCGnW4jEX2rMyEl-h15TJYIbIh2rRMW9W36xWWwtsWCoNnMUT4_r3v6gu4tKdXkY0Lgw25ay0eYjqp4mWRDlhOCVV0WqYlVTEdbUhVlmnZF3bRuoqWRdrgU8yHu4JF-kCHUe4Wq2zyYhryrWIdTuAXRz7hrnHDRD7C_MZHDbijnECH4TU4NBksbzC8YUscZU90OMFwk7sL8dYwzMq1ZCVm0YqYeIlWX0RasgwVJXruw98a-mmZlloqk23FJ5afaLrWDRbTJPRdUayDz1ZVFQ6iTFONabKhokJZpiWJLNVUEUJaqDXohO8fPVLf23Zbmw9fzFBkIV6hXTzP8Aps8kySFq9zguKHjdGWltXCWZTsQH9iPvHZ-mVM-Hh9GQc-bF_GgS8dAy30dCsemu6MggpkvqDdrHiB42fj88XvsznIJfqz4SKDoD11gMXyPIlq7sgfvYzXjCVhnnXX6NSeVmn4Dn1ecqJt1FE5_tMN423XJh-8nBGEARe6gWstpzyJdoER4Yt7Sl7GcHPHXEMFtbz4AjVZodDLuN00WS7US4-yGJiKZeApXwjHL2olTP_BusTn-ChbVx6PaXjvLwwkJCxvZpjxlaGoLy8RFcjCbGE5B01gFGYtkOtMfozG57WKOmWMnIYMejgQJAgVDJqsm8DSmkStz8KH94nIstMwTgLsqXlIEBZdi09oHBeLb3GnII5E1MPH-gSHYMDrYvX91uxkiAlBLl5S4uEoxY2XfNHN147x1npdRT9zaeQumwCWEHQ0oPdwQMNzGgVbmB29EKLKgrkckKW8axEi2Z5lCTKY5eigssgzQ-1rHN-h2KypO9QAbVZk760pKlbBeU0amM3WaVXEd9SypFVjhaVbceBjpigsV93fi0xtvaS1fZA8Vs-bN9gnFb5r1Vhn5X0xbVGKM9ylztj76LOtqMbN29r20m5jdQO1QZVptqpQ7o6aYOzHDEcyLtNSbpCf-R4nEUSDrLo8LYxRi8cpih7uln68qqQv9aA-RBC8AaMgoNwKPC1_p2DwAX6Qh5_DAwzJRwxG_8wV-blmXZghN-IZNx8RWGcEZWegBYfoNSzNac2aLtKs60_x8xn4PE4VCVn3YcwPvswwudeTQewvfHJzL-wO8GKhsFX5OIkZDa6pBzLCkVhNG6CpOSniI-YzgsXaFkG7ZBzzRoCPFGgR-xzlwY8MmcQdv7wMVjRiBv7G_5ugiK3zqC6J8QcYW7BQwN4lw8Et_sbSJojAi5fFabTFr9NYy4iX9ImnUzNTg0A-a_kTRisaloMyDizHY1MEDn_9zpiOpmetMy4bY0bDRWvmr5aUuxTjDoLJ1r8SRASd1WkJvzbFX98ZptmC_hCwLRa_Mzotu_s3ww_dCCNQuCEOIRjSs7R-Mw1GDQE16L2B4AkfCimRSA_HLatTxvM1tCG2crBcPBk8Cy7kDgIXs0vaEyPiNzBfH-bev0Jh7aWwtymOj7isqkKzFEL7EPmBATExad3AWsqYuXjFItySuTcuo06d9HpV6ZmdqvQ4vjUiMApiKDfWEAcZ2ba-4cGCxjAr8k4l_TryUfXeVvR-FC-NcUSfwtYJBvfmGWM_cglmLemxDemy3xldR1MKv1ldbimBXGgZPBUDxtMpl1VYw0Pnb_ypMKdpHjH_qXbiKCQ19kPumj5jn8DoIg_GlM7xppiGVo2YLGtDTHZnS0zV4aOWUh4q_Cii6ipENVmDKmFcrVozxt9zg958IPQRx5visixtq-qorOoPNBxVX3uKvs4oZeBjyUPrCjEIvcElgsOFGWGzr7ZuX6teITs-ZIiIrUYQlhAEX5n8KGbRV40gCj7vAsOk2Rp9T0BpI4gTwNUUouiUJWG2rK7GfPKbqXA4VSlx5J8qjYFCGhDMgQhO-Ow8TeZrYwqDuiSKQVUUv3FZKIxd1dNBWWoCkE_igvgyZDBp-wv8_2kkGxSOnuCGqhHHaBRIwd3SFfq-KbnqeCpEp3SdKvmpLOrPtB6Ikbel8E-YjgiGMR-B_aCnpe-BMWHCWmLjwZgRKntfO7guUGyYRkGtnrkHaqszHV48g0ApXLDlj2tERfZycxWwHVu_OeZiMHyAXUoIv5zMP02v-JEduSa5EygjX35UIJ2dEGP2hFbPwkEnbCXQ2gW0mtdlPbON1o422krgBSYBZkqAowScUG9tlLeBN1BdJUqGHUpAr6YaytT0fSW9nMKUgIESwJ1VjfkM6wFNdCkAal2YagT3Gw0qkD7DbIywGiPsxginMaLbGNFrgBBbw41kJRFNZDVqqI1RQ11c4UUj_py-Cf9JRHluj_4n-JL4v2KY0_xmHlbJIG_BNAmxYBLBhfz6xkca8i13KPxY8kYGpzT-w2wALHmlV0E3abT0bc-qFnxcFSenzSzdJTJV_OojZVgcQeWl2c2xSHvBuoY-jbxHHg_cUkriPA-GViscFpudHo6ZH6L0HA-RG7jHMmOUZsPSQ6YsPT0rJugPOLiSH0cJIdzL3-cuP0-XU0DhE5lGA8tD7hoeFa0R2bVkxdN1UM6PN8Kz0dUVPJFF8cn6dDLLMm6VwnO-cqueyJY7sWl7KxujonAz9QhxOEk8fBmmb2akbSVoznsmP_oyKmQgBLBRJrZr0yPE_IBx2k7MzxXn13bR_iRy-bdhIozfmf1-N01lvDmGXhkujaJkxVLBdtpZQWlv2uU5WlGd7ApY2RyRvN5yoVUtzDu9kGP1GjPkIYakOR1B_UeiQ3AxEl_RAdNZz5IgEDuw4iM6F1C5l38Vpy_HN3-p7H1bEhoZpZGSfs1sADojzjnzmhVM5TseKY08QZ7RYQ-GP1lKfqXnqeB3ExVq2yws6Y0hBtZyGXr4W2aspaKUUJQ_yiPjvBO7ZZSOdinRRgaY6jk1QR7ZgyrJ65viD2h2RWdTC-uVLax4qjSq7HFuSc_Sal7J0Y8jn_iocJBjGrKIEoCdgt-OsvcxU3mZZXkVpEaFtmZIihqU7F8mUSXLtLofVcrcCrJTJ2rhihX3iDGYpAPxSYFdUh15HvaKjfGXyXODWVWSL3c4U3E0LN0eiX8KtyO7nPdY5Xs2paLUdoXPzgmtTLlrTqul--Omtaowfo3P1x2fP5wkJ5EPwTuscRAX0-0TVYuzeNsuIzUuL3cLNYdkCClWUcXzJLvFMa2Js3wt95caPt9Dn1GCI-T_lV1gnPvAtN8393mvVW5QJR21DWywe9mQ2mrcr-DsV3D2MwZnswdMsPTCMQ3FUcSfwjml3S56rXRO28LZkX3Y5KkO2KbIj7EnaWlYMN4O2TQo_7igbUtAv4bur7jtp4rbrvxHvkA7ocH8p1izyv7y7mZWr3KJFakolb7N53k63uLzywP9xT0QhI78xLk4Ti3fA6yNdHM68EIY7Q1yc3JO_eL4tsLttQMyceKfHy8kP0ckJvp7V5-iL4lDnaTP8C_M0ufN-OVm_uJuRrw8WitF-WqpsSekkVQvk5rk8dr-Q_EVq58hesm7XfRataesko5Sz1v8Xqbr7eZt6Tu9zE5kyOMS_JJv7GfHJkQn0heD-E35r9OkRxhRvovMT_3y_WP-QPz1GTP9gzQppbwuEQmz4C_-rdOP8IgDN9TjBygsq-sc8A_xHzhOt3fg9O3hQa836B0M7GH_wHQ6tn1g9m0oEGcQDszBwOkeWJZtOvA7sMwDy-l1oWTY7VgHttUbDg9sp9MdwG-3a_PffufA7lnAwe7ZnGbo8JLhAEoc07Q78NvtQ_3msNc9cCzT6h84Pcu0eWM6cN3vAv-uaQ6cg67jOP2DbncA5d3e0O5y--Wvf6NoPaqKTKiKgYzzP7pjfkmP3x5_ml5JW18ytorfHR09PT0drhBb0nv8zSf40KXB0QoYgW7eCtt5yzkdjeDfyeLs5OLp95vTZDBFJ_88_bB0Ft9v59N_vV2d3z0E3uf16t__fXcycb_3zsd03l0-ff34SO2bwO_Nv38df6XB3e99NJuwyztn3Q9Pv305_feXYTcE1u-l6WStO5Z_RChOTYp_lCDyPXmMB-7zjyFlDwyw049Sq9yfsPw6ZlF6LXScqkcqQApXiDIz3UpFYLFgj8J0ucFmhss_Gpd--27GIlFJ_ctv3ynNjgDZ8u5_xKjkV_-bvtx9fLT1l5r-Dy4JfWA=",
+   "check": {
+    "loads": true,
+    "errors": [],
+    "code_reimport_values_compared": 123,
+    "code_reimport_mismatches": 0
+   }
+  },
+  {
+   "id": "wildfire",
+   "stage": 3,
+   "level": 38,
+   "when": "Act 3",
+   "points": {
+    "available": 45,
+    "used": 45,
+    "added_this_stage": 19
+   },
+   "passives_added_ordered": [
+    {
+     "id": 59376,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 15969,
+     "name": "Damage against Ailments",
+     "type": "Normal",
+     "stats": [
+      "12% increased Damage with Hits against Enemies affected by Elemental Ailments"
+     ]
+    },
+    {
+     "id": 41129,
+     "name": "Damage against Ailments",
+     "type": "Normal",
+     "stats": [
+      "12% increased Damage with Hits against Enemies affected by Elemental Ailments"
+     ]
+    },
+    {
+     "id": 24338,
+     "name": "Damage against Ailments",
+     "type": "Normal",
+     "stats": [
+      "12% increased Damage with Hits against Enemies affected by Elemental Ailments"
+     ]
+    },
+    {
+     "id": 48581,
+     "name": "Exploit the Elements",
+     "type": "Notable",
+     "stats": [
+      "24% increased Damage with Hits against Enemies affected by Elemental Ailments",
+      "30% increased chance to inflict Ailments against Rare or Unique Enemies"
+     ]
+    },
+    {
+     "id": 57710,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 53975,
+     "name": "Spell Damage",
+     "type": "Normal",
+     "stats": [
+      "10% increased Spell Damage"
+     ]
+    },
+    {
+     "id": 33254,
+     "name": "Spell Damage",
+     "type": "Normal",
+     "stats": [
+      "10% increased Spell Damage"
+     ]
+    },
+    {
+     "id": 55104,
+     "name": "Spell Damage",
+     "type": "Normal",
+     "stats": [
+      "10% increased Spell Damage"
+     ]
+    },
+    {
+     "id": 19125,
+     "name": "Potent Incantation",
+     "type": "Notable",
+     "stats": [
+      "30% increased Spell Damage",
+      "5% reduced Cast Speed"
+     ]
+    },
+    {
+     "id": 46358,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 19240,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 4847,
+     "name": "Cast Speed",
+     "type": "Normal",
+     "stats": [
+      "3% increased Cast Speed"
+     ]
+    },
+    {
+     "id": 6294,
+     "name": "Cast Speed",
+     "type": "Normal",
+     "stats": [
+      "3% increased Cast Speed"
+     ]
+    },
+    {
+     "id": 52429,
+     "name": "Cast Speed",
+     "type": "Normal",
+     "stats": [
+      "3% increased Cast Speed"
+     ]
+    },
+    {
+     "id": 58930,
+     "name": "Cast Speed",
+     "type": "Normal",
+     "stats": [
+      "3% increased Cast Speed"
+     ]
+    },
+    {
+     "id": 14934,
+     "name": "Spiral into Mania",
+     "type": "Notable",
+     "stats": [
+      "10% increased Cast Speed",
+      "+13% to Chaos Resistance"
+     ]
+    },
+    {
+     "id": 60230,
+     "name": "Spell and Minion Damage",
+     "type": "Normal",
+     "stats": [
+      "8% increased Spell Damage",
+      "Minions deal 8% increased Damage"
+     ]
+    },
+    {
+     "id": 1755,
+     "name": "Spell and Minion Damage",
+     "type": "Normal",
+     "stats": [
+      "8% increased Spell Damage",
+      "Minions deal 8% increased Damage"
+     ]
+    }
+   ],
+   "ascendancy": {
+    "points": 4,
+    "notables": [
+     "Loyal Hellhound",
+     "Vassal of K'Tash"
+    ],
+    "node_ids_ordered": [
+     39470,
+     17754,
+     23880,
+     13174
+    ]
+   },
+   "skills": [
+    {
+     "label": "Fireball",
+     "gem": "Fireball",
+     "gem_level": 9,
+     "supports": [
+      "Considered Casting",
+      "Controlled Destruction",
+      "Fire Attunement"
+     ],
+     "sockets_used": 3
+    },
+    {
+     "label": "Raging Spirits",
+     "gem": "Raging Spirits",
+     "gem_level": 9,
+     "supports": [
+      "Fire Attunement",
+      "Elemental Armament II"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Spirits of Solerai",
+     "gem": "Spirits of Solerai",
+     "gem_level": 9,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Skeletal Arsonist",
+     "gem": "Skeletal Arsonist",
+     "gem_level": 9,
+     "count": 2,
+     "supports": [
+      "Fire Attunement",
+      "Elemental Armament II"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Living Bomb",
+     "gem": "Living Bomb",
+     "gem_level": 9,
+     "supports": [
+      "Fire Attunement",
+      "Concentrated Area"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Flame Wall",
+     "gem": "Flame Wall",
+     "gem_level": 1,
+     "supports": [
+      "Efficiency I",
+      "Prolonged Duration I"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Elemental Weakness",
+     "gem": "Elemental Weakness",
+     "gem_level": 9,
+     "supports": [],
+     "sockets_used": 0
+    },
+    {
+     "label": "Demon Magus",
+     "gem": "Flame Wall",
+     "gem_level": 1,
+     "inside": "Demon Magus",
+     "supports": [
+      "Efficiency I"
+     ],
+     "sockets_used": 2
+    }
+   ],
+   "same_gem_note": null,
+   "spirit": {
+    "used": 148,
+    "available": 207,
+    "arsonists": 2
+   },
+   "rotation": "Let the Magus lay cheap walls to keep spirits alive. You: Living Bomb, then infused Fireballs.",
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "base": "Acrid Wand",
+     "mods": [
+      "45% increased Spell Damage",
+      "+2 to Level of all Fire Spell Skills",
+      "8% increased Cast Speed",
+      "30% increased Mana Regeneration Rate"
+     ]
+    },
+    {
+     "slot": "Weapon 2",
+     "base": "Omen Sceptre",
+     "mods": [
+      "15% increased Spirit",
+      "Allies in your Presence deal 25% increased Damage"
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "base": "Feathered Tiara",
+     "mods": [
+      "+40 to maximum Life",
+      "+20 to maximum Energy Shield",
+      "+20% to Fire Resistance",
+      "+12% to Cold Resistance"
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "base": "Votive Raiment",
+     "mods": [
+      "+50 to maximum Life",
+      "35% increased Energy Shield",
+      "+20% to Lightning Resistance",
+      "+15% to Cold Resistance",
+      "+20 to Spirit"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "base": "Stitched Gloves",
+     "mods": [
+      "+35 to maximum Life",
+      "+18% to Fire Resistance",
+      "+12% to Lightning Resistance",
+      "+10 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "base": "Lattice Sandals",
+     "mods": [
+      "20% increased Movement Speed",
+      "+35 to maximum Life",
+      "+18% to Cold Resistance",
+      "+10 to Dexterity"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "base": "Solar Amulet",
+     "mods": [
+      "+12 to Spirit",
+      "+30 to maximum Life",
+      "+30 to maximum Mana",
+      "25% increased Mana Regeneration Rate",
+      "+10 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "base": "Ruby Ring",
+     "mods": [
+      "+25% to Fire Resistance",
+      "+30 to maximum Mana",
+      "12% increased Fire Damage",
+      "25% increased Mana Regeneration Rate",
+      "+15 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "base": "Topaz Ring",
+     "mods": [
+      "+25% to Lightning Resistance",
+      "+30 to maximum Mana",
+      "+25 to maximum Life",
+      "+12% to Cold Resistance"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "base": "Rawhide Belt",
+     "mods": [
+      "Has 1 Charm Slot",
+      "+45 to maximum Life",
+      "+14% to Fire Resistance",
+      "+20 to Strength"
+     ]
+    }
+   ],
+   "numbers": {
+    "defence": {
+     "life": 916,
+     "energy_shield": 360,
+     "mana": 412,
+     "mana_regen": 33.8,
+     "resistances": {
+      "fire": 67,
+      "cold": 47,
+      "lightning": 47,
+      "chaos": 13
+     },
+     "effective_hit_pool": 1953.56,
+     "max_hit": {
+      "physical": 1276,
+      "fire": 3867,
+      "cold": 2408,
+      "lightning": 2408,
+      "chaos": 1260
+     },
+     "attributes": {
+      "Str": 82,
+      "Dex": 17,
+      "Int": 70
+     }
+    },
+    "boss": {
+     "Hound": 226,
+     "Fireball": 783,
+     "Raging Spirits x10": 1882,
+     "Spirits of Solerai": 1123,
+     "Arsonists": 266
+    },
+    "pack_enemy": {
+     "Hound": 226,
+     "Fireball": 1174,
+     "Raging Spirits x10": 2871,
+     "Spirits of Solerai": 1692,
+     "Arsonists": 406
+    },
+    "boss_total_estimate": 4280,
+    "pack_total_estimate": 6369,
+    "skills_boss_pob": [
+     {
+      "label": "Demon Magus",
+      "part": "Summon Demon Magus",
+      "casts_per_second": 2.78,
+      "effective_level": 10
+     },
+     {
+      "label": "Demon Magus",
+      "part": "Wall",
+      "ignite_dps": 7.039,
+      "dot_dps": 3.423,
+      "casts_per_second": 1.39,
+      "mana_cost": 11,
+      "effective_level": 3
+     },
+     {
+      "label": "Demon Magus",
+      "part": "Projectile Damage",
+      "casts_per_second": 1.39,
+      "mana_cost": 11,
+      "effective_level": 3
+     },
+     {
+      "label": "Summon Infernal Hound",
+      "part": "Minion Info",
+      "dps_each": 226.285,
+      "combined_each": 226.285,
+      "effective_level": 10,
+      "life_each": 1028
+     },
+     {
+      "label": "Fireball",
+      "part": "Projectile",
+      "damage_per_cast": 796,
+      "dps": 782.733,
+      "ignite_dps": 171.49,
+      "casts_per_second": 0.983,
+      "mana_cost": 46,
+      "effective_level": 11
+     },
+     {
+      "label": "Fireball",
+      "part": "Explosion",
+      "damage_per_cast": 796,
+      "dps": 782.733,
+      "ignite_dps": 171.49,
+      "casts_per_second": 0.983,
+      "mana_cost": 46,
+      "radius_m": 1.7,
+      "effective_level": 11
+     },
+     {
+      "label": "Fireball",
+      "part": "Firebolts",
+      "damage_per_cast": 796,
+      "dps": 782.733,
+      "ignite_dps": 171.49,
+      "casts_per_second": 0.983,
+      "mana_cost": 46,
+      "effective_level": 11
+     },
+     {
+      "label": "Raging Spirits",
+      "part": "Raging Spirits",
+      "dps_each": 166.535,
+      "combined_each": 188.152,
+      "effective_level": 9,
+      "life_each": 255
+     },
+     {
+      "label": "Spirits of Solerai",
+      "part": "Spirits of Solerai",
+      "casts_per_second": 1.39,
+      "effective_level": 11
+     },
+     {
+      "label": "Spirits of Solerai",
+      "part": "Spiritfire",
+      "damage_per_cast": 100.5,
+      "dps": 139.695,
+      "ignite_dps": 20.803,
+      "casts_per_second": 1.39,
+      "radius_m": 1.8,
+      "effective_level": 11
+     },
+     {
+      "label": "Skeletal Arsonist",
+      "part": "Minion Info",
+      "dps_each": 118.627,
+      "combined_each": 133.063,
+      "effective_level": 9,
+      "life_each": 504
+     },
+     {
+      "label": "Living Bomb",
+      "part": "Living Bomb",
+      "damage_per_cast": 977.98,
+      "dps": 2265.654,
+      "ignite_dps": 318.265,
+      "casts_per_second": 2.317,
+      "mana_cost": 32,
+      "radius_m": 1.7,
+      "effective_level": 11
+     },
+     {
+      "label": "Flame Wall",
+      "part": "Wall",
+      "ignite_dps": 7.039,
+      "dot_dps": 3.423,
+      "casts_per_second": 1.39,
+      "mana_cost": 13,
+      "effective_level": 3
+     },
+     {
+      "label": "Flame Wall",
+      "part": "Projectile Damage",
+      "casts_per_second": 1.39,
+      "mana_cost": 13,
+      "effective_level": 3
+     },
+     {
+      "label": "Elemental Weakness",
+      "part": "Elemental Weakness",
+      "casts_per_second": 1.986,
+      "mana_cost": 103,
+      "radius_m": 2.3,
+      "effective_level": 11
+     }
+    ]
+   },
+   "how_to_read": "skills_boss_pob, defence and per-minion numbers are PoB output. boss/pack_enemy sums are HAND ESTIMATES: infused Firestorm uses bolt-placement geometry; Raging Spirits assume all 10 up; Spirits of Solerai assume the limit is up; hound explosion is not counted.",
+   "warnings": [
+    "Fire resistance 67% (uncapped)",
+    "Cold resistance 47% (uncapped)",
+    "Lightning resistance 47% (uncapped)"
+   ],
+   "pob_code": "eNrtXVtz2ziyfo5-Bctbe16ixOJNl6y9W7IsJ97xRUdy4tl5SUEkJHFNEgoJ2lZ-_WlceJNIGbQzVT6T5EGRwP4aQHej0d0E6aN_PQa-do-j2CPh8YH-vnOg4dAhrhcujw8-35y96x_865-towmiq-vFSeL57Irxz9abI_5DQ7GDQ3fkozi-QgE-PjgPFzgKke_F9EBzVihCDsXRBb7H_jCh5JK4QLRAfozhcg679aizOtB8Rnd8YPYPtAB54Yw4d5h-jEiyhsEdaBRFS0y_pMPtfIW2ew8_CK430_H4AIb25mjiow2OZhRRLYaP44MhTBEt8ScPBnWP_ASoOweHe2lPkiimpyiAr09jZmuM3YzMeN_r11GOIo9eJj711r6HoxxSRw9DHq1Q6OSD0Du1w7ghFPmnk9nTAxaUREEcoJnViQ_TU-LLqM-XoUexMvmEeDEJG41aiXiU-D4YqxLtFMc4ukfUUxzIiARzL1SUySUK0YjEVI1ygiNYUrQRYIYdAquwaR8NkRfeAqtTNpqHBDQdzfPmMZ6p0jWaAydvNo7njf8WRQ0oG81BApqMZgoOUo1yRhJfkZLmnrFv1C_ab0VCu5bdKX7MvWevjuo8zEfW2-MpvhUJu3s6vSfMnyh4tcibJxQrur_xp0k-mYFtvre7HbPb61tm7Z4zWW1iz0H-JXr0giSALeUG3eF8ZLrR69Yvs-WKhuBH68CG1ant-MyLcB3O7Hd79e7Vd5_TH-yUJK6fZb2yrtgslwlYv-pegd0mmNnaiwqxh9Hp7af8HEayl9y8B6oQueLz3vrv7Y5h6bZl9wdmb59DzTADvbsn1nE-MOLz0FFz0xWz2cOfIabggFgYNvexKqR-_nsCJtHXEoeyw43ahC4wdlYfIUCdIpV1m0GGAUlCypdxA9RpEqGSJ9H37e0ZlaUbe1XIiJVUyAgrVLiHfxnRQB8MWK0P03zf34dqqJIM0kglGUpdJeMQR8vNbOVhPxedWe-JivSpEEZorQLlWi3ii9o1FXtstBaK0IYK2IE2UsQOWl0ht0oOm1E1FAYLhJrK7x7FxUH39qtWUCutWaB18VbiWG_WGPK7RohJRP6LHer5zWAwDd9vjnhmb6d44TMYYSYJEYwyQrWDYQQ2GylNwvkgiJWUl8ZrovowxW7iqEWS48WCTfgen_jEuVOdRobiwm4EHVKKnLtT4i6babQRojy-WbJew87CVoIqAxaGQtTmFVKP-tgzJ76GRVx0vZ194eoWf6v3NLEy_ywGV-5kC6E-ExZAb_WimwrUyj1kyrwEHxlAWMBLZ5ck98n6e71r1TseCCpA6VPkekl8iSn8zuVRq9PEVyuLcULF-tKEPMCcV6wkGTejhgwl35drhxLh8PtGmX-JXKmDcejCpgmyVO5jG1HVzUmyWMTaHD4vwCyODw40hwRzRLNfSRRj8WPscwNAvnaL0V0Ia1ryuPEC2JHi-BRRpLkyj_6CIg-FVOeF4K1GgzfGGEXOKu0o_3WGfH8ObgpaGf-jQ166Zt9GyHdi3uV5uE6oFvJadODFzlc2A1ZWBkY04tXw8dnZeHRz_mUsR1mExHee738Nk2DOarri_zwGmYldCCTh-2gdYzergHvwdcawM8w2HugsmceC-vjgi4cf-MVTTJHnx0rcIO1Ni9ZFXpxPfk2FE4RATuQxuygyGgdrZsnYZXahNiReZt4ZjBgJC5SYutUkJarsRVZiAxqhmPKwU4XLiGfiRSasRW0q58Ea-VuilW3Kqr7ZrLEQ3q5QKFyLIVrwFp6jLuDCPYKSbBxYbMjZKPHgJf4yXjSpgEUJv4yWbUpS5TcMtqQq2pTsCztoU0aLJmXwKWbLvYKFvKDCKMt_ymyyZhKyu08qnMAvDj2fucYtE7kiIV814I4yAhWGl-DQxL67xfCarnCUXlHhBMtNFCvjnWWYtivJipeaSmJiLUpz4SWOIpS3qLkPb2fpyzYltZQy-ZJPLF5RdK1bLKZJ6Dm8WQWfRmglDrxNUY0ycSmpULQpSSJNW0tCkI1Ki477_uE98dxdt7V98cUMeUbzA8bFcpYfwCbLSpV4nfkovttabbKtFk6jZA_6MyTSHt28jAlbry_jwJbtyziwKDRQQk934qHp3igoR2ax8XbHSxw_G5_F0c_mIKL9Z8N5MqK8dYDFspSrau_ILr2M14wmYVbBU5jUE6NS8B3qvMRG22iiYv3Lu0-7rk1ceDkjCAM-qQautZyyfPwTRj47jEH8lzHcvv2moIJaXqySmqxR6KbcrpukC_XSIzQGpjwNPGUV2_hFo4TtP9gU-Bwdpnnl0YiEC2-pIS5h8WOGKcsMeX9ZC-9ANKaJ5Rw0gVGYjkDkmey2vMd65X2KGFmGDGo4ECQIFQza3zSByZ54r8_Ch4uEV-xIGCcBdqt5CBDmU4tPSBznyTf_VUEc8aiHrfUJDsGAN3n2_c7opIiJjxy8Ir6LI4kbrVjSzXLHeCdfr6KfOSRyVk0AKwg6GtC7OCDhGYmCHcyeWXBRpcFcCjDT6lktgtft0ipBCrO6Kqg08kxRTw2OVTu3e9J1SwG13ZP5ZFdRnganIFsBsz08pY5YeT6tWjXWmKzrg5OZorDYde9JpDT2HGI8BcmC9Wx-xlOaZiXw5korVtmVZckPhhbo-0_Rp4Xt5uPbqaIrD7J8P6ZJn7Jilet3T1ew_mOKIxGbKek3yM6RjpIIIkJaTlFze1TicYqiu9uVF69LJUw1qAdRBBvAMAgIswNXyedVMPgIH8jFz-EBpuQhCg5g5vAaXbMpzJATsaqbh3zINYKiP1CCQwQbFva1ZkPnpdbN5_j5DDwWq_KirHM3YjfSZ9hfqMkg9paef73gdgd4nizsdD5KYkqCS-KCjHDEM2oNNDX38xiJetTHPL9FMC4Ry7zh4MMKNI9_DrMASIRN_Bf7eh6sSUQ1_Mj-m6CIbrLILonxR1hbkCxg95zi4AY_UjkEHnyxtlhGXOy7jLe0eEUeWEk1NTUI5tORP2C0JmExMGPAYkw2ReDzNx-06XA6bo2ZbLQZCZetIRiNq91CMNn63wT5nMbotLhXm-JvHzTTbMFcfLArGn_QOi3L_rvmhU6EEShb4zc0NeFWWm8NjRKNQzWy0BBcYctAEvHycNzqF-Gs7K1xF9MyO8ULLLfW-FkELJIqjVXHuS5ACXzTkbPTIvYD9vH32VZZojCepDCfpLB2KY4OmYTLojYqRP0x8gKYpu-3riEL02YOXtMIt0TV7oOm63aN3PVuWe76ltwZvjX0Ye3E0K5tIILS0nuLmgupkGaUEFJHP0aCVbM3K2Y_jFfaKCIPYesMI7HAtRsPRaglHL0mPP0HrT9QNL-3VocZWSByNI1VccDuSm0l1uzi39lVbonTLNhuvdUN3s4itWL76zYxq0LIIy9kvvAL9vzWF8K8BiwWj-X821LWTUtVzPaumM2SPVVLOQtRyqK2K0Ut9SZt-fUIfovCVlONXaGayQaMDlzAujWj7PkgkNtHn9zjeFszhqHoBt6a9q796_29Jl6jFC7885CCc_aW-PXbfrdCwDNCKOxe_l3rAlHIaWCzga0M9tltAZuqAjbK-5A84yE3qX3S37FuIeBT2N0xG_Erl26vyrMQ2EY-YYheQNA-irQhBGyYFv1Gpyg9nZlcYUm_NSucdbmNbfSt8k5Vs_e_boN9ns_oVwgdgndYxicsIpsm8402hYVbkHh_S-CGXb32K8TM3EEuZo6QUYGiAuy_nAIGVT6FkigQCrgha_R9WwNlj5GroNrNVugBABVe5P9jOAJZ2a78foN4xMcwkwgsGD2sPBfMGfu0xW93aTOfCLnlEt1yIp9QrOlaTg1BX5XArGrDl0EFRNnhkq5erwDzovl24rmbzr05YnLQPICdCwj7Opl_nl6wk2IiDb7lKC3LeEuQzl6INntA62fhYBJmJdDYBzSa92U8c4zGnjGalcBP2A8wrQRYlYAT4m604umDLZRdiRKBYCWgW9MNodX0vUp6sVlXAvqVAObnasxnUA9ooksOqNaFXo1gjqNBB8Jp6I0RRmOE2RhhNUbYjRHdBgh-IqGRrASiiayGDbUxbKiLC7xsxJ_RN-E_iQgrJ5P_AV8S_yOGTc1r5mErGWQjmCYh5kwi-CLeI3FFQnbSAxqvCt5IY5Ta3_QGwIJX-iHoJoMWvu1Z3YKPK-PEtplWWHlxlH27IhTzk8-sNf1xxCutkPSRh6F7z-KBG0L8OCu9ovUah_k9dhfH1AuRPD7mi3MDR6JQKQuw8mwzlYe2-Qb9EQcX4jUfIUSK2VPJxesy1wQKzxeVW7A85GzgUj4aXtBN1qxCDO3sVC1cG15cwBXRFJ9sTieztMhbajxjaW35NQ7iAIAcb-l-PG_crnZDvO8nLj4P5bMF2bB8NGdzO2X3cyFgXSaxeJfJMBcIl8ZWGz8yII-xs0PuctCYnW3Pvpv5ZJLIYa88iTD-oJt6T1a23hzBFDWHRFGyplLKnYO0oXA-wmH3CHh3Yl5gcnPkZ_0WG41yYyaBpVi4l5giF1EkbOuQifiQzwi-cSFIGchXu7CNiq1t9kzUlpS-pVoHEn6g_tyVFJxAPI5wwJ9FABWdhy5-TC2k0CQFydvvxeMBZT5yPb0yUfGbTrcIVlEmqaKg-GVNXK-UU4Z_mZjyYbwuKWXr_DyM1176rGeVpMYLdhcP0uuNdl4jK8ktp3yZzHI-knHqsYVyGzkRzlu6kD_db_R69mvyG9laGPKXSiEu0CDgp4f4O6U-QedujScRlFpKqknaGv3vcM0sgNFceqE4lsjpsAtBhL8S_ArXpeT3E-V6224sKO5ZVrdfSM-3wPI2xuoDc-51frQtvkK7yycrTWxQcsHZ1WoHLC-_0P-mnRy-Jvlk3ped3_NcdiOS3Xvmz1RX-eCcTMvo9nniHbYvE-IOu7JffnV7GoyXRsQH2CmE1FH6tHeNZCWpVqJ9Qrq77F8s4V2Wr1zKbGml51BrgixWDB1SCvlTwF9Ysk-qQ9fFbn5S7mXy3GL28jii7MWn_LC4vK8U_xS-XEw5m3GVQ9-WSqW2S3z2RglFyn2BQi3dnxcrlIXxa33-2PX56iQ5ibwA-cMoQExMNw-kJlPKnr9PSbXzp1KmFJIihFh5F89MnrY5yp4Yyx_l_qThs1N1M-LjCHl_ZReY1xTkvK8X2ayr3GCVdKptYIvdy5bUzuB-BWe_grOfMTib3WEfCy8ck5A_mfAqnJPxJzsnOe181pXOaVc4e0o62zyrA7Yp8mLsCloS5ox3QzYFyj8vaNsR0K-l-ytu-6nitgvvniVoJySY_xQ5q5gvm25q9VUusSSVSqXv8nmejnf4_PJAf3EPBKEje_6MP1wl3gxQG-lmdOCFMHoyyM3IGfWL49sStx8dkBXvtf4MaeKvW89_uVvPry-0YX-zJ6aYP7teJbsJZKwkXLLUWb4IplaGGWlKKbt5mSjruP4wt1LxusufIajJpp3PuiqqqZJOpfZ3-L1wBe0Mb0ff8mt6hk4ccGNf2SmK9KAbn4R8epj9KP5lLHnoHGV37NlDIOxePbvA__KVLv8YlqQU3wtE3CzY2wE28m19_IgkcdmRN71n223DsK222TfMtmXZ3bbVMwdtq2_12l1jYLW73X633TcHvTY_K9bWrY5pwqdps-8DEz7tQXfQ1nsmEPJzIW2937fstj7QDfZpWB3ow9Qt-Owbetsw-31osUyzD59dNoKB3THaptEdDNqmyYdjdew-fNq2yT57nbbZNYC_2TUZ5cBiLYM-tFi6bgzYp9mBT7sHs9AHXbttGbrRa1tdQ4eWrgncYGIdaIEpw9W-3dfbFowQrg7MTr9t63rfatuGBdxso9vttG2YtN22LQtEYdt6B67afeBgdwcmtPd6OtD0Ady2B2av2-52DJNZG_8DOCjaDMta5NZDQe3Z3yDTv8qHOI4-Ty_E8ltRuo4_HB4-PDy8XyO6Igv86Pn4vUOCwzUwAnN5x835HeN0OIR_J8vxyfVwPh9dWte9xzMyJpez3qN3-3FlLb_fXBlXdGyN_7u-nQRnp927L2j2h_4b_RyTL5v1H__-op___vjv5Y15-W6J0dmIzO3Vw7ere2JeB153_v3baE1---b9gSZ0ff6us5p_vk0uE_uhZ57dv5sMw8vFw_dL84peXfyud07_-DqwQ-u2F1wmi4du5z8wuuNjsSLSGR6Jv8sWy5XCXsoUea44Twq_5Ut502YNc5PlTzWACi1huPxkP1NRtmNl75DMgLBqr4SNM-9Ks-8xjeR3buzCOqW1CXuStsKspKRppuNsgZfGDesaVi1f4GxZp8ubvYNXvkp4RiPeef17BL4Tkh5tNcWv37nvYt_-I9-Vc3S487f0_g8i4kwg",
+   "check": {
+    "loads": true,
+    "errors": [],
+    "code_reimport_values_compared": 141,
+    "code_reimport_mismatches": 0
+   }
+  },
+  {
+   "id": "furnace",
+   "stage": 4,
+   "level": 59,
+   "when": "Act 5, before the endgame trials",
+   "points": {
+    "available": 74,
+    "used": 74,
+    "added_this_stage": 29
+   },
+   "passives_added_ordered": [
+    {
+     "id": 30979,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 44733,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 1433,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 34840,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 29148,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 6752,
+     "name": "Fire Damage",
+     "type": "Normal",
+     "stats": [
+      "12% increased Fire Damage"
+     ]
+    },
+    {
+     "id": 968,
+     "name": "Fire Damage and Area",
+     "type": "Normal",
+     "stats": [
+      "6% increased Fire Damage",
+      "5% increased Area of Effect"
+     ]
+    },
+    {
+     "id": 45899,
+     "name": "Fire Damage and Area",
+     "type": "Normal",
+     "stats": [
+      "6% increased Fire Damage",
+      "5% increased Area of Effect"
+     ]
+    },
+    {
+     "id": 21206,
+     "name": "Explosive Impact",
+     "type": "Notable",
+     "stats": [
+      "15% increased Area of Effect",
+      "Burning Enemies you kill have a 5% chance to Explode, dealing a",
+      "tenth of their maximum Life as Fire Damage"
+     ]
+    },
+    {
+     "id": 43893,
+     "name": "Elemental Damage",
+     "type": "Normal",
+     "stats": [
+      "10% increased Elemental Damage"
+     ]
+    },
+    {
+     "id": 55101,
+     "name": "Elemental Damage",
+     "type": "Normal",
+     "stats": [
+      "10% increased Elemental Damage"
+     ]
+    },
+    {
+     "id": 58016,
+     "name": "All Natural",
+     "type": "Notable",
+     "stats": [
+      "+5% to all Elemental Resistances",
+      "30% increased Elemental Damage"
+     ]
+    },
+    {
+     "id": 7378,
+     "name": "Fire Damage",
+     "type": "Normal",
+     "stats": [
+      "12% increased Fire Damage"
+     ]
+    },
+    {
+     "id": 65016,
+     "name": "Intense Flames",
+     "type": "Notable",
+     "stats": [
+      "35% increased Damage with Hits against Burning Enemies"
+     ]
+    },
+    {
+     "id": 29432,
+     "name": "Energy Shield",
+     "type": "Normal",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ]
+    },
+    {
+     "id": 4061,
+     "name": "Energy Shield",
+     "type": "Normal",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ]
+    },
+    {
+     "id": 27491,
+     "name": "Heavy Buffer",
+     "type": "Notable",
+     "stats": [
+      "40% increased maximum Energy Shield",
+      "5% of Damage taken bypasses Energy Shield"
+     ]
+    },
+    {
+     "id": 14666,
+     "name": "Stun and Ailment Threshold from Energy Shield",
+     "type": "Normal",
+     "stats": [
+      "Add 8% of maximum Energy Shield to your Stun Threshold",
+      "Add 8% of maximum Energy Shield to your Ailment Threshold"
+     ]
+    },
+    {
+     "id": 9642,
+     "name": "Dampening Shield",
+     "type": "Notable",
+     "stats": [
+      "28% increased maximum Energy Shield",
+      "Add 12% of maximum Energy Shield to your Stun Threshold",
+      "Add 12% of maximum Energy Shield to your Ailment Threshold"
+     ]
+    },
+    {
+     "id": 39037,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 11672,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 48030,
+     "name": "Energy Shield",
+     "type": "Normal",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ]
+    },
+    {
+     "id": 62436,
+     "name": "Energy Shield",
+     "type": "Normal",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ]
+    },
+    {
+     "id": 3215,
+     "name": "Melding",
+     "type": "Notable",
+     "stats": [
+      "40% increased maximum Energy Shield",
+      "10% reduced maximum Mana"
+     ]
+    },
+    {
+     "id": 26739,
+     "name": "Elemental Damage",
+     "type": "Normal",
+     "stats": [
+      "10% increased Elemental Damage"
+     ]
+    },
+    {
+     "id": 10192,
+     "name": "Minion Damage",
+     "type": "Normal",
+     "stats": [
+      "Minions deal 10% increased Damage"
+     ]
+    },
+    {
+     "id": 41372,
+     "name": "Energy Shield and Mana Regeneration",
+     "type": "Normal",
+     "stats": [
+      "10% increased maximum Energy Shield",
+      "6% increased Mana Regeneration Rate"
+     ]
+    },
+    {
+     "id": 6715,
+     "name": "Energy Shield and Mana Regeneration",
+     "type": "Normal",
+     "stats": [
+      "10% increased maximum Energy Shield",
+      "6% increased Mana Regeneration Rate"
+     ]
+    },
+    {
+     "id": 116,
+     "name": "Insightfulness",
+     "type": "Notable",
+     "stats": [
+      "18% increased maximum Energy Shield",
+      "12% increased Mana Regeneration Rate",
+      "6% increased Intelligence"
+     ]
+    }
+   ],
+   "ascendancy": {
+    "points": 4,
+    "notables": [
+     "Loyal Hellhound",
+     "Vassal of K'Tash"
+    ],
+    "node_ids_ordered": [
+     39470,
+     17754,
+     23880,
+     13174
+    ]
+   },
+   "skills": [
+    {
+     "label": "Firestorm (packs)",
+     "gem": "Firestorm",
+     "gem_level": 13,
+     "supports": [
+      "Considered Casting",
+      "Elemental Focus",
+      "Controlled Destruction",
+      "Fire Attunement"
+     ],
+     "sockets_used": 4
+    },
+    {
+     "label": "Firestorm (bosses)",
+     "gem": "Firestorm",
+     "gem_level": 13,
+     "supports": [
+      "Considered Casting",
+      "Elemental Focus",
+      "Controlled Destruction",
+      "Concentrated Area"
+     ],
+     "sockets_used": 4
+    },
+    {
+     "label": "Raging Spirits",
+     "gem": "Raging Spirits",
+     "gem_level": 13,
+     "supports": [
+      "Feeding Frenzy II",
+      "Fire Attunement",
+      "Elemental Armament II"
+     ],
+     "sockets_used": 3
+    },
+    {
+     "label": "Spirits of Solerai",
+     "gem": "Spirits of Solerai",
+     "gem_level": 13,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement",
+      "Elemental Focus"
+     ],
+     "sockets_used": 3
+    },
+    {
+     "label": "Skeletal Arsonist",
+     "gem": "Skeletal Arsonist",
+     "gem_level": 13,
+     "count": 3,
+     "supports": [
+      "Feeding Frenzy II",
+      "Fire Attunement",
+      "Elemental Armament II"
+     ],
+     "sockets_used": 3
+    },
+    {
+     "label": "Living Bomb",
+     "gem": "Living Bomb",
+     "gem_level": 13,
+     "supports": [
+      "Considered Casting",
+      "Efficiency II",
+      "Fire Attunement"
+     ],
+     "sockets_used": 3
+    },
+    {
+     "label": "Flame Wall",
+     "gem": "Flame Wall",
+     "gem_level": 1,
+     "supports": [
+      "Efficiency II",
+      "Prolonged Duration II"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Comet",
+     "gem": "Comet",
+     "gem_level": 13,
+     "supports": [
+      "Concentrated Area",
+      "Elemental Focus",
+      "Considered Casting"
+     ],
+     "sockets_used": 3
+    },
+    {
+     "label": "Elemental Weakness",
+     "gem": "Elemental Weakness",
+     "gem_level": 13,
+     "supports": [],
+     "sockets_used": 0
+    },
+    {
+     "label": "Demon Magus",
+     "gem": "Flame Wall",
+     "gem_level": 1,
+     "inside": "Demon Magus",
+     "supports": [
+      "Efficiency II"
+     ],
+     "sockets_used": 2
+    }
+   ],
+   "same_gem_note": "Firestorm (packs) and Firestorm (bosses) are ONE gem: swap a single support.",
+   "spirit": {
+    "used": 180,
+    "available": 264,
+    "arsonists": 3
+   },
+   "rotation": "Living Bomb, then one infused Firestorm; recast only when it ends (about 6 s). Spare infusions go into Comets.",
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "base": "Searing Wand",
+     "mods": [
+      "55% increased Spell Damage",
+      "+3 to Level of all Fire Spell Skills",
+      "10% increased Cast Speed",
+      "35% increased Mana Regeneration Rate"
+     ]
+    },
+    {
+     "slot": "Weapon 2",
+     "base": "Omen Sceptre",
+     "mods": [
+      "22% increased Spirit",
+      "Allies in your Presence deal 32% increased Damage",
+      "+1 to Level of all Minion Skills"
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "base": "Jade Tiara",
+     "mods": [
+      "+55 to maximum Life",
+      "35% increased Energy Shield",
+      "+28% to Fire Resistance",
+      "+22% to Cold Resistance"
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "base": "Adherent's Raiment",
+     "mods": [
+      "+65 to maximum Life",
+      "50% increased Energy Shield",
+      "+28% to Lightning Resistance",
+      "+22% to Cold Resistance",
+      "+30 to Spirit"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "base": "Pauascale Gloves",
+     "mods": [
+      "+45 to maximum Life",
+      "+25% to Fire Resistance",
+      "+22% to Lightning Resistance",
+      "+15 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "base": "Flax Sandals",
+     "mods": [
+      "25% increased Movement Speed",
+      "+45 to maximum Life",
+      "+26% to Cold Resistance",
+      "+15 to Dexterity"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "base": "Solar Amulet",
+     "mods": [
+      "+12 to Spirit",
+      "+40 to maximum Life",
+      "+40 to maximum Mana",
+      "+1 to Level of all Spell Skills",
+      "30% increased Mana Regeneration Rate",
+      "+20 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "base": "Ruby Ring",
+     "mods": [
+      "+25% to Fire Resistance",
+      "+40 to maximum Mana",
+      "16% increased Fire Damage",
+      "30% increased Mana Regeneration Rate",
+      "+24% to Lightning Resistance",
+      "+20 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "base": "Topaz Ring",
+     "mods": [
+      "+25% to Lightning Resistance",
+      "+40 to maximum Mana",
+      "+30 to maximum Life",
+      "+20% to Cold Resistance",
+      "25% increased Mana Regeneration Rate",
+      "+10 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "base": "Rawhide Belt",
+     "mods": [
+      "Has 1 Charm Slot",
+      "+60 to maximum Life",
+      "+20% to Fire Resistance",
+      "+25 to Strength"
+     ]
+    }
+   ],
+   "numbers": {
+    "defence": {
+     "life": 1394,
+     "energy_shield": 1509,
+     "mana": 568,
+     "mana_regen": 61.1,
+     "resistances": {
+      "fire": 68,
+      "cold": 60,
+      "lightning": 69,
+      "chaos": 13
+     },
+     "effective_hit_pool": 4850.47,
+     "max_hit": {
+      "physical": 2903,
+      "fire": 9072,
+      "cold": 7258,
+      "lightning": 9365,
+      "chaos": 2470
+     },
+     "attributes": {
+      "Str": 122,
+      "Dex": 22,
+      "Int": 106
+     }
+    },
+    "boss": {
+     "Hound": 458,
+     "Firestorm (packs)": 5714,
+     "Firestorm (bosses)": 9582,
+     "Raging Spirits x10": 5934,
+     "Spirits of Solerai": 4410,
+     "Arsonists": 1230
+    },
+    "pack_enemy": {
+     "Hound": 458,
+     "Firestorm (packs)": 8914,
+     "Firestorm (bosses)": 14948,
+     "Raging Spirits x10": 9163,
+     "Spirits of Solerai": 6880,
+     "Arsonists": 1897
+    },
+    "boss_total_estimate": 21615,
+    "pack_total_estimate": 33348,
+    "skills_boss_pob": [
+     {
+      "label": "Demon Magus",
+      "part": "Summon Demon Magus",
+      "casts_per_second": 2.82,
+      "effective_level": 15
+     },
+     {
+      "label": "Demon Magus",
+      "part": "Wall",
+      "ignite_dps": 7.476,
+      "dot_dps": 11.081,
+      "casts_per_second": 1.41,
+      "mana_cost": 12,
+      "effective_level": 5
+     },
+     {
+      "label": "Demon Magus",
+      "part": "Projectile Damage",
+      "casts_per_second": 1.41,
+      "mana_cost": 12,
+      "effective_level": 5
+     },
+     {
+      "label": "Summon Infernal Hound",
+      "part": "Minion Info",
+      "dps_each": 458.455,
+      "combined_each": 458.455,
+      "effective_level": 15,
+      "life_each": 1824
+     },
+     {
+      "label": "Firestorm (packs)",
+      "part": "Firestorm",
+      "damage_per_cast": 1587.5,
+      "dps": 7937.5,
+      "casts_per_second": 0.857,
+      "mana_cost": 125,
+      "radius_m": 1.1,
+      "effective_level": 17
+     },
+     {
+      "label": "Firestorm (bosses)",
+      "part": "Firestorm",
+      "damage_per_cast": 1645,
+      "dps": 8225,
+      "casts_per_second": 0.857,
+      "mana_cost": 125,
+      "radius_m": 0.7,
+      "effective_level": 17
+     },
+     {
+      "label": "Raging Spirits",
+      "part": "Raging Spirits",
+      "dps_each": 533.752,
+      "combined_each": 593.4,
+      "effective_level": 14,
+      "life_each": 467
+     },
+     {
+      "label": "Spirits of Solerai",
+      "part": "Spirits of Solerai",
+      "casts_per_second": 1.41,
+      "effective_level": 17
+     },
+     {
+      "label": "Spirits of Solerai",
+      "part": "Spiritfire",
+      "damage_per_cast": 391,
+      "dps": 551.31,
+      "casts_per_second": 1.41,
+      "radius_m": 1.9,
+      "effective_level": 17
+     },
+     {
+      "label": "Skeletal Arsonist",
+      "part": "Minion Info",
+      "dps_each": 379.671,
+      "combined_each": 409.889,
+      "effective_level": 14,
+      "life_each": 925
+     },
+     {
+      "label": "Living Bomb",
+      "part": "Living Bomb",
+      "damage_per_cast": 3614.995,
+      "dps": 7229.99,
+      "ignite_dps": 1168.109,
+      "casts_per_second": 2,
+      "mana_cost": 44,
+      "radius_m": 2.7,
+      "effective_level": 17
+     },
+     {
+      "label": "Flame Wall",
+      "part": "Wall",
+      "ignite_dps": 7.476,
+      "dot_dps": 11.081,
+      "casts_per_second": 1.41,
+      "mana_cost": 15,
+      "effective_level": 5
+     },
+     {
+      "label": "Flame Wall",
+      "part": "Projectile Damage",
+      "casts_per_second": 1.41,
+      "mana_cost": 15,
+      "effective_level": 5
+     },
+     {
+      "label": "Comet",
+      "part": "Comet",
+      "damage_per_cast": 4777.324,
+      "dps": 2388.662,
+      "casts_per_second": 0.5,
+      "mana_cost": 106,
+      "radius_m": 2.1,
+      "effective_level": 14
+     },
+     {
+      "label": "Comet",
+      "part": "Fire-Infused",
+      "damage_per_cast": 10193.414,
+      "dps": 5096.707,
+      "casts_per_second": 0.5,
+      "mana_cost": 106,
+      "radius_m": 2.6,
+      "effective_level": 14
+     },
+     {
+      "label": "Elemental Weakness",
+      "part": "Elemental Weakness",
+      "casts_per_second": 2.014,
+      "mana_cost": 151,
+      "radius_m": 3.1,
+      "effective_level": 17
+     }
+    ]
+   },
+   "how_to_read": "skills_boss_pob, defence and per-minion numbers are PoB output. boss/pack_enemy sums are HAND ESTIMATES: infused Firestorm uses bolt-placement geometry; Raging Spirits assume all 10 up; Spirits of Solerai assume the limit is up; hound explosion is not counted.",
+   "warnings": [
+    "Fire resistance 68% (uncapped)",
+    "Cold resistance 60% (uncapped)",
+    "Lightning resistance 69% (uncapped)"
+   ],
+   "pob_code": "eNrtPWtz2ziSn6NfwfLVXu1VlJhvUTlntmTZjpXYsUZy4s18SUEkJDGmCIUP2_KvvwbAp0TKoOVs-SaeqWIosLsBdKOfBOiDf90tPOkGB6FL_Pd7ylt5T8K-TRzXn73f-3J58sba-9cfrYMhiuYX08PY9egT9Y_WqwP2Q0KhjX2n76Ew_IwW-P3ewJ_iwEeeG0Z7kj1HAbIjHJzhG-z14oicEweApsgLMTzO0a7cyJ7vSR6Fe79ndPekBXL9MbGvcfQhIPESBrcnRSiY4ehrOlz5O7TduPiWU70cHR_vwdBeHQw9tMLBOEKRFMLl_V4Ppohm-NSFQd0gLwZoeW9_K-xhHITREVrA7cM44yXGTgamvrXUOsh-4EbnsRe5S8_FQY5SBw9D7s-Rb-eDUOTaYVySCHlHw_HDA-aQRIAdIJn5oQfTE6JLoQcz342wMPiQuCHxG41aCLgfex4sViHYEQ5xcIMiV3AgfbKYuL4gT86Rj_okjMQghzgAlYoaIYyxTUALm_bREPPMnWJxyEbzSBCajuZx8zgei8I1mgMDbzaOx43_CgUNIBvNIUFoMpoRGEgxyDGJPUHIKLeMiqrWa-3PIqRh1AEe4bvc0taSG_hRwciaW3otQnb1-l5vCLUoAnYtcCdxhAUN4PHpMIPULUN-q3dkTTd13ejU4Q3nq9C1kXeO7txFvACncomucT4ytStr9Yo2m0c-WNI65K5m1nL-xA1wLZ7cqXeTxHPq8DqqYdXizREJa2cJjKpD_ExnOYth_Yt6C-w0wRkv3aAQfaimvh3yix8kvWQ4ljBKovMZpqa8tZTsf3WbSc01QOtu6Q_b7yj0wLdz9dtGtmI62zqgKCMwQjQUm3hYGKeeBVuiJt7ZDPtJjysx53OGsT3_AFHqCImobobSW5DYj5gmN8A6igNUMibKNgefC8W0tgqRAheF-MbYRrZCils6KGM0EAhFrBaIqbzdOu-GMslQGskkwxKXybGPg9lqPHexV1AAQ-6KIKRc6KOlEC4TbJFAUcCqZor12UgfiqgNZbCB2kgWG9jiMrkSstsUqiEzaETUlH83KCwOurNdthy6KNZtlB28lkHWr2wMiV4jjGFAfmA7cr1maDANz2uO8cjejvDUo2iELkkIZIQxRDvoBbBmA6FJ2O84sJDw0rCNlyFG2IltsYDyeDqlE77Bhx6xr0WnkWExZjdC7UURsq-PiDNrJtFGGOXxjePlEpwL1QRRAjQaheDNLeQg9e4rB74AJS4aX3lb1LpOXwBYmH4Wiq930hXEEJ8JjaPXelE0AWjhHjJhnoONXEBkwGpo56TgH9-q9V0OaVwBQh8hx43DcxzB7zwrqpVp7InVxxigYKFpSG5hznNamwybQUOiksfotUMJsH-_EqZfAhfq4Nh3wGkCL4X7WMeo6uYwnk5DaQLXM1gW7_f2JJssJijKfsVBiPmPY48tAORJVxhd-6DTCY1LdwEeKQyPUIQkJ0mnv6LARX6ksIrwWqPKGkOMAnuedpT_OkGeNwEzBa2U_sE-q2HTuz7y7JB1OfCXcST5rCi9cEP7O50BrS8DoShgZfHjk5Pj_uXg63EyyiJKeO163nc_XkxocZf_m8cgY-6FgBOeh5YhdrJSuAu3Y4o7xtTxQGfxJOTQ7_e-uviWPTzCEXK9UIgaZL9p9bpIi9HJn4lQghDIDly6LoqEjhdLupKxQ9eF2JBYvXljMHwkNFCi4hbjFC-3F0lxB9RHYcTCThEqfZaQF4nQFrGpDBZL5K2xNmkTFvXlaok58zaZEsGzEKIFd-ra4gwuvCwo8cYGZUP2SogGq_WX8XmTCDKv5ZexkzYhrrI3B2tc5W1C6wvbaFXG5k3CyEeYqnsFieSBCKEs_ymTyZqJT19DiVACu9hzPWoa15bIZ-IzrQFzlAGIEDwHg8b97hrBi2iOg_SJCCVQN16zDDfUMG0X4hWrOJXYRFuE5sLKHEVU1iJmPtwN1U_ahMRSSuZLNrH4RNC0rpEYxb5rs2YR_DRCK1FgbYJiTBKXkgh5mxAn0rS1xISkUUjpmO3v3RDX2TRb6w93JsgymicYF81ZnoBMlpUK0TrxUHi9pm1JWy16FMRbsL9AIu1Gq92IUH3djQJV290o0Ch0IYQ92oiHRlujoBwzi43XO57h8NH4WRz9aAo82n80OktGhF0HrFiaclX5juzRbrTGUexnFTyBST0wKgHbIU6LO9pGE-X6n7yE2jRt_MHuhCAMOBUNXGspZfn4KUYe3ZVBvN0Irr-FExBBLS1aSY2XyHdSahdN0oV67pEoBKIsDTyiFdtwp1GC-1-sCnQO9tO88qBP_Kk7kxDjMP8xxhHNDFl_WQvrgDemieUEJIGRn46A55n0_bxLe2V98hg5CRnE8ICRwFRY0N6qCVrSE-v1Ufj-NGYVO-KH8QI71TQ4EmZTCw9JGObJN_tVARywqIfq-hD7sIBXefb9xpBTjKGHbDwnnoODBK8_p0k3zR3DjXy9Cn5sk8CeN0GYQ9DRAN7BC-KfkGCxgbNlFoxVaTCXIeiK-gAKK9ylZYIUr2uKYKWhZ4r10OhouXO9J1XrCmCt96Q92FWQ58EpkiGAsz48oY5ofT4tWzUWWVLYByszQn6x686DmMlqLzDzIZQsWs940rEeQKE18OZCK5bZhXnJtogWxvZQJ1llu_n4NsrowoMsv5Bp0mdSssrlu6UrMABhhAMenAnJd5HtKO3HAYSEUTlHzdejEI0jFFxfzd1wWaphiqG6EEbQAfQWC0LXgSNk9CoIfIALcvBjaMBSclEEBmBssyJdsymMkR3QspuLPEg2FkV7IIQOIaxfcGzNhs5qrasv4eMJuDRYZVVZ-7pP36SPsTcV40HozlzvYsrWHeCzbGGj834cRmRxThzgEQ5YSi2BpCZeHiRFbuRhluAiGBcPZl4x5P0KbBYA7WcREI-b2C96O1gsSRBJ-I7-M0RBtMpCuzjEH0C3IFvAziDCi0t8FyVDYNEXbQuTkIveJwGXFM7JLa2ppksNovl05LcYLYlfjMwoYjEoGyGw-at30qg3Om4dU95IY-LPWmOMaIAiXUE82fozRh6DUuUWs2sj_POdpBstmI0HKysK30lyyzD-Ibm-HWAE4pbYO02JG5bWa02KiMRQJTKVEDyhipAAsQpx2FLkIj4tfUvMyrS0EmGaX0tsPwLmiZVEK-RMHCAH5neSCUoB_QGu_G3mLUsQ6oMQ2oMQ-ibEwT5lcpnbagW3PwTuAqbpea0LyMSksY2XUYBbvHL3TlJUtYbxillmvKqWGU_xWz0P1CeEdmkFUZSUvl-UHEiHJK2EkQpJ2RDSuetTBicC-k-xuIqBWgUDe-Fc6gfk1m99BMsqXbooQC3uKSTuKoBXilXDRUMuc_G1YdD5L3iaJ9FC0NrKK5FuvVatf1AEtpBHWbgO7Sprp6Fesf15L1C9gr9916fG9Ct2vVbPmTM39t9gUML_DUHnXFo-WGe3qnbr2N1dY7e5yW5DfpjdWbAjwvPXmkybE5V4PhJYgzDEZGRUyGi4gtUHlmTZGqIYhTRAkD545AaH66LRFUE7_lrflMxr1di62KulojBCAz8CK-_O8PPXArOCw2NCInCD3nULwqc7aQwOEfz1OndNUe6qZWeWbBZJPF01683qtc25ewRRAqbDfeas7VQZGAK-6BQijQi47KFA6kHgh6MC97SSkVZg0mpBoV_r8ia7ym00WqjybKXIQ5MFAozXqvyMV_PDFmUNwhQTm1UhNtADsAKHNDIcxZOVNAK9L8jMWhNZnemoEJRiFgXBMJLgRFBE-jYf8TvKr1tl0SISLLj8LskS3a8LsBxf5hKsZmuVvmkVeqnKlWZMFQnuXyu_o-wgt90U3icIysDH90kA2odu5y5EvofYi1rsraE09ggXWi7ONRN6ikJJkXJoiMTqpbXp75nTGUOi4s-i-fP1Ofm7h_X0fTMpfnVA-SC5gDbgKPR2OPkyOqMb7ngx4YphSVndoIQib0WRxrdo-Sg8mIRWiahuQ1Sb96U-cozqljFqlYin2FvgqBJBr0Q4JM5KKm7iWMMyKrF4DFyJYNZ0Q6Jq-E4lPA9VKhGsSgRqZGuWT7ceoYksGUK1LJRqDGo4GnTAjYbSGENtjKE1xtAbYxiNMcwGGGxjRyNecYwmvOo1lEavoSzO8KwRfQrfhP4wILQoT9KiQp-4zSxsJYFsBKPYx4xIADf8uxyfiU83zEDj54I1kiik9F9KA8SCVXoS7CaD5rbtUd2CjSvjcbeZ1qlZiZnefSYRZhvIaWv644DVqyHlJbc954bGA5eEeGFWwEbLJfbzrQoODiPXR8kuPI9vvzjgKVdSxk62iEfJ3nfmoD_gxRn_bIoPYWp2xrv4PMm0AcL1eP0bVh6yV_AoHw0ri8dLWmeHdro5GZ71zs7gCW8KD1dHw3FaKi81ntCkvvxZDL6PIhlvaVsDa1x_ZwAhrRc7eOAnRzSyYXloQud2RF-LQ7g7i0P-bZhezhDGjbU2tvMiOQ1Azwokg8b0iEB2r-WTiQObfkImwPidoimdpLz36gCmKNkkCOJllHBZ3ksbCttMbPqmhXXH5wVLboK8rN9io1puzDgw44p7jiPkoAjxtbVPWbzPZgR3jAkJD5JP5Sg61216tGyNSz9TqcOI2bmEgZNAMAB-qmOPHekAEQ18B9-lK6TQlDCStd_wUxZlOok-PTNWsVd3Vwi0KONUkVHsscSfV_Ipw9-NTfkwnheXMj0f-OHS5anj5S2pZtbxlL4OhSRyJQ0GNfxKKOagnG-M5uNYl5NKaFNaie3mYm5kThj5xJj8cgvS6RjPyYJkWtFjn-tCjKeLBduOxb7WdQqdOzU2hUNKKaiUwNasgg2qmf5QGP5-LIXDDoQT3pzTKzxPOL8dKJfbemNBcI9aeNuZ9DQr8MKXPlGkc77VQzq-W3qE7875ZUuT9eHg-nXJBlhYmclvti7Z_drK3GhTS20ZK6psSs0CYhsL04E2kN_jpVIOM2j9JmTlvn8u6V6u_3l6eTxLb5lOOxeWVnKX-fNqb5k-39FbZt3sPyfjmTlLumvVdej2Grrbgn1JoGpt52BSBrfNaW6Q3Y2LG-SSbp5rCJId_z0hdjGyLYUg2RHhBGhrEFIiuBszy7SeOSdB8lFAPEA7Aj0K0q9F1KzRBFQqwT6wTjfJ77xWN0k-cy5TK5XuY6_JLuhbgF4UxT5bPNu52nMc7OQbbXfj5xqxMief1D1OSBjiF__44h9f_OOLf3zxjy_-schlunWd7cvmpwprWZzBSb0Aowe5m4FT6J0ZW6L21J5yxI5lJhuvwr-zl8ycJJ9yNuNKR7nOlkqBlwhtrR8VIbeVkGrhfl0VqcyN5xrKYkw_6M9PkdfWfxMoiYM9WAMuEd25DFyitlEJfkkOnio5eHacHAbuAnm9YIEom-pfTmSRTwr68EuKFCXF2P1dxTrFJ3llUfYoiSmhG3LHxMMBcn-P3CuZ98U0m3WlZ6liT_UiWKO3m05tjO4l9H0pDb1Y_9836X0CQ3-NPcwdWkh8dkD9Wdh57Rfb-WTa-ayr7fwmd7a8il4nWp1OjJAbYofDEj8nvJlQCED-upRig0MvWcVLVvHiV16yih2czZl7Q5XwkCwmv0WRis-XTjdd9ZVepsSWSqlvEnqckDfovLza-X1e7fy_3H354h2f0Qv5wj7m3-JF_Mu27hfD8p8LFulfGg4jeny6lovDgHjEn9FiWfLh2npuZrApaNLVzkytI_yUkWKf0HOov4WVSaZaGRkmzyrly57tGsHkp31f3uw__Zv9l0Ln32p3z98tQ9ndTFf8MaXfIa_Ppp3PutJ8V7Gn-iTKOsEn0qTyn7gqCjy5Tc8W84O_9JaeKUsPALNJJN-mpD8kxE4r9T0UhsnHOFB2fol-_4WeXKIPrtzInsNTuwDJ7wtAbF3QA0mr5I_BsKPjxKFHgRXFbHdNq63omtZWOobRVlVDb2uqYrQ1S9XaumwqbV03zLbe0bpt3dI7bVPt6m3TtMy22QE4s2Oo7Y7WsdodCwhYWrcDNHUVLkBKkZWu2oZ-OnClh3ChL5l2pmv0qW6aJly7GtwbXbMLg9CAMDts11YsSzfaSldR6VXV5baqqLIJY9QUHa6WqrRVzbKgHcZvwdWkMzDpSNWO3oWnXUWH9q6uqXA1ZLWtyR2TXrudLkzT7MJVY1PWZcOCq2Fo9NqR4WpBj5qpwng0U6O4XVnrwFWnT7sWtOuKonbpVZPhqsEcdcXoANsUmHxbh-F22rpmdaEF-AdXw4IedVNV4N7UoEdolgEGWA_wlkzpWJoOTy3DAs7D3OG-q8lW21AUS28bqg49Gqppym0DWG20DR1otw0DOM2uAGOYwDHDsICyYXY1uO90FIC3ZJA3DAF6MbpaBwQoq3BvKobRBbHqGrQYAEMNA_28OwpWvfJSZCoQwdr9SsNo-p5F-Z58oefgy-iMG5F5FC3Dd_v7t7e3b5compMpvnM9_NYmi_0lEII1_4bp5BtKab8H_x3Ojg-vbg_lnjU7Wfw5mfTP9fMft52bo648Qoefjo5j65s3J_jDjxB9O7wfn_60Zvfjq58fJ998ua9-O9e-qfLlbHzxhZhffxjzP98sT66uF844-Hr26eTs6utq-dfHr8rg33cfZ5fq_B6pn--00zPdvjf0T_710Qyjkz6ZGPPbn4MPA_XND9v8Nv2LxAvLnP1E_Z_kr5X7FxpGy8GbwEFmN5RjeT75chWfx8ZtJ8Y3n3H3bvL9x-3H-1Pr_P7z_eRyrHTtriIf_TV2_O_aYjqfxJ9mxo8z37qIPlin03tjqOkw9ffcZKTcOxgT-xpHYWJK6B9FCMC5hIl9Tv4oXtosYabT7MsxHb2jcM1mX2wBZcy8ej2WqltdOcdi6iGCBmtXz9HYehRA0zqgZjkaW3gZWvZ3pjJEML2fuaGiPjLK7sMoSO6Z4WL2KTEx3EwwtU-UPFFspsyJAjPV5QqZKCFVv5KqUPXIzHlJCGDFwUYzc06NeGrM6R_0S_4u4TgK2Cjrv0l8T0j6gQeN__o381T07lvy3f2D_SHozsWU_SULCCrUP1r_B6J-fhs=",
+   "check": {
+    "loads": true,
+    "errors": [],
+    "code_reimport_values_compared": 204,
+    "code_reimport_mismatches": 0
+   }
+  },
+  {
+   "id": "legion",
+   "stage": 5,
+   "level": 79,
+   "when": "Early maps",
+   "points": {
+    "available": 102,
+    "used": 102,
+    "added_this_stage": 28
+   },
+   "passives_added_ordered": [
+    {
+     "id": 47177,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 8569,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 55507,
+     "name": "Elemental Damage",
+     "type": "Normal",
+     "stats": [
+      "10% increased Elemental Damage"
+     ]
+    },
+    {
+     "id": 22359,
+     "name": "Elemental Damage",
+     "type": "Normal",
+     "stats": [
+      "10% increased Elemental Damage"
+     ]
+    },
+    {
+     "id": 60692,
+     "name": "Echoing Flames",
+     "type": "Notable",
+     "stats": [
+      "30% increased Elemental Damage if you've Ignited an Enemy Recently"
+     ]
+    },
+    {
+     "id": 49537,
+     "name": "Speed with Elemental Skills",
+     "type": "Normal",
+     "stats": [
+      "3% increased Attack and Cast Speed with Elemental Skills"
+     ]
+    },
+    {
+     "id": 5088,
+     "name": "Elemental",
+     "type": "Normal",
+     "stats": [
+      "3% increased Attack and Cast Speed with Elemental Skills"
+     ]
+    },
+    {
+     "id": 16596,
+     "name": "Speed with Elemental Skills",
+     "type": "Normal",
+     "stats": [
+      "3% increased Attack and Cast Speed with Elemental Skills"
+     ]
+    },
+    {
+     "id": 38535,
+     "name": "Stormcharged",
+     "type": "Notable",
+     "stats": [
+      "Damage Penetrates 8% of Enemy Elemental Resistances",
+      "5% increased Attack and Cast Speed with Elemental Skills"
+     ]
+    },
+    {
+     "id": 11679,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 7424,
+     "name": "Energy Shield",
+     "type": "Normal",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ]
+    },
+    {
+     "id": 1823,
+     "name": "Illuminated Crown",
+     "type": "Notable",
+     "stats": [
+      "20% increased Light Radius",
+      "70% increased Energy Shield from Equipped Helmet"
+     ]
+    },
+    {
+     "id": 517,
+     "name": "Stun and Ailment Threshold from Energy Shield",
+     "type": "Normal",
+     "stats": [
+      "Add 8% of maximum Energy Shield to your Stun Threshold",
+      "Add 8% of maximum Energy Shield to your Ailment Threshold"
+     ]
+    },
+    {
+     "id": 61027,
+     "name": "Mana Blessing",
+     "type": "Notable",
+     "stats": [
+      "+20 to maximum Mana",
+      "20% increased Mana Regeneration Rate"
+     ]
+    },
+    {
+     "id": 13500,
+     "name": "Mana Recoup",
+     "type": "Normal",
+     "stats": [
+      "3% of Damage taken Recouped as Mana"
+     ]
+    },
+    {
+     "id": 41044,
+     "name": "Mana Recoup",
+     "type": "Normal",
+     "stats": [
+      "3% of Damage taken Recouped as Mana"
+     ]
+    },
+    {
+     "id": 47591,
+     "name": "Mana Recoup",
+     "type": "Normal",
+     "stats": [
+      "3% of Damage taken Recouped as Mana"
+     ]
+    },
+    {
+     "id": 9226,
+     "name": "Mental Perseverance",
+     "type": "Notable",
+     "stats": [
+      "10% of Damage is taken from Mana before Life",
+      "+15 to Intelligence"
+     ]
+    },
+    {
+     "id": 59093,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 23382,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 3242,
+     "name": "Mana Regeneration",
+     "type": "Normal",
+     "stats": [
+      "10% increased Mana Regeneration Rate"
+     ]
+    },
+    {
+     "id": 59636,
+     "name": "Open Mind",
+     "type": "Notable",
+     "stats": [
+      "25% increased Mana Regeneration Rate"
+     ]
+    },
+    {
+     "id": 9884,
+     "name": "Fire Damage",
+     "type": "Normal",
+     "stats": [
+      "12% increased Fire Damage"
+     ]
+    },
+    {
+     "id": 38696,
+     "name": "Fire Damage",
+     "type": "Normal",
+     "stats": [
+      "12% increased Fire Damage"
+     ]
+    },
+    {
+     "id": 54868,
+     "name": "Fire Damage",
+     "type": "Normal",
+     "stats": [
+      "12% increased Fire Damage"
+     ]
+    },
+    {
+     "id": 14265,
+     "name": "Pyromancer",
+     "type": "Notable",
+     "stats": [
+      "20% increased Fire Damage",
+      "10% increased Cast Speed while Ignited",
+      "5% reduced Movement Speed Penalty from using Fire Skills while moving"
+     ]
+    },
+    {
+     "id": 15408,
+     "name": "Energy Shield",
+     "type": "Normal",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ]
+    },
+    {
+     "id": 16367,
+     "name": "Elemental Damage",
+     "type": "Normal",
+     "stats": [
+      "10% increased Elemental Damage"
+     ]
+    }
+   ],
+   "ascendancy": {
+    "points": 6,
+    "notables": [
+     "Loyal Hellhound",
+     "Vassal of K'Tash",
+     "Pyromantic Pact"
+    ],
+    "node_ids_ordered": [
+     39470,
+     17754,
+     23880,
+     13174,
+     24135,
+     34419
+    ]
+   },
+   "skills": [
+    {
+     "label": "Firestorm (packs)",
+     "gem": "Firestorm",
+     "gem_level": 17,
+     "supports": [
+      "Considered Casting",
+      "Elemental Focus",
+      "Controlled Destruction",
+      "Efficiency II",
+      "Fire Attunement"
+     ],
+     "sockets_used": 5
+    },
+    {
+     "label": "Firestorm (bosses)",
+     "gem": "Firestorm",
+     "gem_level": 17,
+     "supports": [
+      "Considered Casting",
+      "Elemental Focus",
+      "Controlled Destruction",
+      "Efficiency II",
+      "Concentrated Area"
+     ],
+     "sockets_used": 5
+    },
+    {
+     "label": "Raging Spirits",
+     "gem": "Raging Spirits",
+     "gem_level": 17,
+     "supports": [
+      "Feeding Frenzy II",
+      "Fire Attunement",
+      "Elemental Armament II",
+      "Hulking Minions"
+     ],
+     "sockets_used": 4
+    },
+    {
+     "label": "Spirits of Solerai",
+     "gem": "Spirits of Solerai",
+     "gem_level": 17,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement",
+      "Elemental Focus",
+      "Fire Mastery"
+     ],
+     "sockets_used": 4
+    },
+    {
+     "label": "Skeletal Arsonist",
+     "gem": "Skeletal Arsonist",
+     "gem_level": 17,
+     "count": 4,
+     "supports": [
+      "Feeding Frenzy II",
+      "Fire Attunement",
+      "Elemental Armament II",
+      "Hulking Minions"
+     ],
+     "sockets_used": 4
+    },
+    {
+     "label": "Living Bomb",
+     "gem": "Living Bomb",
+     "gem_level": 17,
+     "supports": [
+      "Considered Casting",
+      "Efficiency II",
+      "Fire Attunement",
+      "Concentrated Area"
+     ],
+     "sockets_used": 4
+    },
+    {
+     "label": "Flame Wall",
+     "gem": "Flame Wall",
+     "gem_level": 1,
+     "supports": [
+      "Efficiency II",
+      "Prolonged Duration II"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Comet",
+     "gem": "Comet",
+     "gem_level": 17,
+     "supports": [
+      "Concentrated Area",
+      "Elemental Focus",
+      "Considered Casting",
+      "Controlled Destruction"
+     ],
+     "sockets_used": 4
+    },
+    {
+     "label": "Elemental Weakness",
+     "gem": "Elemental Weakness",
+     "gem_level": 17,
+     "supports": [],
+     "sockets_used": 0
+    },
+    {
+     "label": "Demon Magus",
+     "gem": "Flame Wall",
+     "gem_level": 1,
+     "inside": "Demon Magus",
+     "supports": [
+      "Efficiency II"
+     ],
+     "sockets_used": 2
+    }
+   ],
+   "same_gem_note": "Firestorm (packs) and Firestorm (bosses) are ONE gem: swap a single support.",
+   "spirit": {
+    "used": 273,
+    "available": 288,
+    "arsonists": 4
+   },
+   "rotation": "Living Bomb, infused Firestorm, wait 6 s and repeat. Comet only when mana is above two thirds.",
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "base": "Searing Wand",
+     "mods": [
+      "65% increased Spell Damage",
+      "+3 to Level of all Fire Spell Skills",
+      "12% increased Cast Speed",
+      "Gain 14% of Damage as Extra Fire Damage",
+      "40% increased Mana Regeneration Rate"
+     ]
+    },
+    {
+     "slot": "Weapon 2",
+     "base": "Omen Sceptre",
+     "mods": [
+      "28% increased Spirit",
+      "Allies in your Presence deal 40% increased Damage",
+      "+1 to Level of all Minion Skills"
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "base": "Skycrown Tiara",
+     "mods": [
+      "+70 to maximum Life",
+      "50% increased Energy Shield",
+      "+32% to Fire Resistance",
+      "+25% to Cold Resistance",
+      "+1 to Level of all Minion Skills"
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "base": "Vile Robe",
+     "mods": [
+      "+85 to maximum Life",
+      "65% increased Energy Shield",
+      "+31% to Lightning Resistance",
+      "+26% to Cold Resistance",
+      "+38 to Spirit"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "base": "Grim Gloves",
+     "mods": [
+      "+60 to maximum Life",
+      "+28% to Fire Resistance",
+      "+26% to Lightning Resistance",
+      "+20 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "base": "Bound Sandals",
+     "mods": [
+      "30% increased Movement Speed",
+      "+60 to maximum Life",
+      "+28% to Cold Resistance",
+      "+20 to Dexterity"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "base": "Solar Amulet",
+     "mods": [
+      "+12 to Spirit",
+      "+55 to maximum Life",
+      "+60 to maximum Mana",
+      "+1 to Level of all Spell Skills",
+      "40% increased Mana Regeneration Rate",
+      "+27 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "base": "Ruby Ring",
+     "mods": [
+      "+25% to Fire Resistance",
+      "+50 to maximum Mana",
+      "20% increased Fire Damage",
+      "40% increased Mana Regeneration Rate",
+      "+30% to Lightning Resistance",
+      "+25 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "base": "Topaz Ring",
+     "mods": [
+      "+25% to Lightning Resistance",
+      "+50 to maximum Mana",
+      "+40 to maximum Life",
+      "+31% to Cold Resistance",
+      "35% increased Mana Regeneration Rate",
+      "+20 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "base": "Mail Belt",
+     "mods": [
+      "Has 1 Charm Slot",
+      "+80 to maximum Life",
+      "+26% to Fire Resistance",
+      "+30 to Strength"
+     ]
+    }
+   ],
+   "numbers": {
+    "defence": {
+     "life": 1912,
+     "energy_shield": 2636,
+     "mana": 853,
+     "mana_regen": 122.5,
+     "resistances": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 13
+     },
+     "effective_hit_pool": 8608.277,
+     "max_hit": {
+      "physical": 4760,
+      "fire": 19042,
+      "cold": 19042,
+      "lightning": 19042,
+      "chaos": 3957
+     },
+     "attributes": {
+      "Str": 152,
+      "Dex": 27,
+      "Int": 151
+     }
+    },
+    "boss": {
+     "Hound": 787,
+     "Firestorm (packs)": 17213,
+     "Firestorm (bosses)": 30961,
+     "Raging Spirits x10": 13435,
+     "Spirits of Solerai": 19986,
+     "Arsonists": 3788
+    },
+    "pack_enemy": {
+     "Hound": 787,
+     "Firestorm (packs)": 27542,
+     "Firestorm (bosses)": 49537,
+     "Raging Spirits x10": 20920,
+     "Spirits of Solerai": 31978,
+     "Arsonists": 5896
+    },
+    "boss_total_estimate": 68956,
+    "pack_total_estimate": 109118,
+    "skills_boss_pob": [
+     {
+      "label": "Pyromantic Pact",
+      "part": "Pyromantic Pact",
+      "effective_level": 18
+     },
+     {
+      "label": "Demon Magus",
+      "part": "Summon Demon Magus",
+      "casts_per_second": 2.86,
+      "effective_level": 20
+     },
+     {
+      "label": "Demon Magus",
+      "part": "Wall",
+      "ignite_dps": 5.013,
+      "dot_dps": 17.707,
+      "casts_per_second": 1.57,
+      "mana_cost": 45,
+      "effective_level": 5
+     },
+     {
+      "label": "Demon Magus",
+      "part": "Projectile Damage",
+      "casts_per_second": 1.57,
+      "mana_cost": 45,
+      "effective_level": 5
+     },
+     {
+      "label": "Summon Infernal Hound",
+      "part": "Minion Info",
+      "dps_each": 786.89,
+      "combined_each": 786.89,
+      "effective_level": 20,
+      "life_each": 2892
+     },
+     {
+      "label": "Firestorm (packs)",
+      "part": "Firestorm",
+      "damage_per_cast": 4782,
+      "dps": 23910,
+      "casts_per_second": 0.95,
+      "mana_cost": 150,
+      "radius_m": 1.1,
+      "effective_level": 21
+     },
+     {
+      "label": "Firestorm (bosses)",
+      "part": "Firestorm",
+      "damage_per_cast": 5315,
+      "dps": 26575,
+      "casts_per_second": 0.95,
+      "mana_cost": 150,
+      "radius_m": 0.7,
+      "effective_level": 21
+     },
+     {
+      "label": "Raging Spirits",
+      "part": "Raging Spirits",
+      "dps_each": 1291.022,
+      "combined_each": 1343.515,
+      "effective_level": 19,
+      "life_each": 904
+     },
+     {
+      "label": "Spirits of Solerai",
+      "part": "Spirits of Solerai",
+      "casts_per_second": 1.57,
+      "mana_cost": 54,
+      "effective_level": 22
+     },
+     {
+      "label": "Spirits of Solerai",
+      "part": "Spiritfire",
+      "damage_per_cast": 1273,
+      "dps": 1998.61,
+      "casts_per_second": 1.57,
+      "mana_cost": 54,
+      "radius_m": 1.9,
+      "effective_level": 22
+     },
+     {
+      "label": "Skeletal Arsonist",
+      "part": "Minion Info",
+      "dps_each": 920.178,
+      "combined_each": 946.888,
+      "effective_level": 19,
+      "life_each": 1791
+     },
+     {
+      "label": "Living Bomb",
+      "part": "Living Bomb",
+      "damage_per_cast": 15005.145,
+      "dps": 33261.405,
+      "ignite_dps": 5082.359,
+      "casts_per_second": 2.217,
+      "mana_cost": 102,
+      "radius_m": 1.9,
+      "effective_level": 21
+     },
+     {
+      "label": "Flame Wall",
+      "part": "Wall",
+      "ignite_dps": 5.013,
+      "dot_dps": 17.707,
+      "casts_per_second": 1.57,
+      "mana_cost": 53,
+      "effective_level": 5
+     },
+     {
+      "label": "Flame Wall",
+      "part": "Projectile Damage",
+      "casts_per_second": 1.57,
+      "mana_cost": 53,
+      "effective_level": 5
+     },
+     {
+      "label": "Comet",
+      "part": "Comet",
+      "damage_per_cast": 18436.5,
+      "dps": 10216.894,
+      "casts_per_second": 0.554,
+      "mana_cost": 225,
+      "radius_m": 2.1,
+      "effective_level": 18
+     },
+     {
+      "label": "Comet",
+      "part": "Fire-Infused",
+      "damage_per_cast": 39248.5,
+      "dps": 21750.21,
+      "casts_per_second": 0.554,
+      "mana_cost": 225,
+      "radius_m": 2.6,
+      "effective_level": 18
+     },
+     {
+      "label": "Elemental Weakness",
+      "part": "Elemental Weakness",
+      "casts_per_second": 2.243,
+      "mana_cost": 242,
+      "radius_m": 3.4,
+      "effective_level": 21
+     }
+    ]
+   },
+   "how_to_read": "skills_boss_pob, defence and per-minion numbers are PoB output. boss/pack_enemy sums are HAND ESTIMATES: infused Firestorm uses bolt-placement geometry; Raging Spirits assume all 10 up; Spirits of Solerai assume the limit is up; hound explosion is not counted.",
+   "warnings": [],
+   "pob_code": "eNrtPWlz27iSn0e_guWtt_W2osS8j6wzryRZjp340Eg-MvMlBVOwxJiHzMOO8uu3AfCUKAm0nFm_F_kDTYLdDaC70RdB6uBf3z1XeMRh5AT-hz3pnbgnYN8Oxo4_-bB3dXn01tz71--tgwGKpxd33cRxyR3599ZvB_RCQJGN_XHPRVF0jjz8Ye_Ev8Ohj1wnivcEe4pCZMc4PMWP2O0kcXAWjAHoDrkRhtsF2o0T29M9wSVwH_YMa0_wkOOPAvsexx_DIJnB4PaEGIUTHF9nwxW_Qtujg58Y1cthv78HQ_vtYOCiOQ5HMYqFCA4f9jowRTTBxw4M6hG5CUCLe_trYbtJGMWHyIPTzTijGcbjzWC90InPEjd2Zq6DwxxeXgUP4-1NkW8XI5DElcQvgxi5h4PR5mEwyICDFyCWadeFuXHRJdAnE9-JMTf4IHCiwG80ai7gXuK6oKlcsEMc4fARxQ7nQHqBd-v4nDw5Qz7qBVHMBznAIaynuBHCCNsBLMGmfTTEPHXuMD9ko3mkCE1H87x59Ee8cI3mQMGbjeN5479BYQPIRnNIEZqMZgjWkQ9yFCQuJ2RcWEZJk1ev2ocypK6tAjzE3wtLa6yCOvHjUq_Sml4rkLK-utvHgJgUDsMWOrdJjDktYP94kEOaumi-kw1D1CxFslZyYDCdR46N3DP03fESD7zKJbrHxchUQ1-z0ibT2AdTugpZskR1pZCOnBA_C7EXuOPnIU5REK3CVCxtpQKck4lOElgDvB4Dj5vgjGZOWAo_ZNNcD3nlh2kvJb3kRUnXfY6pvZNFU8n_1pnVEpsleU28Y78n0Ce-XYpN1tGtm8-aHgjKECwRCcZuXcyNs5oHa0In1tkE-2mPcz4PdIqxPf0IceoQ8SzfHKXjBYkf09XcAOswCVHFoEjrvHxhIzRlrRQJcFmKyjqqNUJcQ7-K0UAeBLFeHpIsv9PWoTWUSY7SSCY5Fr9M-j4OJ_PR1MFuwTtZV3QehIwNPTTjwqWCLRMoC1i2OPtstB7KqA1lsITaSBZL2PwyueEy3ASqITNIWNSUf48oKg_aWi9bBl1Zt-tIj_FCHrlatTGke40wBmHwDdux4zZDg3m4bnOMZ_Z2iO9cghYQnYRohhuDt4NOCEobck3Cfs-A-aSXBW-sFDHE48TmCyv7d3dkxo-46wb2Pe88cizK7UaonThG9v1hMJ40E2kjjOr4RslsBv6FrAVeAiQkhfjNKaUihrYZ-AKWcdn8SusiV276BfAi_c0BOXcnCxiLPa0PpRd6kRQOaO655MI8AyvpQXBA62hnQSlEfCfr0mrLA6EFCH2Ixk4SneEYroukZqVME5evTEYBOetNg-AJ5jwl9cmoGTTkKptjr6MQ-z_m3PQr4Fwd9P0xuE3gJXcfixh13XSTu7tIuIXjKagFzHseBh7yY8cWBsgmBeLAu0UxuwlXSRhhdtF3qT4gV7jB6N6HJZ6SvHQ88FBRdIhiJIzTHPsahQ6QlWiReKFRpo0RRqE9zToqro6Q696C1YJWQv9gn5a1yVkPuXZEuzzxZ0ks-LRO7TmR_ZVMiJScgVAc0kp5_-io37s8ue6noyyjRPeO6371E--WlHzZ_8J-jJhXAk64LppFeJxXxx04HRHcESaOCDpLbiMG_WHv2sFP9OYhjpHjRlzUIB_OCtplWpROcY-HEsREdugQNSkT6nszoth4TNSEb0i0Cr00GDYSEjkRcfNxilXgy6SYP-qhKKZxKA-VHk3Ry0RIC99UTrwZchdYm7Zxi_pyPsOMectMieFeBNGDc-fY_AwuPUKo8MaGxYbsORcN-gSgis-aeJBZhb-KnbZxcZU-T1jgKmvj0i9so3kVmzVxIx9istxrSKQ3eAjlCVGVTN4c-OTJFA8lsIsdxyWmcUFFzgOfrhowRzkAD8EzMGjMDS8QvIinOMzu8FCC5cYKmdHSMszauXhFa1AVNpEWrrnQukcZlbbwmQ9naemnbVxiqWT3FZtYvsNpWhdIDBPfsWkzD34WsFUo0DZOMaaJTEWErI2LE1keW2FC2si16Kjt7zwGznjZbC3e3JogTXBeYFwkhXkBMnmWykXryEXR_cJqS9tWosdhsgb7ChJrJ55vR4Ss1-0okGW7HQUSlHpc2MOleGi4NgoqMPNQebHjCY6ejZ-H1c-mwIL_Z6PT3ITbdYDGkgysznfkt7ajNYoTPy_pcUxqw6g4bAc_LeZoG02Urf_0sdSyaWM3ticEYcAxb-C6klKenh9j5JK9GoG7HcHF53IcIlhJi5RWkxnyxxm1iybpwmruBXEERGkaeEhKuNFWowT3781LdA72s7zyoBf4d85EQJTD7GKEY5IZ0v7yFtoBa8wSy1uQBEZ-NgKWZ5Kn9g7plfbJYuQ0ZODDA0YCU0Gh3XkTtLQn2uuz8P27hBbwAj9KPDyup8GQMJ1a1A2iqEi-6VUKPHCRjaeBO8ZhitKbkhSaZILRUvZdBz-yg9CeNkGYQgjRAH6MvcA_CkJvCUdcjUQnnoVmGYKqqZtQaFUuS_rzjgyDBy2LJDO0jX1By2JXavakfi3WYk_Kxq7CIq3NkDQOnMXhcXVEqu9ZFaqxzNKyPRiNIfLLXRsbMYEl1RnKm1Dy4DvDMM1NkiYV7uZCKxfRuXlJN4GWGGBtgs_q1s3Ht1Qk5x5k9XFLkz7TClQh3zVdgQWIYhyyWItLvl6-bbSXhBDhxdWUs9BHLhqHKLy_mTrRrFKS5EN1ICogA-h4XkD0YMxl9WoIfIQDGuPn0ABVclAMBmBk05pbsymMkB2SKpqDXMgdvLI94EKHiNQv-almQ6el0_lV9HwCDok9aZHVvu-RJ-Uj7N7x8SByJo57cUf1DvBp8L_UeS-J4sA7C8bAIxzSDFkASd26RcwTO7GLab6KYFwsNvmNIu_XYNN4Zj8PaFgYRK_I6Yk3C8JYwN_JvwEK43keqSUR_ghrC4J_PD6JsXeJv8fpEGgwRdqiNIIi52n8JETT4ImUSDNVg-A8G_kTRrPALwdaBLEcYw0R2Pz5e2HYGfZbfcIbYRT4k9YIIxJvCDcQHrb-SJBLoWSxRe3aED-8F1StBbNxQbPi6L0gtnTtH4Lj2yFGIG6BPrEUmGFpvVGEOBAoqhDcCQjukIWQAtGCb9SS5DI-qWQL1Mq0SNFQkNR_EFRGUECR0P8eh4iRSXtRxTIBklYLdF8CZvmUQArjVGwgL-qfUkYIIbkAl_8u96oVCHkjhLIRQt0IoS1DHOwTcVXlJtfI7WPoeMAw121dQIomjGw8i0PcYiW994IkmytEKOlVEcpmVYQEv9VxYSFG0C7MISATsueQwhjyJKHK80zc0pK4zxyfiCAV9d8lhDoGKjUM7ERToRcGT35rdD-3yYlw6aAQtZjfEZjjIfySV3BSX1gMbwyR8MBjOaBAqkQtrcKrCmlYIaD9gED1mflxEg613sgabSeBY6X9tbD4Z-m5WiOmnuMT636NHbd17bjAqOAWL8pIUSxeGZnakoyqRmxRRhKVRR5vVQWl1wtKMUlzupb-3aWi1UhlMAeVBRM0Y3booxs84mhRKprKKxR9eeG8IXapdnHo6wRCCZ34MfgYZ0JM1itifx1z9RrmjoIgBifs3re6EPyATQZ_DOHCIntNXrukVH1kuhMldbTreL-k14y9hxCkYDLeV85bo86cBODAjiHQiYHNLgqFDsSdOC5xTxHL3JPA6sqlxfxGW7YfCywkQUidra4EPlxxyxvZeMXqvNmaLEDofGIza8QGWQyYgS4JTIfJ7VwYwsIvycxcEFnqQJdsh7YsKLkiiMah5RuyuFabI-0XlJ9VZ9LiIPSY_C6DGfqxKMBqUFpIsJ6tNWJ8o9aYsdR3L5oxReNae-IvKDtIrZeF9xlCMAi8ekE4bp0hxxW62I1b9AGkMHIDJrFSjrhgQI8hcZOEAhxisDqXo9cvWYXCjiC38Sfx9PV6nOI5xmLtYDkj_-2A8EFwAO2EoZDTwe3V8JRs3mOVjBuKJeRFiwqKuBZFGD2h2bPwYBJKLaK8DlFu3pf8zDHKa8ao1CIeY9fDcS2CWovQDcZzobwhZAFLq8ViIXAtgr6imyCuhzdq4VmgUotg1iIQE7tCfazVCE1kSRHqZSHVYxDL0aADZjSkxhhyYwylMYbaGENrjKE3wKCbRBrximE04VWnoTQ6DWVxiieN6BP4JvQHYUCeCAT_DbYk-t8IXJrTzMLWEshHMEx8TImEcMI--3Ee-GTzDTSel6yRQCCF_5IaIJas0otgNxk0s23P6hZsXBWPuc2sSE7r2-TsPIgx3YxOWrOLA1osh4Q3eOqMH0k8cBkEbpRXz9Fshv1i28MYR7Hjo3RHn8u2chywhCutoafbzeN0Hz110B-xd8q-yuJDkJq_RF6-n-bZAOG4rPgOmofsOdwqRkNr8smMFPmhnWx0hnud01O4w5qi7vxwMMrq9JXGI5LSVz-8wfZkpOOtbJGgjYsPLCCgdZMxPvHTtz_SsbrolsyMfW2mU_CAMmChjW7cSF8mIK8apOPE5A2D_Fwpxp-ENvkoTYjxe0VVpTTu_-0AZiXYQRgmszhlrLiXNZR2qdjkyQ7tjk0FtOwWuXm_5Ua52phPesLW6hmO0RjFiKnTPvS_TycEJx36-R5QnXnxagZ7MyP9Eo9ksrVNXlureX_jIZM8TIG-50D6q5JiL47s0bdGQFQn_hh_zzSl1JRyl7Y_sjc3lmlla4uNv5G4U66mAj8kezAgt5kk0c-WvaRIhvqKZB_lwqdMSHlQK-4Kl2pFXZDYTsyloey_RlbRx8Q3yHULTpUZRW8L7H4tn3L87dhUDON1cSk36yd-NHNYneDyKahnVv-OPHrHYHOEk5MV_EopFqCMb5Tm81hXkEppE1rPNyd_p_eQDENTX7f3GCWeR3fy0W-_HZO6_AqbwiCFDFRIYVdowRLVfP0QGPZ4L4PDY4ge3SmjV7qfcn49UCG3xcaS4J6leOuZ9DIaeOELnwnSGdtWJPS_z9yA7QT7aapJ-xjj1XpJB1jSzPSa6iU9X9DMpTa50pazos6mrFAguic1G2gD-b1UmEHKdRGt7f5zRvYN_s_Ly-NVests2oWwjIq7LO7Xe8vs_pbeMu9m_zUZz9xZkg3Pzphs5SI7e-hHKep0uwATcrh1TnOJ7HZcXCKXdvNaQ5D8zfGjwC5HtpUQJH-7PAVaG4RUCG7HzCqtV85JkHwcBi6gHcI6CrPvjqzQ0RRUqMBu0NNl8lvr6jLJV87lf8uQ-dVxkdj67EWSFTkaeXTWiePEp0twPRc74zEeF1vjt9PKBWJVfXzRIOM2iCK8izJ2UcYuythFGbsoYxdl7KKMl9ZV8soOfR-FvRy9UlFzOKETYrRRR3NwAr21elaovXS8MaRvl6c7PqP_5FgjDzXYlPMZ14Ybi2ypFXiF0NpaZhlyXTlzJdzPq2hWufFaEwKMyU-VsI9hrDR5KZTAwDaavQrRrS1fhdouxfppKdar4-QgdDzkdkIPETat9sd5_JiBbvbLGUqGsb17XqT4OhW1HJqTfSrAoHqmHifuPVnxzB5uCMpT4BR2OxWt0nppp5xaY_IyxShwcYicX6MIkM774i6fda1zrmNPveAX6G0n86XR7XKwXzgH2znQXfXlNerkGSKbBuZrVDKHWBscF6S2r6imhF7cTd5jF7OIKgp8-mWYV-El1Z_sJdNpF7Ou95LL3FmzL2eRaH0-O0ROhMcMNvALwssZLQfkz8tplzi0S2t3ae3OK-_S2l1a-_-Z1p46j2RW3cC7_SUKzWy-ZLqZVGoddYUttZJeJvQ88S7R2T3k_nUecu8eGu4CjN3j11f2-LX8rtEvsc1r9-rVzlj_fTkMDsnHVcj3bFZycRAGbuBPSAU8_V2C1dzMYTPQtKutmbqK8HavtVVNTS8gnwb5JaxMOtXaaDu9Vytfem9bh1F8gGXncl_e5e6eXvxHPb3YZX27h8HNHwZv7wxrfpH0V6hI5dMuZl3rJOvYU_9O7iLBF7JX1d-JLQs8Pc0-qsO-eENOydv12Zdv6CTSL8KTCwHR97Z7Loqi9Ct0KH-Tm3z2kLzDTW7cOLE9hbt2CZKdl4CoXtAnmukvKtJvJgVj8g0cSdLbmmS0Ld1sS6qitCVD09qSKSttWdbUtiJLGhxUua2QNlXUpbaqanpbNRSrrZqq0dZE02zrsqW2dd3U27oBGLqhyW1DMcy2ocpq2zA0pW2YQNlULKNtarrVtmRZh26BsqVDR5Zpqm1JlCy5DWMy2NFq0w-YwFETRRifSAaoyrpGxgpIkqrrOhwtBc41VYQ5aBbQlnRFN-AIFzAhxSRHg8BDJ4BrSTI5yqrYliVZ1GGqiqSSo2bB0ZRFepTasgKzhqNpQosKo4AjNMFRh7nIOuGBbKgWQFqSCu2WqgC8pYnAL9HQydGCWSiybsFRoRxVRc1s04_ywFEDxsDREOFowngUXYbRKrpCKJga9Aijh1kolqgYcFQJJPAKBCCJqgpHSbbIURHhqADfVEkzQFAScLWtwvSMtqqYFrSAxOgROKBqJoxH1WUJWnQFxqMawCEiVJEcNZgdHGFeqikSyqaiAqSpmdAC3INzSwFuq5YGo9IkCWSngZJYcNR1sa2BlLW2pqpEPVQTdEvTQLb0CJCaBr1omg5S0DSTnOsWzFQzDAlwDQskAs1EM2Hg0GKJMH7NUgxosUC0bV2UoV0XddAWXRJhjrqkgex0mLUCuqgSGNWAfnUN6BAzR37xCYXzTnVh0QUdw0q8JqkXeWQsfU0_s3lwNTxlJnEax7Po_f7-09PTuxmKp8Ed_u64-J0dePszIAQr-C21MG8Jpf0O_HUn_e7dU1fsTK4O552bv7pxdHz89O3i8MQ8e5gYj4eWOETdz4f9xLxUu87Nx6mKLr7PJsfnJ-NOV_t0_GBOfoyOtE-dwH1wbuRPsydf7Ml_nv5l_hh_G5nncV9JLieji6tAv_729DTw-l8N8fDqj7ezo5t7bzwKr08_H53eXM9nX66l-_ub0fXttSudfLkf3_W97gAdn4d_Kse2_Tj9MfAnD_iPi64WXH2e-hcf3_5pf3a6zvljoFy4Af7y-dPU8hz99sdD9yr47E0eHj7CzG--GWg0eFBukkdkfIrERJzeXt0kfU-dG_5hgrHhhz--PNo3X1WzZz_9eXxsnv04_3F7OZKsv66kH8qXP86_XcpX_l9fLc1XbwznLPk80b6dehK-e9IHl-EwEa8Mb_A0_npyar69tDoDRQXWfmAGNpPOwSiw73EcpYaX_A5bCAFPlHqz9He4s2YBUwtIPzBpgM4zO0g_7AjWKQ-KVmOBFlpygUWNBQearJqWWKBR28CDBktTLdDo4uJAUwywMQUaXRs8cwOTKpXRYDHxoBlgJEpoZN3laPnv7-aI4E3Pme8hYU-cn0PslJ5TP0SdDHUUFXfAjDYzy9TkpgY2NarUhKamkhpJZvQqJo4Yt4rBKcxL7r4ragReG3wydd_EaWfOm_wKevpj7qM4pFNY_csvP4Ig-5Kdwq6-0MiEnP2Z_rrZwf4ArMvFHf35PwjV5d9b_wep5-ke",
+   "check": {
+    "loads": true,
+    "errors": [],
+    "code_reimport_values_compared": 207,
+    "code_reimport_mismatches": 0
+   }
+  },
+  {
+   "id": "skyfall",
+   "stage": 6,
+   "level": 95,
+   "when": "Endgame maps",
+   "points": {
+    "available": 118,
+    "used": 118,
+    "added_this_stage": 16
+   },
+   "passives_added_ordered": [
+    {
+     "id": 4140,
+     "name": "Attribute",
+     "type": "Normal",
+     "choose": "Int",
+     "stats": [
+      "+5 to any Attribute"
+     ]
+    },
+    {
+     "id": 4725,
+     "name": "Sentinels",
+     "type": "Normal",
+     "stats": [
+      "10% increased Damage",
+      "Minions deal 10% increased Damage"
+     ]
+    },
+    {
+     "id": 49593,
+     "name": "Sentinels",
+     "type": "Normal",
+     "stats": [
+      "10% increased Damage",
+      "Minions deal 10% increased Damage"
+     ]
+    },
+    {
+     "id": 34493,
+     "name": "Sentinels",
+     "type": "Normal",
+     "stats": [
+      "10% increased Damage",
+      "Minions deal 10% increased Damage"
+     ]
+    },
+    {
+     "id": 65328,
+     "name": "Sentinels",
+     "type": "Normal",
+     "stats": [
+      "10% increased Damage",
+      "Minions deal 10% increased Damage"
+     ]
+    },
+    {
+     "id": 48565,
+     "name": "Bringer of Order",
+     "type": "Notable",
+     "stats": [
+      "20% increased Damage",
+      "Minions deal 20% increased Damage"
+     ]
+    },
+    {
+     "id": 44372,
+     "name": "Spell Damage and Cast Speed",
+     "type": "Normal",
+     "stats": [
+      "6% increased Spell Damage",
+      "2% increased Cast Speed"
+     ]
+    },
+    {
+     "id": 296,
+     "name": "Elemental Penetration",
+     "type": "Normal",
+     "stats": [
+      "Damage Penetrates 3% of Enemy Elemental Resistances"
+     ]
+    },
+    {
+     "id": 12992,
+     "name": "Lightning Penetration",
+     "type": "Normal",
+     "stats": [
+      "Damage Penetrates 6% Lightning Resistance"
+     ]
+    },
+    {
+     "id": 16485,
+     "name": "Lightning Penetration",
+     "type": "Normal",
+     "stats": [
+      "Damage Penetrates 6% Lightning Resistance"
+     ]
+    },
+    {
+     "id": 2344,
+     "name": "Dimensional Weakspot",
+     "type": "Notable",
+     "stats": [
+      "Hits have 15% chance to treat Enemy Monster Elemental Resistance values as inverted"
+     ]
+    },
+    {
+     "id": 54964,
+     "name": "Sentinels",
+     "type": "Normal",
+     "stats": [
+      "10% increased Damage",
+      "Minions deal 10% increased Damage"
+     ]
+    },
+    {
+     "id": 23078,
+     "name": "Holy Protector",
+     "type": "Notable",
+     "stats": [
+      "Minions have 25% increased maximum Life",
+      "10% increased Block chance"
+     ]
+    },
+    {
+     "id": 27674,
+     "name": "Energy Shield Delay",
+     "type": "Normal",
+     "stats": [
+      "6% faster start of Energy Shield Recharge"
+     ]
+    },
+    {
+     "id": 44082,
+     "name": "Energy Shield Delay",
+     "type": "Normal",
+     "stats": [
+      "6% faster start of Energy Shield Recharge"
+     ]
+    },
+    {
+     "id": 4931,
+     "name": "Dependable Ward",
+     "type": "Notable",
+     "stats": [
+      "+8% to Chaos Resistance",
+      "12% faster start of Energy Shield Recharge"
+     ]
+    }
+   ],
+   "ascendancy": {
+    "points": 8,
+    "notables": [
+     "Loyal Hellhound",
+     "Vassal of K'Tash",
+     "Pyromantic Pact",
+     "Altered Flesh"
+    ],
+    "node_ids_ordered": [
+     39470,
+     17754,
+     23880,
+     13174,
+     24135,
+     34419,
+     7793,
+     18348
+    ]
+   },
+   "skills": [
+    {
+     "label": "Firestorm (packs)",
+     "gem": "Firestorm",
+     "gem_level": 19,
+     "supports": [
+      "Considered Casting",
+      "Elemental Focus",
+      "Controlled Destruction",
+      "Efficiency II",
+      "Fire Mastery"
+     ],
+     "sockets_used": 5
+    },
+    {
+     "label": "Firestorm (bosses)",
+     "gem": "Firestorm",
+     "gem_level": 19,
+     "supports": [
+      "Considered Casting",
+      "Elemental Focus",
+      "Controlled Destruction",
+      "Efficiency II",
+      "Concentrated Area"
+     ],
+     "sockets_used": 5
+    },
+    {
+     "label": "Raging Spirits",
+     "gem": "Raging Spirits",
+     "gem_level": 19,
+     "supports": [
+      "Feeding Frenzy II",
+      "Fire Attunement",
+      "Elemental Armament II",
+      "Hulking Minions",
+      "Minion Mastery"
+     ],
+     "sockets_used": 5
+    },
+    {
+     "label": "Spirits of Solerai",
+     "gem": "Spirits of Solerai",
+     "gem_level": 19,
+     "supports": [
+      "Controlled Destruction",
+      "Fire Attunement",
+      "Elemental Focus",
+      "Fire Mastery",
+      "Concentrated Area"
+     ],
+     "sockets_used": 5
+    },
+    {
+     "label": "Skeletal Arsonist",
+     "gem": "Skeletal Arsonist",
+     "gem_level": 19,
+     "count": 4,
+     "supports": [
+      "Feeding Frenzy II",
+      "Fire Attunement",
+      "Elemental Armament II",
+      "Hulking Minions",
+      "Minion Mastery"
+     ],
+     "sockets_used": 5
+    },
+    {
+     "label": "Living Bomb",
+     "gem": "Living Bomb",
+     "gem_level": 19,
+     "supports": [
+      "Considered Casting",
+      "Efficiency II",
+      "Fire Attunement",
+      "Concentrated Area",
+      "Fire Mastery"
+     ],
+     "sockets_used": 5
+    },
+    {
+     "label": "Flame Wall",
+     "gem": "Flame Wall",
+     "gem_level": 1,
+     "supports": [
+      "Efficiency II",
+      "Prolonged Duration II"
+     ],
+     "sockets_used": 2
+    },
+    {
+     "label": "Comet",
+     "gem": "Comet",
+     "gem_level": 19,
+     "supports": [
+      "Concentrated Area",
+      "Elemental Focus",
+      "Considered Casting",
+      "Controlled Destruction",
+      "Rapid Casting II"
+     ],
+     "sockets_used": 5
+    },
+    {
+     "label": "Elemental Weakness",
+     "gem": "Elemental Weakness",
+     "gem_level": 19,
+     "supports": [],
+     "sockets_used": 0
+    },
+    {
+     "label": "Demon Magus",
+     "gem": "Flame Wall",
+     "gem_level": 1,
+     "inside": "Demon Magus",
+     "supports": [
+      "Efficiency II"
+     ],
+     "sockets_used": 2
+    }
+   ],
+   "same_gem_note": "Firestorm (packs) and Firestorm (bosses) are ONE gem: swap a single support.",
+   "spirit": {
+    "used": 265,
+    "available": 302,
+    "arsonists": 4
+   },
+   "rotation": "Living Bomb, infused Firestorm, repeat every 6 s; Comets with spare infusions and spare mana.",
+   "gear": [
+    {
+     "slot": "Weapon 1",
+     "base": "Searing Wand",
+     "mods": [
+      "75% increased Spell Damage",
+      "+4 to Level of all Fire Spell Skills",
+      "16% increased Cast Speed",
+      "Gain 18% of Damage as Extra Fire Damage",
+      "50% increased Mana Regeneration Rate"
+     ]
+    },
+    {
+     "slot": "Weapon 2",
+     "base": "Omen Sceptre",
+     "mods": [
+      "35% increased Spirit",
+      "Allies in your Presence deal 50% increased Damage",
+      "+2 to Level of all Minion Skills"
+     ]
+    },
+    {
+     "slot": "Helmet",
+     "base": "Skycrown Tiara",
+     "mods": [
+      "+80 to maximum Life",
+      "60% increased Energy Shield",
+      "+33% to Fire Resistance",
+      "+28% to Cold Resistance",
+      "+1 to Level of all Minion Skills"
+     ]
+    },
+    {
+     "slot": "Body Armour",
+     "base": "Vile Robe",
+     "mods": [
+      "+95 to maximum Life",
+      "80% increased Energy Shield",
+      "+33% to Lightning Resistance",
+      "+28% to Cold Resistance",
+      "+45 to Spirit"
+     ]
+    },
+    {
+     "slot": "Gloves",
+     "base": "Grim Gloves",
+     "mods": [
+      "+65 to maximum Life",
+      "+30% to Fire Resistance",
+      "+28% to Lightning Resistance",
+      "+20 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Boots",
+     "base": "Bound Sandals",
+     "mods": [
+      "30% increased Movement Speed",
+      "+65 to maximum Life",
+      "+30% to Cold Resistance",
+      "+20 to Dexterity"
+     ]
+    },
+    {
+     "slot": "Amulet",
+     "base": "Solar Amulet",
+     "mods": [
+      "+12 to Spirit",
+      "+60 to maximum Life",
+      "+70 to maximum Mana",
+      "+2 to Level of all Spell Skills",
+      "45% increased Mana Regeneration Rate",
+      "+30 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Ring 1",
+     "base": "Ruby Ring",
+     "mods": [
+      "+25% to Fire Resistance",
+      "+55 to maximum Mana",
+      "22% increased Fire Damage",
+      "45% increased Mana Regeneration Rate",
+      "+32% to Lightning Resistance",
+      "+30 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Ring 2",
+     "base": "Topaz Ring",
+     "mods": [
+      "+25% to Lightning Resistance",
+      "+55 to maximum Mana",
+      "+45 to maximum Life",
+      "+32% to Cold Resistance",
+      "45% increased Mana Regeneration Rate",
+      "+25 to Intelligence"
+     ]
+    },
+    {
+     "slot": "Belt",
+     "base": "Mail Belt",
+     "mods": [
+      "Has 1 Charm Slot",
+      "+90 to maximum Life",
+      "+28% to Fire Resistance",
+      "+33 to Strength"
+     ]
+    }
+   ],
+   "numbers": {
+    "defence": {
+     "life": 2255,
+     "energy_shield": 2806,
+     "mana": 966,
+     "mana_regen": 150.3,
+     "resistances": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 21
+     },
+     "effective_hit_pool": 10368.233,
+     "max_hit": {
+      "physical": 5985,
+      "fire": 21246,
+      "cold": 21248,
+      "lightning": 21248,
+      "chaos": 4948
+     },
+     "attributes": {
+      "Str": 160,
+      "Dex": 27,
+      "Int": 164
+     }
+    },
+    "boss": {
+     "Hound": 1510,
+     "Firestorm (packs)": 34966,
+     "Firestorm (bosses)": 64191,
+     "Raging Spirits x10": 28249,
+     "Spirits of Solerai": 53022,
+     "Arsonists": 7952
+    },
+    "pack_enemy": {
+     "Hound": 1510,
+     "Firestorm (packs)": 51745,
+     "Firestorm (bosses)": 94993,
+     "Raging Spirits x10": 43934,
+     "Spirits of Solerai": 78464,
+     "Arsonists": 12362
+    },
+    "boss_total_estimate": 154924,
+    "pack_total_estimate": 231263,
+    "skills_boss_pob": [
+     {
+      "label": "Pyromantic Pact",
+      "part": "Pyromantic Pact",
+      "effective_level": 20
+     },
+     {
+      "label": "Demon Magus",
+      "part": "Summon Demon Magus",
+      "casts_per_second": 2.98,
+      "effective_level": 23
+     },
+     {
+      "label": "Demon Magus",
+      "part": "Wall",
+      "ignite_dps": 9.993,
+      "dot_dps": 33.172,
+      "casts_per_second": 1.63,
+      "mana_cost": 51,
+      "effective_level": 7
+     },
+     {
+      "label": "Demon Magus",
+      "part": "Projectile Damage",
+      "casts_per_second": 1.63,
+      "mana_cost": 51,
+      "effective_level": 7
+     },
+     {
+      "label": "Summon Infernal Hound",
+      "part": "Minion Info",
+      "dps_each": 1510.287,
+      "combined_each": 1510.287,
+      "effective_level": 23,
+      "life_each": 4394
+     },
+     {
+      "label": "Firestorm (packs)",
+      "part": "Firestorm",
+      "damage_per_cast": 9713.875,
+      "dps": 48569.377,
+      "casts_per_second": 0.993,
+      "mana_cost": 221,
+      "radius_m": 1.1,
+      "effective_level": 26
+     },
+     {
+      "label": "Firestorm (bosses)",
+      "part": "Firestorm",
+      "damage_per_cast": 11019.703,
+      "dps": 55098.517,
+      "casts_per_second": 0.993,
+      "mana_cost": 205,
+      "radius_m": 0.7,
+      "effective_level": 25
+     },
+     {
+      "label": "Raging Spirits",
+      "part": "Raging Spirits",
+      "dps_each": 2705.607,
+      "combined_each": 2824.869,
+      "effective_level": 23,
+      "life_each": 1498
+     },
+     {
+      "label": "Spirits of Solerai",
+      "part": "Spirits of Solerai",
+      "casts_per_second": 1.63,
+      "mana_cost": 59,
+      "effective_level": 26
+     },
+     {
+      "label": "Spirits of Solerai",
+      "part": "Spiritfire",
+      "damage_per_cast": 3252.875,
+      "dps": 5302.185,
+      "casts_per_second": 1.63,
+      "mana_cost": 59,
+      "radius_m": 1.4,
+      "effective_level": 26
+     },
+     {
+      "label": "Skeletal Arsonist",
+      "part": "Minion Info",
+      "dps_each": 1927.282,
+      "combined_each": 1987.887,
+      "effective_level": 23,
+      "life_each": 2966
+     },
+     {
+      "label": "Living Bomb",
+      "part": "Living Bomb",
+      "damage_per_cast": 37866.292,
+      "dps": 87723.575,
+      "ignite_dps": 13006.31,
+      "casts_per_second": 2.317,
+      "mana_cost": 145,
+      "radius_m": 1.9,
+      "effective_level": 26
+     },
+     {
+      "label": "Flame Wall",
+      "part": "Wall",
+      "ignite_dps": 9.993,
+      "dot_dps": 33.172,
+      "casts_per_second": 1.63,
+      "mana_cost": 62,
+      "effective_level": 7
+     },
+     {
+      "label": "Flame Wall",
+      "part": "Projectile Damage",
+      "casts_per_second": 1.63,
+      "mana_cost": 62,
+      "effective_level": 7
+     },
+     {
+      "label": "Comet",
+      "part": "Comet",
+      "damage_per_cast": 34730.042,
+      "dps": 22574.527,
+      "casts_per_second": 0.65,
+      "mana_cost": 287,
+      "radius_m": 2.1,
+      "effective_level": 21
+     },
+     {
+      "label": "Comet",
+      "part": "Fire-Infused",
+      "damage_per_cast": 73196.032,
+      "dps": 47577.421,
+      "casts_per_second": 0.65,
+      "mana_cost": 287,
+      "radius_m": 2.6,
+      "effective_level": 21
+     },
+     {
+      "label": "Elemental Weakness",
+      "part": "Elemental Weakness",
+      "casts_per_second": 2.329,
+      "mana_cost": 289,
+      "radius_m": 3.5,
+      "effective_level": 25
+     }
+    ]
+   },
+   "how_to_read": "skills_boss_pob, defence and per-minion numbers are PoB output. boss/pack_enemy sums are HAND ESTIMATES: infused Firestorm uses bolt-placement geometry; Raging Spirits assume all 10 up; Spirits of Solerai assume the limit is up; hound explosion is not counted.",
+   "warnings": [],
+   "pob_code": "eNrtXVlz27qSfj7-FSxPnamZihJzXzLOvSXJa-JFkRw7OS8pmIIlxhShcLGt_PppAFwlSgKt5IzPRHlgaLC7AXQ3Gh-aILT_76eJLz3gMPJI8G5XeSPvSjhwydALRu92P10dvbZ3__2vnf0eiseXd53E8-kT9V87f-yzPyQUuTgYdn0URRdogt_tngZ3OAyQ70XxruSOUYjcGIdn-AH77SQm52QIRHfIjzA8LthuvNgd70o-pXu36xi70gR5wYC49zg-DkkyhcbtSjEKRzi-zporf4WyBw8_cqlX_cPDXWjaH_s9H81wOIhRLEVwebfbhi6iET7xoFEPyE-AWt7dW0nbScIoPkATuF3PM5hiPFxP1g29-DzxY2_qezjM6dVl9NDe7hgFbtECRV4q_IrEyD_oDdY3g1MSAV2AWcYdH_omJJdSn44CL8bC5D3iRSRo1Goh4m7i--CpQrR9HOHwAcWeYEO6ZHLrBYI6OUcB6pIoFqPs4RDGU9yIYYBdAkOwaR0NOc-8OyxO2agfKUPT1jyvH4cDUbpGfWDkzdrxvPbfoLABZaM-pAxNWtOH6ChGOSCJL0gZF5FRMVeM2u9lyuWEB_ipiLTWMqrTIC7Vqq-otUKpW8urfSA0pAgEttC7TWIsGAEPT3ql2UAz7TeqpsmarNvL2HrjWeS5yD9HT94kmcCkcoXucdEww7GN5QNtNI4DiKTLmFVFXV7zkRfiVYzm8hDrD59VI0yXJFrGqTvLGS9oR0cJDAHRCQMPm_AMpl5YQh-arK6m_BSEaS0FjyXKkg77wk_UN6qhmIZhqo6iOauiaqFm1TBWwB33LaU-DdyiEm2V3Jr-rKqBsvQhEFEsdutjYZ4VOpDl1ZWNcJDWOBObgM4wdsfHAFP7SGT05iztCUmCmA3mBlwHSYgq8URZNcnnVI5prrQiJS5bUVsltcaIK-RXORrYgzLW20Mx5DcrW9jQJjlLI5vkXOI2OQxwOJoNxh72SwPAlk0RhkwNXTQV4mWGLQsoG1h1BOtsNB7KrA1tsMDayBYL3OI2uREK3JSqoTIoKmqqvwcUlRvtrLYtp66M21Wih3huGbnctTGs9hpx9ELyDbux5zdjg374fnOOZ9Z2gO98ykaoTwKaEeYQraAdgtOGQp1w33JiMetl4I1nIvp4mLhiqPLw7o72-AF3fOLei_Yj52LabsTajmPk3h-Q4aiZSRtxVNs3SKZTmF_oWBAVQCEp4DevtBKxjPXElzCMy-F3JXIVll8Qz8u31wJy4UrmOIRrYlB6rhZVEaCer2G9Mc8hSk4AHLA02jkporLyRjWV5ZEHoAUYvY-GXhKd4xj-LrD-UpsmvliWjBEKppt65BH6PKbpyagZNaxV1mOvoxAHP2bC8ivkQhUcBkOYNkGXwnXMc9RV00nu7iLpFq5n4BbQ71lIJiiIPVfqIZfmh8nkFsX8IfyVhBHmfxz6zB-QL91gdB_AEE9FXnkTmKGi6ADFSBqmS-xrFHogVmE54rlClRVGGIXuOKuo-OsI-f4tRC0opfL391hWm951ke9GrMrTYJrEUsDS1BMvcr_SDtGMMwiKQ5YoPzw6OuxenV4fpq0ss0T3nu9_DZLJLc348v8LUDLgsxJowvfRNMLDPDnuwe2A8g4wnYigsuQ24tTvdq89_MgeHuAYeX4kJA3Ww1k-uyyLySmeiUgCTOSGHnWTsqDDyZQ6Nh5SNxFrEktCLzSGt4QiJ2puMU3xBHxZFJ-PuiiKGQ4VkdJlS_SyEFoi1pXTyRT5c6pNy4RNfTWbYq68RaXE8CwC9ODdea64gktvECq6cWGwIXcmJIO9AKjy8yIRZp7gr3KnZUJaZa8T5rTKy4T8C7toVuXmRcLMB5gO9xoR6QMRQfmCqComLyYBfTElIgniYtvzaWicc5ELErBRA-EoJxAReA4BjU_DcwIv4zEOsycikmC48TxmtDAMs3IhXbEcVEVNtESoLyzvUWZlJWLhw1sY-mmZkFkqq_tKTCw_EQytcyL6SeC5rFiEPwNsFQmsTNCM6UKmYkJeJqSJbB1bUUJaKDToWOxvPxBvuBi25h9uLJAtcH5Cu-gS5ieIyVepQrKOfBTdz422tGwpexwmK7g_wcLai2ebCaHjdTMJdNhuJoGC0okQd38BD_VXoqCCM4fK8xWPcPRs_hxWP1sCB__PZmdrE-GpAzyWrsDq5o780WayBnES5Ck9gU6taZVA7BCXxSfaRh3l4z99LbUY2viDzQUBDDgRBa5LJeXL8xOMfLpVg_ibCZx_LydggqWyaGo1maJgmEm7bLJcWK49EkcglC0DD2gKN9qolTD9T2YlOft72bpyv0uCO28kIaZh_scAx3RlyOrLS1gFvDBbWN6CJTAKshbwdSZ9ae_RWlmdHCOnkEGMDxQJSgWH9mdN2NKaWK3P4g_uEpbAI0GUTPCwXgZnwqxrUYdEUbH4Zn-lxD0fuXhM_CEOU5bumC6h6UowWlh919EPXBK64yYMY4AQDeiHeEKCIxJOFnjk5Uys4xk0yxhMLXsXupSFZeWyRX_Gp66tqZL6y9jWMkHJfFWGagpwzdekra0qLJa1eVUCPPPNE6qIZt-zLFRjm6VpewgafRSUq7bWcoJKqj1U17Hk4DvjcJx16qcZ7uZGKyfRhXXJ9oCW2rbOYHneunn7FpLkwo2svm5pUmeagSrsu6IqiABRjEOOtYTsO8l3jXaTEBBeXF1yFv4oJOMAhfc3Yy-aVlKSYqweoALagPZkQqgfDIWiXo2AY7igIX6ODHAlD8UQAAYuy7k168IAuSHNonnIh7XDpBwPhNgBkQaleapZ01nqdPYper4Aj2JPlmR177v0TfkA-3diOoi8kedf3jG_A34G_hcq7yZRTCbnZAg6wiFbIUtgqVu_wDyxF_uYrVcRtItjkz8Y814NN8Mzezmg4TCI_UVvTydTEsYSfqL_9VAYz3KklkT4GMYWgH88PI3x5Ao_xWkTGJiiZVGKoOh9ip-kaEweaYo0czUA51nLHzGakqAMtChjGWP1EcT82Vup3-4f7hxS3UgDEox2BhhRvCHdADzc-Zggn1Gp8g6La338_a2kGzvQGx88K47eSvKOZfwpeYEbYgTmltgbS4kHlp1XuhQTibFK5E5C8IQOhJSIJXyjHcUs89NMtsSizA5NGkqK_Sdl5QIlFEmHT3GIuJi0FkMuC6DLaontS8B8PSXRxDgzG9iLzU-pIqSQ_gFT_ps8SFco1LUU2loKfS2FsUixv0fNVbWbWmO349CbgMJ8f-cSlmjSwMXTOMQ7PKX3VlI0Y4kJFbNqQm3OhJR_p-3DQIygXJoBIJOy95DSENZJUlXnmbnVBXOfewE1QWrqv8sIdQrUahTYjsZSNySPwc7gfubSG-nKQyHa4fOOxCce0JelLdGkOTcYXtky1cGErwElmiXaMSu6qojeeaVpf1IG5s98HqdwCFRps3IKHCvlygtR8a_yc73GTF0voNH9Gnv-zrXng6LILZ63kWY6ojZyjAUb2QI2yvGWkKF0Vkk6lv7pVjFqrNKbgctCCJryOHTskwcczVvF0EWNYi4a5ZUmrxwcSwzCRuBpEMMc441oyHpB6q9Trlmj3AEhMUzC_v1OB8APxGSYjwEuzKvXVgXVq1XnyHQnSjrRrtL9gl9z9R4ASMG0vS9ct1ZdOCEwgZ0A0IlBzT4KpTbgThyXtKfJZe0pEHXV0mB-ZS7G-FdWpYyCkLrpsAJ8dEMAt4AdXrA7r48mcxSmmNnsGrPBKgbCQIcC035yO5P6MPBLNrPnTKYa9bHDMBYMpaplQ5ShpaCJ1BXh6Le0n1MX0mISTrj9rsgU_Zg3YBWUFhasV2uNGdMpdy6MqbVhTMywqvEb2g6W1ovG-wAQDIBXl4TDnXPk-VIH-_EOewEpDXzCLVZaI84F0BNYuClSQQ4YrCaGptP6wpDVNBZ9YW0TjOLxy51xivcY87mDxRX5H_tUD5IHbKechd72bj_1z-jmPZ7JuGFcUp60qLDIK1mkwSOaPosPOqHVMqqrGNXmdanPbKO6oo1aLeMJ9ic4rmXQaxk6ZDiTyhtC5riMWi4OgWsZzCXVkLie3qql50CllsGuZaAhdon7OMsZmtiSMdTbQqnnoJGjQQU8aCiNOdTGHFpjDr0xh9GYw2zAwTaJNNIV52iiq3ZDa7Qb2uIMjxrJp_RN5PdCQt8IkP-EWBL9TwRTmtcswtYKyFvQTwLMhIRww0_9uCAB3XwDhRelaCRRSuk_lAaMpaj0U7ibNJrHtmdVCzGuysenzSxJzvLb9O6CxJhtRqel2R_7LFkOC17y2B4-UDxwRYgf5dlzNJ3ioNj2MMRR7AUo3dHn860c-3zBlebQ0-3mcbqPnk3Qx3hyxg9lCQCk5h-Rl5-n62yg8HyefAfPQ-4MHhWtYTn5ZEqT_FBONzrDs_bZGTzhRVFndtAbZHn6SuERXdJXz93gezLS9la2SLDC-RcWAGj9ZIhPg_Trj7StPrqlPeOHzbQLHTAFzJWxjRvpxwT0U4O0nZh-YZDfa0X7k9ClZ9KEGL_VdF1Jcf8f-9ArySVhmEzjVLHyblZQ2qXi0jc7rDreFfCyW-Tn9ZYL1Wph3ukRH6vnOEZDFCPuTntQ_x7rENy02ek94Dqz4tMM_mVGehCPKvOxTT9bq_l-43tmeSBj3znQ-qqi-Icju-yrETDVaTDET5mnlIpS7bLyB_7lxqKsbGzx9jcyd6rV1OAHdA8GrG1GSfSrba9oiqW_INtHufGZElId1Jq7oqVaUxciNjNzqSl7L1FV7DXxDfL9XFNKWVHsscSf1-op599MTUUzXpaW8rB-GkRTj-cJrh5JvbIO7-irdwwxRzo9XaKvVGJByvXGZD5PdYWoVDaV9fxw8nfOHoplGfrLnj0GyWTCdvKxo99OaF5-SUzhlFJGKqW0S7xgQWo-figNf72X0eEhoEd_zOWVnqeaX01U2G2-sGS4ZzneaiX9HA-8DKQPlOmcbyuSDp-mPuE7wX6Za7I6hni5X7IGljwz_Zv5Jbuf88yFMrVSlquiLqYscSC2JzVraAP7_SyYQdN1Ecvt_teU7hv8759vjxc5W2bdLozlVKbL4nn9bJk933C2zKvZe0nBM58s6YZnb0i3ctGdPexQijrfLsiknG7VpLkgdjMtLohLq3mpECT_cvyIuCVkW4Ug-dflKdFKEFIRuJkyq7JeuCbB8nFIfGA7gHEUZueOLPHRlFSq0K7x00XxG_vqosgXruV_JGR-cVrkBw1S8DNbskSjb85yilUaLInafP5JBVV98KcCi1sSRXiLLLbIYosstshiiyy2yGKLLH62r9LPdNg3KPyD6KWOmtNJ7RCjtT6ak1Pqjd2zIu1n440--6I83eUZ_X_GGjnU4F3Oe1wLN-bVUmvwiqCV-csy5aoU5lK6X5fFrGrjpS4CMKa_TsIPwFga8lIqiZOtDXsVoRtHvoq0f8ayKvs-f8W6qh3HScDwx2pdtodDPCy-ON4s5s0Je-GTcS_0JshvhxNE1bR8Ps7xY0a6fl7OWDKOzafneYkv01HL0JzuTQEF1Sv1JPHv6Yjn8XANKE-JU9rNXLQq64V7KG_lyiRK-j2dUBqlIm4zNVZE_Wxok85p9DOUAfFxiLzfI5WS9vvyLu91LcSpU0-92efkbWbyhdZtV7K_8Up2C0O2OaztG4cN3jhssyovMasyuMc-5lg_IgE7p-hFIA_9FyOPtNtFr-uRx6J2VuwSmxdan2npIy_CQ05LgkLwYq5FgPLXZVsWNLRNuGwTLluks024bBMu24TLPz3hcuY9UN_okMntb_EiifeXdjczSi3cqail1s6Lgp5n3QU5200sv88mlu2mgC1M2yYCfmoiYJua-j_eDFv6-vK32AS7_Rh1O9X9fetoHNLjpugJX0u12AuJT4IRfbOV_lLLcm3mtBlpWtXGSl0meLMPfauhpkvoYUm_RZRJu1q7Vkmf1dqXPdt0ui2OpNoClt8AsGzfSm7XzNvPFX7zTR7t0EUBvsKTKVkKNPpo6uU-uxaxMeqKx24AL8rCfgGyqPnB698hOZp3u-h1LeKoU0_9kQ_zAn9S8K_-DHnZ4OltdmYbP1CN3tLDW7KD1Vgn0h8coX9IiB0L0vVRFKWHnKL8oBB6qi49IoQ-uPFidwxP3RIlvy8RMb9ga-v0B3vZkXxkSI9YUxSzpTpmy1CslmPaLUXXtJZiGUZLsVWtpaqG3lI1XW9pqmLARVdbGn2gy6bS0hVdbum6YbZ0SzXgojkt3datlu5oSsuQbbtlqo7eMk3bbJkWCDAtQ21ZmmW3LF3VW5ZlaHBx4GJDlbbmWC3bMJ2Wo6omtAdqc0xogWPbekuRFUdtQYMtfnVaiurQEnqEFlwNWYbmy7T9umoatCvAquimacLV0eDe0GXoouFADYqpmRZcdRsoTSiCXms2vVqUy9Z0oIRq4amjqPSqQmdVRZVBYaqm6PRqOHC1VZldFVCUDD1TNdAQXG0bynVoF1yhCK4m9FE1qZZUS3eA3jKh5aqjQF2gJw24HEMGDcuWSa8O9FFTTQeuGjWEpsuG3WLHxdErqE3TDYNdLRmuNrRQM1XohWZqVI5tQO3QK-id5siaBVedUoI-wWaKDHbVFdAivWpgSkUD3eqKYYGBFdB8S4cOgzk1G-rSQXnwVGc0YGtaYoF-dMOGFuqmqkCJqUELdQu0SN1BplfDoK5hQH91W6a1gG6BEuxs0KsN5aBhjToNWEd3DI06kAE1GooCdjfA6Ry4mqbcMsBDjJahQ81wtcFhDR3cpGUY4B3sSu8NqNcwTLCaYdj03nRAD4ZlKSDBcsCCUKzQK1TZMhyZ1uVoFpQ44BYtUwZLwtUE7zIVGTRgKgbY2gSdaODSOqXRLajdNKgc09BUm8ZS-quFKJy1q6OXRY0Yhvs1XSzTjSbK1_So6P1P_TMed8dxPI3e7u09Pj6-maJ4TO7wk-fjNy6Z7E1BEISJ1yyMvaaS9trwrzM67Nx_7Mjtwajb-dg77fx1f6w-unfdc_39h_asd_CBXFqPX4eH3cc-6rxXDsn5wHq6ODh83f7ijwk-_hahL50fg5OPbTzoG08n3-3Rj8GR8b5N_O_ejfp--hjIXfXL2V_27PHgQr04e1TlK2xcdk6NwbfpTe-g_frL1deHj8fXbeWw971_PT0JDyfDQXh99uHo7OZ6Nv18rdzf3wyu0Xs_vvn8aYz7ij34cugQV42_3XamT9rJme7-MPQPwf3BCKOjLvnrxzhUj19_cT94He_igWiXPsGfP7wfOxPPvP3xvfOJfJiMvn8_Bs3cfLPQoPddu4nOvyufwlBNZrcXZ_HpjXIUjt8n54nxaAVBYpi2YqnKg3vzVbe77uOXk07i3j3-ONcu4ouzz4p_dRNfuI4iH3yRHf-9evcV__X6KNG_nXnk8svMiD8H9uU32ZRv46NL45t9cjfrfu3df_144Lzu2Y9ginc86mfW3B8Q9x7HUTob0N8eDQHSRukUe81nkKxYwiwss0OVLRg7PDizw4zt_CccV3GB7zpqwcVCkgCbqtuOXLCxqCPCBkNcL9jYwBRg0yyIXgUbG1EifYMgrpTZYAiKsFkQbEpsdLTmbPlvzueMMMVf8AmRYrE4vwd0nN6zibGY8NgsVZmL-PzAYz-L6Gn8TmM2i81pDGbRl0fQSrykkbISq4rIlAOLii8BngC0wIAFhRMZrLj28CNEI8R-qTRk_Vj-k2c_CMmOcNX4X58ZZqJ3X9Kf9dzf60FIurxjv3sLCFf9187_AtujR1c=",
+   "check": {
+    "loads": true,
+    "errors": [],
+    "code_reimport_values_compared": 207,
+    "code_reimport_mismatches": 0
+   }
+  }
+ ]
+}

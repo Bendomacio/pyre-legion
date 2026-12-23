@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-single/
+*.log
+.env*
+.DS_Store
+.vscode/
+.claude/
+test-results/
+scripts/**/__pycache__/
+DESIGN.md
