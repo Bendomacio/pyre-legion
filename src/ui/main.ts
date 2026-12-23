@@ -130,6 +130,7 @@ export async function start(): Promise<void> {
   // ---- keys and paste, everywhere
   function keys(e: KeyboardEvent): void {
     if (e.key === 'Escape' && isTyping(e.target)) (e.target as HTMLElement).blur(); else if (isTyping(e.target)) return;
+    if (e.key === 'Escape' && opening.filming) { e.preventDefault(); opening.finish(); return; }   // leaves the film, like Skip
     if (e.ctrlKey || e.metaKey || e.altKey || dialogs.isOpen || !entered) return;
     const k = e.key.toLowerCase(), inComp = store.state.companion, act: Record<string, () => void> = { c: () => companion(!inComp), h: () => go('ascent'), g: () => go('arena'), p: () => go('tree'), i: () => go('armoury'), l: () => app.judge(), b: () => dialogs.open('bonuses'), m: () => store.set({ muted: !store.state.muted }), o: () => dialogs.open('settings'), '?': () => dialogs.open('help') };
     if (k === 'escape') { if (!comp.back()) { card.close(true); moment.clear(); } return; }
